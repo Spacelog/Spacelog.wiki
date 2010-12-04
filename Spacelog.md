@@ -4,9 +4,8 @@ Most information about participating in Spacelog is in the source code (in READM
 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you.
 
-||Mission||Person||Notes||
-||Mercury-Atlas 6||Jeff Hlywa||Detailed cleanup of transcript||
-||Apollo 8||Mike Verdone||Limited time available||
-||Apollo 11||Matthew Somerville||||
+ * Mercury-Atlas 6 -- Jeff Hlywa doing a detailed cleanup
+ * Apollo 8 -- Mike Verdone looking (but has limited time available)
+ * Apolllo 11 -- Matthew Somerville
 
 Additionally, Phil Comeau has volunteered to help; James has suggested he look at either Gemini 7 or Apollo 10, but until Phil's made a decision we won't put anything above.
