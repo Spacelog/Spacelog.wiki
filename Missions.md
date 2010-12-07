@@ -4,6 +4,7 @@ Most information about participating in Spacelog is in the source code (in READM
 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you.
 
+ * Apollo 13 -- Jeremy Weatherford doing a detailed cleanup
  * Mercury-Atlas 6 -- Jeff Hlywa doing a detailed cleanup
  * Apollo 8 -- Mike Verdone looking (but has limited time available)
  * Apolllo 11 -- Matthew Somerville
