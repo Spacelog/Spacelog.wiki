@@ -9,3 +9,4 @@ A quick idea of who is working on which missions. If you want to help out on a m
  * Apollo 8: [[Mike Verdone|http://github.com/sixohsix/]] looking (but has limited time available) [[Greg Roodt|http://github.com/groodt/]] working from p600 onwards.
  * Apollo 10: Phil Comeau, however space for others to get stuck in (Phil has done the first forty pages, so next person should start around p400 or something)
  * Apolllo 11: [[Matthew Somerville|http://github.com/dracos/]]
+ * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta is done. Need volunteers for transcipts.
