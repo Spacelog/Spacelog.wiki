@@ -6,6 +6,6 @@ A quick idea of who is working on which missions. If you want to help out on a m
 
  * Apollo 13: [[Jeremy Weatherford|http://github.com/jweather/]] doing a detailed cleanup
  * Mercury-Atlas 6: [[Jeff Hlywa|http://github.com/jhlywa/]] doing a detailed cleanup
- * Apollo 8: [[Mike Verdone|http://github.com/sixohsix/]] looking (but has limited time available)
+ * Apollo 8: [[Mike Verdone|http://github.com/sixohsix/]] looking (but has limited time available) [[Greg Roodt|http://github.com/groodt/]] working from p600 onwards.
  * Apollo 10: Phil Comeau, however space for others to get stuck in (Phil has done the first forty pages, so next person should start around p400 or something)
  * Apolllo 11: [[Matthew Somerville|http://github.com/dracos/]]
