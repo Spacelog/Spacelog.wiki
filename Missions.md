@@ -4,8 +4,8 @@ Most information about participating in Spacelog is in the source code (in READM
 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you.
 
- * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta is done. [[Jeremy Weatherford|http://github.com/jweather/]] working on p1-199. Greg Roodt working on p200-END. Need volunteers for transcipts.
- * Apollo 8: [[Mike Verdone|http://github.com/sixohsix/]] looking (but has limited time available) [[Greg Roodt|http://github.com/groodt/]] working from p600-p756.
+ * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta and p1-199 is done.  Greg Roodt working on p200-END.
+ * Apollo 8: [[Mike Verdone|http://github.com/sixohsix/]] looking (but has limited time available) [[Jeremy Weatherford|http://github.com/jweather/]] working from p500-599.  [[Greg Roodt|http://github.com/groodt/]] working from p600-p756.
  * Apollo 10: Phil Comeau, however space for others to get stuck in (Phil has done the first forty pages, so next person should start around p400 or something)
  * Apolllo 11: [[Matthew Somerville|http://github.com/dracos/]]
 
