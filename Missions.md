@@ -4,7 +4,7 @@ Most information about participating in Spacelog is in the source code (in READM
 
 If you're looking for a new mission to do, we'd like to focus on Mercury-Redstone 3 (Alan Shepherd). Please get in touch with us if you're interested in this, as it's not quite as straightforward as others.
 
-Note also that when choosing transcripts to clean up, the ones with timestamps (GET, Ground Elapsed Time) are easier for us to work with as the system is already set up for this.
+Note also that when choosing transcripts to clean up, the ones with timestamps (GET, Ground Elapsed Time) are easier for us to work with as the system is already set up for this. Usually the "TEC" transcript is the one that enables us to get a mission up.
 
 However don't let any of this stop you from working on missions or transcripts you're passionate about!
 
