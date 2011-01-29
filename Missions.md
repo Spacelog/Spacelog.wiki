@@ -18,7 +18,7 @@ A quick idea of who is working on which missions. If you want to help out on a m
 
  * Gemini 3: Nathaniel Hine done PAO
  * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta and p1-199 is done.  Greg Roodt done p200-END.
- * Apollo 8: [[Mike Verdone|http://github.com/sixohsix/]] looking (but has limited time available) [[Jeremy Weatherford|http://github.com/jweather/]] done p1-599.  [[Greg Roodt|http://github.com/groodt/]] done p600-p756.
+ * Apollo 8: [[Jeremy Weatherford|http://github.com/jweather/]] done p1-599.  [[Greg Roodt|http://github.com/groodt/]] done p600-p756.
  * Apolllo 11: [[Matthew Somerville|http://github.com/dracos/]] done TEC, CM
 
 ### Transcript cleanup
