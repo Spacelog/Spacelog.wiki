@@ -12,12 +12,12 @@ However don't let any of this stop you from working on missions or transcripts y
 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you (or add yourself).
 
- * Apollo 10: Phil Comeau done 1-99; space for others to get stuck in say at p200
+ * Apollo 10: Phil Comeau done 1-199 and Serge Burdet done 200-243; space for others to get stuck in say at p400
 
 ### Believed transcript complete
 
- * Gemini 3: Nathaniel Hine done PAO
- * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta and p1-199 is done.  Greg Roodt done p200-END.
+ * Gemini 3: Nathaniel Hine done PAO, TEC and others
+ * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta and TEC done.
  * Apollo 8: [[Jeremy Weatherford|http://github.com/jweather/]] done p1-599.  [[Greg Roodt|http://github.com/groodt/]] done p600-p756.
  * Apolllo 11: [[Matthew Somerville|http://github.com/dracos/]] done TEC, CM
 
