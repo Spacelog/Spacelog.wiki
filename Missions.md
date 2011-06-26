@@ -12,6 +12,7 @@ However don't let any of this stop you from working on missions or transcripts y
 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you (or add yourself).
 
+ * Mercury 4: Emily Carney
  * Apollo 10: Phil Comeau done 1-199 and Serge Burdet done 200-243; Ben Burry working on pages 400-499; Felipe Hall working on 500-600; space for others to get stuck in say at p600.
 
 ### Believed transcript complete
