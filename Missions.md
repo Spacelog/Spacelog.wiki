@@ -25,3 +25,4 @@ A quick idea of who is working on which missions. If you want to help out on a m
 ### Transcript cleanup
 
  * Mercury-Atlas 6: [[Jeff Hlywa|http://github.com/jhlywa/]] doing a detailed cleanup
+ * Apollo 8: George Brocklehurst working through sorting narrative elements out
