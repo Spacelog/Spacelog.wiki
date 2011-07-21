@@ -2,7 +2,7 @@ Most information about participating in Spacelog is in the source code (in READM
 
 ## Our preference
 
-If you're looking for a completely new mission to do, we'd suggest either Gemini 7 (Borman-Lovell) or Gemini 6a (Schirra-Stafford). If you want to work on an Apollo mission, go for Apollo 17 (last mission to the moon! first geologist in space! nighttime launch of the Saturn V!). If you want a Mercury mission, MA-8 (Schirra) is next up.
+If you're looking for a completely new mission to do, we'd suggest either Gemini 7 (Borman-Lovell) or Gemini 6a (Schirra-Stafford). If you want to work on an Apollo mission, go for Apollo 17 (last mission to the moon! first geologist in space! nighttime launch of the Saturn V!). If you want a Mercury mission, MA-7 (Carpenter) is next up.
 
 Note also that when choosing transcripts to clean up, the ones with timestamps (GET, Ground Elapsed Time) are easier for us to work with as the system is already set up for this. Usually the "TEC" transcript is the one that enables us to get a mission up.
 
