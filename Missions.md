@@ -12,16 +12,14 @@ However don't let any of this stop you from working on missions or transcripts y
 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you (or add yourself).
 
- * Mercury 4: Emily Carney
  * Apollo 10: Phil Comeau done 1-199 and Serge Burdet done 200-243; Ben Burry working on pages 400-499; Felipe Hall working on 500-600; space for others to get stuck in say at p600. Emily Carney working on 244 - 399.
  * Apollo 15: Gavin Bell starting with CM & LM; suggest everyone else steer clear and instead look at Apollo 17 if you like lunar rovers
 
-### Believed transcript complete
+### Believed transcript complete but unreleased
 
- * Gemini 3: Nathaniel Hine done PAO, TEC and others
  * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta and TEC done.
  * Apollo 8: [[Jeremy Weatherford|http://github.com/jweather/]] done p1-599.  [[Greg Roodt|http://github.com/groodt/]] done p600-p756.
- * Apolllo 11: [[Matthew Somerville|http://github.com/dracos/]] done TEC, CM
+ * Apolllo 11: [[Matthew Somerville|http://github.com/dracos/]] done TEC, CM (TEC released)
 
 ### Transcript cleanup
 
