@@ -14,7 +14,7 @@ A quick idea of who is working on which missions. If you want to help out on a m
 
  * Apollo 10: Phil Comeau done 1-199 and Serge Burdet done 200-243; Ben Burry working on pages 400-499; space for others to get stuck in say at p500. 
  * Apollo 15: Gavin Bell starting with CM & LM; suggest everyone else steer clear
- * Apollo 17: Ben Feist starting with TEC, page 600. Start at the beginning of the Apollo 17 TEC transcript if you'd like to help with this too.
+ * Apollo 17: Ben Feist starting with TEC, page 625 (EVA1). Start at the beginning of the Apollo 17 TEC transcript if you'd like to help with this too.
 
 *Aurora 7: Emily Carney
 
