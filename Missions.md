@@ -2,7 +2,7 @@ Most information about participating in Spacelog is in the source code (in READM
 
 ## Our preference
 
-If you're looking for a completely new mission to do, we'd suggest either Gemini 7 (Borman-Lovell) or Gemini 6a (Schirra-Stafford). If you want to work on an Apollo mission, we'd suggest you join in Apollo 17 (last mission to the moon! first geologist in space! nighttime launch of the Saturn V!), or start Apollo 7 (first manned Apollo flight). If you want a Mercury mission, MA-8 (Schirra) is next up after MA-7 (which is claimed).
+If you're looking for a completely new mission to do, we'd suggest either Gemini 7 (Borman-Lovell) or Gemini 6a (Schirra-Stafford). If you want to work on an Apollo mission, we'd suggest you join in Apollo 17 (last mission to the moon! first geologist in space! nighttime launch of the Saturn V!), or start Apollo 7 (first manned Apollo flight). If you want a Mercury mission, MA-7 (Carpenter) is up next, and then MA-8 (Schirra).
 
 Note also that when choosing transcripts to clean up, the ones with timestamps (GET, Ground Elapsed Time) are easier for us to work with as the system is already set up for this. Usually the "TEC" transcript is the one that enables us to get a mission up.
 
@@ -14,8 +14,7 @@ A quick idea of who is working on which missions. If you want to help out on a m
 
  * Apollo 10: Phil Comeau done 1-199 and Serge Burdet done 200-243; Ben Burry working on pages 400-499; space for others to get stuck in say at p500. 
  * Apollo 15: Gavin Bell starting with CM & LM; suggest everyone else steer clear
- * Apollo 17: Ben Feist starting with TEC, page 625 (EVA1). Start at the beginning of the Apollo 17 TEC transcript if you'd like to help with this too.
- * Aurora 7 (Mercury-Atlas 7): Emily Carney
+ * Apollo 17: Ben Feist has been experimenting with OCR techniques with good results, so cleaning this should in theory be easier than previous Apollo missions
 
 ### Believed transcript complete but unreleased
 
