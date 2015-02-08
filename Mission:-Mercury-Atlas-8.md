@@ -16,6 +16,10 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Guaymas (GYM): **Scott**
 * California (CAL): **John**
 
+Other people occasionally speak too:
+
+* CF (Flight Director): **Chris**
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
