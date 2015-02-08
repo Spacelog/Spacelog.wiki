@@ -28,4 +28,4 @@ Nice moments that we might want to pull out on the mission's homepage.
 
 ## Media
 
-* 04 50 57 - http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06613
+* [S62-06613](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06613) - Could be 04 50 57 or 04 52 13
