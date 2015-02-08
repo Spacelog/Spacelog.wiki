@@ -15,3 +15,9 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Hawaii (HAW): **Gus**
 * Guaymas (GYM): **Scott**
 * California (CAL): **John**
+
+## Homepage quotes
+
+Nice moments that we might want to pull out on the mission's homepage.
+
+* 04 42 41
