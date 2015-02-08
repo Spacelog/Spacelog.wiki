@@ -30,7 +30,8 @@ Nice moments that we might want to pull out on the mission's homepage.
 
 Photos take from orbit:
 
-* [S62-06613](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06613): Cloud formation over Western Atlantic Ocean north of South America, 4th orbit pass - Could be **04 50 57** or **04 52 13**
+* [S62-06613](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06613): Cloud formation over Western Atlantic Ocean north of South America, 4th orbit pass - Could be **04 50 57**
+* [S62-06606](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06606): Cloud formation over Western Atlantic Ocean north of South America, 4th orbit pass - Could be **04 52 13** (clouds fit the "circular" description better than S62-06613)
 * [S62-06612](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06612): Cloud formation over South America, 5th orbit pass
 * [S62-06604](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06604): Western horizon over South America, 6th orbit pass
 * [S62-06607](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06607): Western horizon over South America, 6th orbit pass
