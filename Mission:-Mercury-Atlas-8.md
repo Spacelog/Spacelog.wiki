@@ -2,7 +2,7 @@ Notes on the MA8 mission, currently being cleaned on Kallisto.
 
 ## Capsule communicators
 
-Each ground station seems to have its own cap com. The page header indicates which ground station is speaking with a three letter abbreviation, e.g. KNO for Kano.
+Each ground station seems to have its own cap com. The page header indicates which ground station is speaking with, e.g. KNO-2 for the 2nd pass of Kano.
 
 * Cape Canaveral (CNV): **Deke**
 * Canary Islands (CYI)
