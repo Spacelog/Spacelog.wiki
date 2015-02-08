@@ -25,6 +25,7 @@ Other people occasionally speak too:
 Nice moments that we might want to pull out on the mission's homepage.
 
 * 04 42 41
+* 05 06 43
 
 ## Media
 
