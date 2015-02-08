@@ -25,3 +25,7 @@ Other people occasionally speak too:
 Nice moments that we might want to pull out on the mission's homepage.
 
 * 04 42 41
+
+## Media
+
+* 04 50 57 - http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06613
