@@ -50,3 +50,7 @@ Photos taken from orbit:
 * [S62-06604](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06604) & [S62-06607](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06607): Western horizon over South America, 6th orbit pass
 
 Other photos on the [JSC Digital Image Collection](http://images.jsc.nasa.gov/search/search.cgi?searchpage=true&to_day=&from_year=1962&from_month=10&to_year=&datesearch=Go&to_month=&hitsperpage=10&from_day=3&hitsperpage2=100&submit.x=10&submit.y=17&submit=submit)
+
+Photos mentioned in the transcript, but not found yet:
+
+* 06 14 40: "Able 8" - 4th orbital pass, coast of Tampico just south of Texas.
