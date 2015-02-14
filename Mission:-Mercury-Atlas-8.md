@@ -31,6 +31,12 @@ Nice moments that we might want to pull out on the mission's homepage.
 * 05 06 43
 * 05 46 18
 
+## Key moments
+
+Parts of the transcript that are worth highlighting.
+
+* 06 08 04 - 06 09 24: Broadcast live on TV and radio (I've looked for a recording, but I can't find one)
+
 ## Media
 
 Photos taken from orbit:
