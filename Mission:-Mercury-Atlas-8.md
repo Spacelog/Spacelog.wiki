@@ -46,6 +46,7 @@ Photos taken from orbit:
     * Could be **04 50 57**
     * Could be **04 52 13** (clouds in S62-06606 might fit the "circular" description)
     * Could be **05 00 59**
+    * Could be **06 15 23** (passing from Guaymas to the Cape, could be Western Atlantic?)
 * [S62-06612](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06612): Cloud formation over South America, 5th orbit pass
 * [S62-06604](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06604) & [S62-06607](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06607): Western horizon over South America, 6th orbit pass
 
