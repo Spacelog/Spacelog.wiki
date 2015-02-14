@@ -10,6 +10,7 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Zanzibar (ZZB)
 * Indian Ocean Ship (IOS)
 * Muchea (MUC): **Gene**
+* Pacific Command Ship (PCS)
 * Woomera (WOM)
 * Canton (CTN): **George** (Maybe? Based on 01 13 17)
 * Hawaii (HAW): **Gus**
