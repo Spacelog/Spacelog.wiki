@@ -9,7 +9,7 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Kano (KNO)
 * Zanzibar (ZZB)
 * Indian Ocean Ship (IOS)
-* Muchea (MUC): **Gene**
+* Muchea (MUC): **Gene Duret** (surname from 05 58 22)
 * Woomera (WOM)
 * Canton (CTN): **George** (Maybe? Based on 01 13 17)
 * Hawaii (HAW): **Gus**
