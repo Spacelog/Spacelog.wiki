@@ -30,6 +30,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 * 04 42 41
 * 05 06 43
 * 05 46 18
+* 06 09 09
 
 ## Key moments
 
