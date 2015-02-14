@@ -21,7 +21,7 @@ Each ground station seems to have its own cap com. The page header indicates whi
 Other people occasionally speak too:
 
 * CF (Flight Director): **Chris**
-* S (Surgeon): **Doctor Berry** (Maybe? Based on 05 33 56)
+* S (Surgeon): **Doctor Charles Berry** (Maybe? Based on 05 33 56 -- [interview](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/BerryCA_4-29-99.htm), [biography](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/CAB_Bio.pdf))
 
 ## Homepage quotes
 
