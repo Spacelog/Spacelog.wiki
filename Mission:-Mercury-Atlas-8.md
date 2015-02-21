@@ -58,4 +58,4 @@ Photos mentioned in the transcript, but not found yet:
 
 ## Glossary
 
-* 2 Charlie -- contingency recovery area
+* 2 Charlie: contingency recovery area (02 00 17 -- 02 01 22)
