@@ -55,3 +55,7 @@ Other photos on the [JSC Digital Image Collection](http://images.jsc.nasa.gov/se
 Photos mentioned in the transcript, but not found yet:
 
 * 06 14 40: "Able 8" - 4th orbital pass, coast of Tampico just south of Texas.
+
+## Glossary
+
+* 2 Charlie -- contingency recovery area
