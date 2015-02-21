@@ -61,3 +61,4 @@ Photos mentioned in the transcript, but not found yet:
 ## Glossary
 
 * 2 Charlie: contingency recovery area (02 00 17 -- 02 01 22)
+* Z Cal: zero calibration (02 35 06)
