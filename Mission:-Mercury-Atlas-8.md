@@ -29,6 +29,7 @@ At 02 28 36 Surgeon (on duty?) identified as **Warren**.
 
 Nice moments that we might want to pull out on the mission's homepage.
 
+* 02 54 31 (fireflies)
 * 04 42 41
 * 05 06 43
 * 05 46 18
