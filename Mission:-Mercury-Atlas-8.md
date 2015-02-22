@@ -64,4 +64,4 @@ Photos mentioned in the transcript, but not found yet:
 * 2 Charlie: contingency recovery area (02 00 17 -- 02 01 22)
 * 4-1: recovery area (03 01 05 -- 03 01 13)
 * Z Cal: zero calibration (02 35 06)
-* Reticle: net of fine lines or fibers in the eyepiece of a sighting device [wikipedia — "eyepiece" may be incorrect here; sometimes on the window of space capsules; can't remember if this mission was the one where P created one there] (03 02 32)
+* Reticle: net of fine lines or fibers in the eyepiece of a sighting device (wikipedia — "eyepiece" may be incorrect here; sometimes on the window of space capsules; can't remember if this mission was the one where P created one there) (03 02 32)
