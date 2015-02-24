@@ -60,6 +60,7 @@ Other photos on the [JSC Digital Image Collection](http://images.jsc.nasa.gov/se
 Photos mentioned in the transcript, but not found yet:
 
 * 06 14 40: "Able 8" - 4th orbital pass, coast of Tampico just south of Texas.
+* 06 29 58 - 06 37 01: "A 10", "A 11", "A 12" - 5th orbital path, various "weather bureau" photos.
 
 ## Glossary
 
