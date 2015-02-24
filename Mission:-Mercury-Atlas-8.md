@@ -4,7 +4,9 @@ Notes on the MA8 mission, currently being cleaned on Kallisto.
 
 Each ground station seems to have its own cap com. The page header indicates which ground station is speaking, e.g. KNO-2 for the 2nd pass of Kano.
 
-* Cape Canaveral (CNV): **Deke**
+* Cape Canaveral (CNV):
+    * **Deke**
+    * **Murph** (06 22 34 -- could be a com tech instead of a cap com; transcript says `CC`, but speaker identifies as “Cape Cap Tech”)
 * Canary Islands (CYI)
 * Kano (KNO)
 * Zanzibar (ZZB)
