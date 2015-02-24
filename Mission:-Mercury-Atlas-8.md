@@ -6,7 +6,7 @@ Each ground station seems to have its own cap com. The page header indicates whi
 
 * Cape Canaveral (CNV):
     * **Deke**
-    * **Murph** (06 22 34 -- could be a com tech instead of a cap com; transcript says `CC`, but speaker identifies as “Cape Cap Tech”)
+    * **Murph** (06 22 34 - 06 22 48 -- could be a com tech instead of a cap com; transcript says `CC`, but speaker identifies as “Cape Cap Tech” and quickly hands over to Deke)
 * Canary Islands (CYI)
 * Kano (KNO)
 * Zanzibar (ZZB)
