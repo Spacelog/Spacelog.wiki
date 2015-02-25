@@ -81,3 +81,5 @@ Around 03 33 20 we have an untimestamped line:
 03 33 41 CC    Sigma Seven. How do you read?
 
 this is in both TEC and TE2, marked "G" in both cases, meaning "extracted from the Goddard-Mercury Control Center Conference loop tape".
+
+And again just after 04 06 28.
