@@ -70,3 +70,14 @@ Photos mentioned in the transcript, but not found yet:
 * Z Cal: zero calibration (02 35 06)
 * Reticle: net of fine lines or fibers in the eyepiece of a sighting device (wikipedia — "eyepiece" may be incorrect here; sometimes on the window of space capsules; can't remember if this mission was the one where P created one there) (03 02 32)
 * Warfare: Relay aircraft communicator at Cape Canaveral (06 21 32)
+
+## Other issues
+
+Around 03 33 20 we have an untimestamped line:
+
+03 33 20 P     Roger. How do you read me now? I'm on push-
+                         to-talk, HF. Over.
+-------- CC    (I read you very weak, Seven.)<sup>G</sup>
+03 33 41 CC    Sigma Seven. How do you read?
+
+this is in both TEC and TE2, marked "G" in both cases, meaning "extracted from the Goddard-Mercury Control Center Conference loop tape".
