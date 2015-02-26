@@ -82,4 +82,7 @@ Around 03 33 20 we have an untimestamped line:
 
 this is in both TEC and TE2, marked "G" in both cases, meaning "extracted from the Goddard-Mercury Control Center Conference loop tape".
 
-And again just after 04 06 28.
+Also:
+
+* just after 04 06 28.
+* just after 06 37 01.
