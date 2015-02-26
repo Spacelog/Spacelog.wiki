@@ -16,7 +16,7 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Canton (CTN): **George** (Maybe? Based on 01 13 17)
 * Hawaii (HAW): **Gus**
 * Guaymas (GYM): **Scott**
-* California (CAL): **John**
+* California (CAL): **John** (Glenn? Based on 03 00 32, firefly discussion)
 * Pacific Command Ship (PCS): **Al** (Based on 05 42 33)
 * Watertown (WAT)
 
