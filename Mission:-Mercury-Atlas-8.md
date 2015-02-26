@@ -75,10 +75,12 @@ Photos mentioned in the transcript, but not found yet:
 
 Around 03 33 20 we have an untimestamped line:
 
+```
 03 33 20 P     Roger. How do you read me now? I'm on push-
                          to-talk, HF. Over.
 -------- CC    (I read you very weak, Seven.)<sup>G</sup>
 03 33 41 CC    Sigma Seven. How do you read?
+```
 
 this is in both TEC and TE2, marked "G" in both cases, meaning "extracted from the Goddard-Mercury Control Center Conference loop tape".
 
