@@ -71,6 +71,8 @@ Photos mentioned in the transcript, but not found yet:
 * Z Cal: zero calibration (02 35 06)
 * Reticle: net of fine lines or fibers in the eyepiece of a sighting device (wikipedia — "eyepiece" may be incorrect here; sometimes on the window of space capsules; can't remember if this mission was the one where P created one there) (03 02 32)
 * Warfare: Relay aircraft communicator at Cape Canaveral (06 21 32)
+* Grus: a constellation in the southern sky. Its name is Latin for the crane, a type of bird. (wikipedia) (07 12 25)
+* Fomalhaut: the brightest star in the constellation Piscis Austrinus and one of the brightest stars in the sky. (wikipedia) (07 12 25)
 
 ## Other issues
 
