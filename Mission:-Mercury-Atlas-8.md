@@ -17,7 +17,7 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Hawaii (HAW): **Gus**
 * Guaymas (GYM): **Scott**
 * California (CAL): **John** (Glenn? Based on 03 00 32, firefly discussion)
-* Pacific Command Ship (PCS): **Al** (Based on 05 42 33)
+* Pacific Command Ship (PCS): **Al** (Based on 05 42 33 & 07 16 11)
 * Watertown (WAT)
 
 Other people occasionally speak too:
