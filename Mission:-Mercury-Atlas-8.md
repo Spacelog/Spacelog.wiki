@@ -68,6 +68,7 @@ Photos mentioned in the transcript, but not found yet:
 * 2 Charlie: contingency recovery area (02 00 17 -- 02 01 22)
 * 3-C (3 Charlie): contingency recovery area (03 11 01 -- 03 11 29)
 * 4-1: recovery area (03 01 05 -- 03 01 13)
+* 5-Echo: contingency recovery area (07 17 47)
 * Z Cal: zero calibration (02 35 06)
 * Reticle: net of fine lines or fibers in the eyepiece of a sighting device (wikipedia — "eyepiece" may be incorrect here; sometimes on the window of space capsules; can't remember if this mission was the one where P created one there) (03 02 32)
 * Warfare: Relay aircraft communicator at Cape Canaveral (06 21 32)
