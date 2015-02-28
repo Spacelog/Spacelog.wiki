@@ -4,9 +4,7 @@ Notes on the MA8 mission, currently being cleaned on Kallisto.
 
 Each ground station seems to have its own cap com. The page header indicates which ground station is speaking, e.g. KNO-2 for the 2nd pass of Kano.
 
-* Cape Canaveral (CNV):
-    * **Deke**
-    * **Murph** (06 22 34 - 06 22 48 -- could be a com tech instead of a cap com; transcript says `CC`, but speaker identifies as “Cape Cap Tech” and quickly hands over to Deke)
+* Cape Canaveral (CNV): **Deke**
 * Canary Islands (CYI)
 * Kano (KNO)
 * Zanzibar (ZZB)
@@ -20,6 +18,10 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Pacific Command Ship (PCS): **Al** (Based on 05 42 33 & 07 16 11)
 * Watertown (WAT)
 * Quito (QUITO)
+
+Com tech:
+
+* Cape Canaveral (CNV): **Murph** (06 22 34 - 06 22 48, and 07 52 33)
 
 Other people occasionally speak too:
 
@@ -101,3 +103,7 @@ Also:
 * just after 04 06 28.
 * just after 06 37 01.
 * just after 06 54 44.
+
+Misidentified speakers:
+
+* 06 22 34 - 06 22 48 -- is a com tech instead of a cap com; transcript says `CC`, but speaker identifies as “Cape Cap Tech” and Wally calls him Murph, which we see at 07 52 33 is the name of the Cape com tech.
