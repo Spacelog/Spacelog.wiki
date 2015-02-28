@@ -19,10 +19,6 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Watertown (WAT)
 * Quito (QUITO)
 
-Com tech:
-
-* Cape Canaveral (CNV): **Murph** (06 22 34 - 06 22 48, and 07 52 33)
-
 Other people occasionally speak too:
 
 * CF (Flight Director): **Chris**
@@ -30,6 +26,8 @@ Other people occasionally speak too:
     * **Doctor Charles Berry** (Maybe? Based on 05 33 56 -- [interview](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/BerryCA_4-29-99.htm), [biography](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/CAB_Bio.pdf)).
     * From some Web searches, **A. Duane Catterson** is another likely candidate ([interview](http://www.jsc.nasa.gov/history/oral_histories/CattersonAD/CattersonAD_2-17-00.htm), which mentions being in mission control during this mission)
     * At 02 28 36 Surgeon (on duty?) identified as **Warren**.
+* CT (Com Tech):
+    * Cape Canaveral (CNV): **Murph** (06 22 34 - 06 22 48, and 07 52 33)
 
 Sometimes there are multiple cap coms speaking at the same time. The secondary cap com is indicated with their location parentheses on the next line. Since multi-line speaker identifiers don't work with our transcript format, these have been formatted on a single line (e.g. `CC\n(HAW)` becomes `CC_HAW`):
 
