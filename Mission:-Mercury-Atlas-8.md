@@ -23,9 +23,14 @@ Each ground station seems to have its own cap com. The page header indicates whi
 Other people occasionally speak too:
 
 * CF (Flight Director): **Chris**
-* S (Surgeon): **Doctor Charles Berry** (Maybe? Based on 05 33 56 -- [interview](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/BerryCA_4-29-99.htm), [biography](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/CAB_Bio.pdf)). From some Web searches, **A. Duane Catterson** is another likely candidate ([interview](http://www.jsc.nasa.gov/history/oral_histories/CattersonAD/CattersonAD_2-17-00.htm), which mentions being in mission control during this mission)
+* S (Surgeon):
+    * **Doctor Charles Berry** (Maybe? Based on 05 33 56 -- [interview](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/BerryCA_4-29-99.htm), [biography](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/CAB_Bio.pdf)).
+    * From some Web searches, **A. Duane Catterson** is another likely candidate ([interview](http://www.jsc.nasa.gov/history/oral_histories/CattersonAD/CattersonAD_2-17-00.htm), which mentions being in mission control during this mission)
+    * At 02 28 36 Surgeon (on duty?) identified as **Warren**.
 
-At 02 28 36 Surgeon (on duty?) identified as **Warren**.
+Sometimes there are multiple cap coms speaking at the same time:
+
+* 07 22 38 - 07 24 15: WAT with HAW - HAW marked in the original as `CC (HAW)` and in the transcription as `CC_HAW`
 
 ## Homepage quotes
 
