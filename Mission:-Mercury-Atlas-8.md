@@ -43,6 +43,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 * 05 06 43
 * 05 46 18
 * 06 09 09
+* 07 53 49 (buenas dias, y'all)
 
 ## Key moments
 
