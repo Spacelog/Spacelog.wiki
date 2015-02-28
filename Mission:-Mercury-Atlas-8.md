@@ -33,6 +33,7 @@ Sometimes there are multiple cap coms speaking at the same time. The secondary c
 
 * 07 22 38 - 07 24 15: WAT with HAW
 * 07 51 38 - 07 52 38: GYM then CNV with Auto 1 (`CC_A1`), Auto 2 (`CC_A2`), and an unknown cap com (`CC_?`)
+* 07 53 57: Auto ? (`CC_A?`)
 
 ## Homepage quotes
 
