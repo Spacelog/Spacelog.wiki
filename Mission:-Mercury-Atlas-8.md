@@ -28,9 +28,9 @@ Other people occasionally speak too:
     * From some Web searches, **A. Duane Catterson** is another likely candidate ([interview](http://www.jsc.nasa.gov/history/oral_histories/CattersonAD/CattersonAD_2-17-00.htm), which mentions being in mission control during this mission)
     * At 02 28 36 Surgeon (on duty?) identified as **Warren**.
 
-Sometimes there are multiple cap coms speaking at the same time:
+Sometimes there are multiple cap coms speaking at the same time. The secondary cap com is indicated with their location parentheses on the next line. Since multi-line speaker identifiers don't work with our transcript format, these have been formatted on a single line (e.g. `CC\n(HAW)` becomes `CC_HAW`):
 
-* 07 22 38 - 07 24 15: WAT with HAW - HAW marked in the original as `CC (HAW)` and in the transcription as `CC_HAW`
+* 07 22 38 - 07 24 15: WAT with HAW
 
 ## Homepage quotes
 
