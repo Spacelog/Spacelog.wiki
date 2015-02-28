@@ -31,6 +31,7 @@ Other people occasionally speak too:
 Sometimes there are multiple cap coms speaking at the same time. The secondary cap com is indicated with their location parentheses on the next line. Since multi-line speaker identifiers don't work with our transcript format, these have been formatted on a single line (e.g. `CC\n(HAW)` becomes `CC_HAW`):
 
 * 07 22 38 - 07 24 15: WAT with HAW
+* 07 51 38 - ...: GYM with Auto 2 (`CC_A2`)
 
 ## Homepage quotes
 
