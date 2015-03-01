@@ -63,6 +63,7 @@ Photos taken from orbit:
     * Could be **06 15 23** (passing from Guaymas to the Cape, could be Western Atlantic?)
 * [S62-06612](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06612): Cloud formation over South America, 5th orbit pass
 * [S62-06604](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06604) & [S62-06607](http://images.jsc.nasa.gov/luceneweb/caption_direct.jsp?photoId=S62-06607): Western horizon over South America, 6th orbit pass
+    * Could be **08 05 01** ("I will take one of the horizon just for posterity")
 
 Other photos on the [JSC Digital Image Collection](http://images.jsc.nasa.gov/search/search.cgi?searchpage=true&to_day=&from_year=1962&from_month=10&to_year=&datesearch=Go&to_month=&hitsperpage=10&from_day=3&hitsperpage2=100&submit.x=10&submit.y=17&submit=submit)
 
