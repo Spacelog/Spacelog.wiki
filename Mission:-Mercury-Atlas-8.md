@@ -4,7 +4,7 @@ Notes on the MA8 mission, currently being cleaned on Kallisto.
 
 Each ground station seems to have its own cap com. The page header indicates which ground station is speaking, e.g. KNO-2 for the 2nd pass of Kano.
 
-* Cape Canaveral (CNV): **Deke**
+* Cape Canaveral (CNV): **Deke Slayton**
 * Canary Islands (CYI)
 * Kano (KNO)
 * Zanzibar (ZZB)
@@ -12,16 +12,18 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Muchea (MUC): **Gene Duret** (surname from 05 58 22)
 * Woomera (WOM)
 * Canton (CTN): **George** (Maybe? Based on 01 13 17)
-* Hawaii (HAW): **Gus**
+* Hawaii (HAW): **Gus Grissom**
 * Guaymas (GYM): **Scott**
 * California (CAL): **John** (Glenn? Based on 03 00 32, firefly discussion)
 * Pacific Command Ship (PCS): **Al** (Based on 05 42 33 & 07 16 11)
 * Watertown (WAT)
 * Quito (QUITO)
 
+Note: Gordon Cooper was backup P, hence not in a Capcom role.
+
 Other people occasionally speak too:
 
-* CF (Flight Director): **Chris**
+* CF (Flight Director): **Chris** (Kraft, who was FLIGHT throughout Mercury, sharing duties, with John Hodge, only on MA-9 due to length of mission) 
 * S (Surgeon):
     * **Doctor Charles Berry** (Maybe? Based on 05 33 56 -- [interview](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/BerryCA_4-29-99.htm), [biography](http://www.jsc.nasa.gov/history/oral_histories/BerryCA/CAB_Bio.pdf)).
     * From some Web searches, **A. Duane Catterson** is another likely candidate ([interview](http://www.jsc.nasa.gov/history/oral_histories/CattersonAD/CattersonAD_2-17-00.htm), which mentions being in mission control during this mission)
@@ -82,6 +84,9 @@ Photos mentioned in the transcript, but not found yet:
 * 2 Charlie: contingency recovery area (02 00 17 -- 02 01 22)
 * 3-C (3 Charlie): contingency recovery area (03 11 01 -- 03 11 29)
 * 4-1: recovery area (03 01 05 -- 03 01 13)
+* 4-2: recovery area (04 41 45 -- 04 42 04)
+* 6-1: recovery area (04 42 09)
+* "A and B" contingency recovery areas (04 42 16)
 * 5-Echo: contingency recovery area (07 17 47)
 * Z Cal: zero calibration (02 35 06)
 * Reticle: net of fine lines or fibers in the eyepiece of a sighting device (wikipedia — "eyepiece" may be incorrect here; sometimes on the window of space capsules; can't remember if this mission was the one where P created one there) (03 02 32)
