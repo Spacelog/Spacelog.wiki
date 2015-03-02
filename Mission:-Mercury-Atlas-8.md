@@ -5,7 +5,7 @@ Notes on the MA8 mission, currently being cleaned on Kallisto.
 Each ground station seems to have its own cap com. The page header indicates which ground station is speaking, e.g. KNO-2 for the 2nd pass of Kano.
 
 * Cape Canaveral (CNV): **Deke Slayton**
-* Ascension [05 08 38] (Atlantic ship? Possibly [Rose Knot Victor](https://en.wikipedia.org/wiki/USNS_Rose_Knot_(T-AGM-14))?)
+* Ascension (05 08 38) (Atlantic ship? Possibly [Rose Knot Victor](https://en.wikipedia.org/wiki/USNS_Rose_Knot_(T-AGM-14))?)
 * Canary Islands (CYI)
 * Kano (KNO)
 * Zanzibar (ZZB)
