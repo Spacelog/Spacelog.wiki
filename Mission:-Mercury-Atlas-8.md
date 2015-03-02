@@ -87,6 +87,7 @@ Photos mentioned in the transcript, but not found yet:
 * Grus: a constellation in the southern sky. Its name is Latin for the crane, a type of bird. (wikipedia) (07 12 25)
 * Fomalhaut: the brightest star in the constellation Piscis Austrinus and one of the brightest stars in the sky. (wikipedia) (07 12 25)
 * TORF: time of retrofire (07 17 37)
+* Flag Plot: Communicator on board the recovery vessel, U.S.S. Kearsarge. (09 14 01)
 
 ## Other issues
 
