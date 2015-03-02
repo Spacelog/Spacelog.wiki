@@ -5,10 +5,11 @@ Notes on the MA8 mission, currently being cleaned on Kallisto.
 Each ground station seems to have its own cap com. The page header indicates which ground station is speaking, e.g. KNO-2 for the 2nd pass of Kano.
 
 * Cape Canaveral (CNV): **Deke Slayton**
+* Ascension [05 08 38] (Atlantic ship? Possibly [Rose Knot Victor](https://en.wikipedia.org/wiki/USNS_Rose_Knot_(T-AGM-14))?)
 * Canary Islands (CYI)
 * Kano (KNO)
 * Zanzibar (ZZB)
-* Indian Ocean Ship (IOS)
+* Indian Ocean Ship (IOS) ([Coastal Sentry Quebec](https://en.wikipedia.org/wiki/USNS_Coastal_Sentry_(T-AGM-15)))
 * Muchea (MUC): **Gene Duret** (surname from 05 58 22)
 * Woomera (WOM)
 * Canton (CTN): **George** (Maybe? Based on 01 13 17)
@@ -16,10 +17,12 @@ Each ground station seems to have its own cap com. The page header indicates whi
 * Guaymas (GYM): **Scott**
 * California (CAL): **John** (Glenn? Based on 03 00 32, firefly discussion)
 * Pacific Command Ship (PCS): **Al** (Based on 05 42 33 & 07 16 11)
-* Watertown (WAT)
-* Quito (QUITO)
+* Watertown (WAT) ([this one?](https://en.wikipedia.org/wiki/Watertown_Air_Force_Station))
+* Quito (QUITO) (a ship?)
 
-Note: Gordon Cooper was backup P, hence not in a Capcom role.
+Notes: Gordon Cooper was backup P, hence not in a Capcom role. GYM is actually east of CAL.
+
+Is PCS the same as POS (Pacific Ocean Ship) as per [wikipedia's Mercury Tracking Network map](https://en.wikipedia.org/wiki/File:Mercury_Tracking_Network_2.png)?
 
 Other people occasionally speak too:
 
