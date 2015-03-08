@@ -122,6 +122,8 @@ Misidentified speakers:
 
 * 06 22 34 - 06 22 48 -- is a com tech instead of a cap com; transcript says `CC`, but speaker identifies as “Cape Cap Tech” and Wally calls him Murph, which we see at 07 52 33 is the name of the Cape com tech.
 
+* 07 22 53 claims it's all P, but the last sentence makes no sense and is presumably one of the CCs (Hawaii?).
+
 Footnotes:
 
 * 09 14 01 - footnote attached to speaker's name, which will probably mess with our transcript format.
