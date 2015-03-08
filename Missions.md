@@ -16,7 +16,7 @@ A quick idea of who is working on which missions. If you want to help out on a m
 
 ### Believed transcript complete but unreleased
 
- * Gemini 4: [[Greg Roodt|http://github.com/groodt/]] Basic _meta and TEC done. (Is this true? JA can find pp1-199, cleaned by Jeremy Weatherford, but nothing else.)
+ * Gemini 4: [[Greg Roodt|http://github.com/groodt/]]: [Basic _meta and TEC done](https://github.com/groodt/Spacelog/tree/g4/missions/g4/transcripts).
  * Apollo 8: [[Jeremy Weatherford|http://github.com/jweather/]] done p1-599.  [[Greg Roodt|http://github.com/groodt/]] done p600-p756.
  * Apollo 11: [[Matthew Somerville|http://github.com/dracos/]] done TEC, CM (TEC released)
 
