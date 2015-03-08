@@ -50,6 +50,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 * 05 46 18
 * 06 09 09
 * 07 53 49 (buenas dias, y'all)
+* 08 49 17
 * 08 50 12
 * 09 16 27 (after landing)
 * 09 17 33
