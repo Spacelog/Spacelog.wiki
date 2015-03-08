@@ -9,14 +9,15 @@ Note that when choosing transcripts to clean up, the ones with timestamps (GET, 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you (or add yourself).
 
  * Mercury-Atlas 8: being group cleaned on [Kallisto](http://kallisto.tartarus.org/).
- * Gemini 5: Edward Terry is starting to look at this.
+ * Gemini VI-A: up next for Kallisto.
+ * Gemini V: Edward Terry is starting to look at this.
  * Apollo 10: Phil Comeau done 1-199 and Serge Burdet done 200-253; Ben Burry working on pages 400-499; space for others to get stuck in say at p500. 
  * Apollo 15: Gavin Bell starting with CM & LM; suggest everyone else steer clear
  * Apollo 17: Ben Feist has been experimenting with OCR techniques with good results, so cleaning this should in theory be easier than previous Apollo missions
 
 ### Believed transcript complete but unreleased
 
- * Gemini 4: [[Greg Roodt|http://github.com/groodt/]]: [Basic _meta and TEC done](https://github.com/groodt/Spacelog/tree/g4/missions/g4/transcripts).
+ * Gemini IV: [[Greg Roodt|http://github.com/groodt/]]: [Basic _meta and TEC done](https://github.com/groodt/Spacelog/tree/g4/missions/g4/transcripts).
  * Apollo 8: [[Jeremy Weatherford|http://github.com/jweather/]] done p1-599.  [[Greg Roodt|http://github.com/groodt/]] done p600-p756.
  * Apollo 11: [[Matthew Somerville|http://github.com/dracos/]] done TEC, CM (TEC released)
 
