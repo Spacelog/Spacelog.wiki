@@ -3,7 +3,8 @@ Notes on the Gemini VI-A mission, on Kallisto.
 ## Capsule communicators
 
 Each ground station should have its own cap com. When they change between the stations, it's noted in the main text.
-00:09:59 Eliot (M. See [from](http://www-pao.ksc.nasa.gov/kscpao/history/gemini/gemini-6/gemini6a.htm) )
+
+* 00:09:59 Eliot (M. See [from](http://www-pao.ksc.nasa.gov/kscpao/history/gemini/gemini-6/gemini6a.htm) )
 
 
 
