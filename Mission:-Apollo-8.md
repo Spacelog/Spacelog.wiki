@@ -1,0 +1,144 @@
+### CAP COMs
+
+List: http://nasa.dataincubator.org/mission/apollo-8.html
+
+```
+00:00:05:02   Mike
+00:00:37:25
+00:01:31:25
+00:01:54:28
+00:03:38:00
+00:03:44:18
+00:04:05:40
+00:04:06:41
+00:04:14:08
+00:04:19:04
+00:04:26:37
+00:04:28:03
+00:04:31:22
+00:04:36:00
+00:04:37:37
+00:04:38:56
+00:05:07:22
+00:05:31:13
+00:05:36:10
+00:06:16:50
+
+00:09:12:24   Ken
+
+00:09:45:20   George
+
+00:21:09:27   Jerry
+
+01:00:54:32   Mike
+01:00:57:06
+01:01:01:31
+01:01:08:06
+01:06:07:00   Michael
+01:06:12:37   Mike
+
+01:06:22:37   Ken (sounded like start of a shift)
+01:07:24:45
+01:07:41:44
+01:07:43:22
+
+01:08:25:15   Gene (Kranz? But white team wasn't in the rotation for Apollo 8)
+
+01:09:35:24   Ken
+01:12:16:05
+01:12:18:08
+01:12:54:20
+01:12:57:43
+01:13:06:47
+01:14:00:06   (hand written note on transcript mentions Ken)
+
+01:15:38:11   Jerry
+01:16:08:43
+01:16:11:17
+01:17:37:44
+01:18:07:07
+01:19:30:25
+
+01:19:39:27   Flight director (probably Glynn Lunney; black team is on watch)
+01:19:42:28     Maybe mark all CAPCOM messages as FLIGHT?
+
+01:19:53:47   Jerry
+01:21:16:41
+01:23:40:57
+
+02:01:18:25   Mike
+02:01:19:24
+02:01:21:16
+02:02:08:25
+02:02:14:36
+02:02:17:10
+02:03:18:03
+02:03:55:06
+02:03:59:03
+02:04:05:08
+02:04:05:55
+02:04:56:21
+02:04:58:01
+02:05:34:43
+02:07:10:28
+02:07:17:24
+02:07:19:25
+02:07:23:35
+02:07:25:50
+02:07:45:10
+02:07:45:23
+
+02:08:10:09   Jerry
+02:08:10:12
+
+02:08:44:29   Ken
+02:09:19:21
+02:12:04:47
+02:13:58:21
+02:14:33:36
+02:14:40:06
+02:15:55:10
+
+02:16:38:19   Jerry (sounded like start of a shift)
+```
+
+## Possible homepage quotes:
+
+* 01:01:07:51
+* 01:01:11:48
+* 01:01:12:41
+* 02:04:54:11
+* 02:14:14:18
+
+## Possible key scenes
+
+* Trans lunar injection:  ~00:02:27:22
+* SIVB separation:  00:03:11:08 - 00:03:28:39
+* SIVB too close:  ~00:03:42:51
+* Course correction burn:  ~00:11:02:48
+* TV broadcast: 01:07:10:23 - 01:07:24:17 — http://www.youtube.com/watch?v=kCVZ-kwl_eY
+* TV broadcast 2: ~02:07:08:21 — http://www.youtube.com/watch?v=naLt6SUYK64
+
+## Media to look for:
+
+* 00:03:28:27 - SIVB
+* 00:03:35:49 - Earth
+* 00:03:56:35 - Big vent from SIVB
+* 00:04:55:12 - SIVB & Earth
+* 00:12:01:30 - Earth
+
+## Other issues
+
+### Fixes
+
+* s/POO/P00/
+* END OF TAPE
+* Page numbering?
+
+### Check once on website
+
+* 00:04:43:36
+
+### Two comm-techs both labelled as CT
+
+* 01:14:45:03
