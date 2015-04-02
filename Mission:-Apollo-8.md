@@ -138,6 +138,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * PAD
 * G&N
 * HP
+* DELTA-TIG
 
 ## Other issues
 
