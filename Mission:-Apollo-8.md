@@ -110,6 +110,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 01:01:12:41
 * 02:04:54:11
 * 02:14:14:18
+* 00:04:59:21
+* 00:04:59:24
 
 ## Possible key scenes
 
