@@ -113,7 +113,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 ## Possible key scenes
 
-* Trans lunar injection:  ~00:02:27:22
+* Trans lunar injection:  00:02:27:22 – 00:02:59:56
 * SIVB separation:  00:03:11:08 - 00:03:28:39
 * SIVB too close:  ~00:03:42:51
 * Course correction burn:  ~00:11:02:48
