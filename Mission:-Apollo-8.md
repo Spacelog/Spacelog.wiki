@@ -137,6 +137,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * SENS (context: "level SENS")
 * PAD
 * G&N
+* HP
 
 ## Other issues
 
