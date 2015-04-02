@@ -104,6 +104,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 ## Possible homepage quotes:
 
+* 00:00:56:55
 * 01:01:07:51
 * 01:01:11:48
 * 01:01:12:41
@@ -126,6 +127,15 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 00:03:56:35 - Big vent from SIVB
 * 00:04:55:12 - SIVB & Earth
 * 00:12:01:30 - Earth
+
+## Glossary terms
+
+The following terms aren't in the "space" or "apollo" shared glossaries.
+
+* SEP
+* POGO
+* SENS (context: "level SENS")
+* PAD
 
 ## Other issues
 
