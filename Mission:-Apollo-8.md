@@ -145,6 +145,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * G&N
 * HP
 * DELTA-TIG
+* LOX (context: "LOX dump")
 
 ## Other issues
 
