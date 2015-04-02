@@ -127,6 +127,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * [AS08-16-2583](http://images.jsc.nasa.gov/luceneweb/caption.jsp?photoId=AS08-16-2583)
     * [AS08-16-2584](http://images.jsc.nasa.gov/luceneweb/caption.jsp?photoId=AS08-16-2584)
 * 00:03:35:49 - Earth
+    * [AS08-16-2588](http://images.jsc.nasa.gov/luceneweb/caption.jsp?photoId=AS08-16-2588)
 * 00:03:56:35 - Big vent from SIVB
 * 00:04:55:12 - SIVB & Earth
 * 00:12:01:30 - Earth
