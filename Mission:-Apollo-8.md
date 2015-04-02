@@ -123,6 +123,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 ## Media to look for:
 
 * 00:03:28:27 - SIVB
+    * [AS08-16-2582](http://images.jsc.nasa.gov/luceneweb/caption.jsp?photoId=AS08-16-2582)
+    * [AS08-16-2583](http://images.jsc.nasa.gov/luceneweb/caption.jsp?photoId=AS08-16-2583)
+    * [AS08-16-2584](http://images.jsc.nasa.gov/luceneweb/caption.jsp?photoId=AS08-16-2584)
 * 00:03:35:49 - Earth
 * 00:03:56:35 - Big vent from SIVB
 * 00:04:55:12 - SIVB & Earth
