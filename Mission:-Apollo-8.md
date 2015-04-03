@@ -28,6 +28,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 00:09:45:20   George
 
+00:09:51:25   Charlie (only word in a cut-off transmission, could be a letter C or a name)
+
 00:21:09:27   Jerry
 
 01:00:54:32   Mike
