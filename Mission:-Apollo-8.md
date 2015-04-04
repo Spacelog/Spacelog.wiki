@@ -32,6 +32,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 00:21:09:27   Jerry
 
+00:21:41:31   "Good morning, Frank" -- Frank's not been sleeping; new CAPCOM?
+
 01:00:54:32   Mike
 01:00:57:06
 01:01:01:31
