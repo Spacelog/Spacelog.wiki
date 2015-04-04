@@ -150,6 +150,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * LOX (context: "LOX dump")
 * CPA
 * CAL (context: "CAL curves")
+* UCDA
 
 ## Other issues
 
