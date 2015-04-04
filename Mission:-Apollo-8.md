@@ -154,6 +154,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * UCDA
 * MPAD
 * PCM HIGH (context: a "TELEMETRY INPUT SWITCH" setting)
+* MOKR
 
 ## Other issues
 
