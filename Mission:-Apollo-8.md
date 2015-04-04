@@ -148,6 +148,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * HP
 * DELTA-TIG
 * LOX (context: "LOX dump")
+* CPA
 
 ## Other issues
 
