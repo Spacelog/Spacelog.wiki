@@ -158,6 +158,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * MPAD
 * PCM HIGH (context: a "TELEMETRY INPUT SWITCH" setting)
 * MOKR
+* PU (context: "PU valve temperature")
 
 ## Other issues
 
