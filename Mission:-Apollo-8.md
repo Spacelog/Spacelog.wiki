@@ -40,6 +40,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 01:01:08:06
 01:06:07:00   Michael
 01:06:12:37   Mike
+01:06:12:43
 
 01:06:22:37   Ken (sounded like start of a shift)
 01:07:24:45
