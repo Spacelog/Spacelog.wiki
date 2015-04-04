@@ -119,14 +119,23 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 00:11:49:16
 * 00:13:28:22
 
-## Possible key scenes
+## Phases and possible key scenes
 
-* Trans lunar injection:  00:02:27:22 – 00:02:59:56
-* SIVB separation:  00:03:11:08 - 00:03:28:39
-* SIVB too close:  ~00:03:42:51
-* Course correction burn:  ~00:11:02:48
-* TV broadcast: 01:07:10:23 - 01:07:24:17 — http://www.youtube.com/watch?v=kCVZ-kwl_eY
-* TV broadcast 2: ~02:07:08:21 — http://www.youtube.com/watch?v=naLt6SUYK64
+1. Launch
+2. Earth orbit
+    * Trans lunar injection:  00:02:27:22 – 00:02:59:56
+3. To the Moon
+    * SIVB separation:  00:03:11:08 - 00:03:28:39
+    * SIVB too close:  ~00:03:42:51
+    * Course correction burn:  ~00:11:02:48
+    * TV broadcast: 01:07:10:23 - 01:07:24:17 — http://www.youtube.com/watch?v=kCVZ-kwl_eY
+    * TV broadcast 2: ~02:07:08:21 — http://www.youtube.com/watch?v=naLt6SUYK64
+4. Lunar orbit
+    * Earth rise photo (if we can figure out when it was taken)
+    * Reading from the Bible
+5. Towards Earth
+6. Reentry
+7. Splashdown
 
 ## Media to look for:
 
