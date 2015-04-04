@@ -149,6 +149,10 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 00:04:55:12 - SIVB & Earth
 * 00:12:01:30 - Earth
 
+## Good images (backgrounds, phase images, avatars, etc.)
+
+* http://upload.wikimedia.org/wikipedia/commons/d/dc/AS8-13-2329.jpg
+
 ## Glossary terms
 
 The following terms aren't in the "space" or "apollo" shared glossaries.
