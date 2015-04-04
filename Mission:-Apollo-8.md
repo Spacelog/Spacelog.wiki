@@ -152,6 +152,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * CPA
 * CAL (context: "CAL curves")
 * UCDA
+* MPAD
 
 ## Other issues
 
