@@ -176,6 +176,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * RTC
 * AGC
 * FM
+* ALC
 
 ## Other issues
 
