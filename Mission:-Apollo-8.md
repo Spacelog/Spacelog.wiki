@@ -153,6 +153,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * CAL (context: "CAL curves")
 * UCDA
 * MPAD
+* PCM HIGH (context: a "TELEMETRY INPUT SWITCH" setting)
 
 ## Other issues
 
