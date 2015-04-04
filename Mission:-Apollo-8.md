@@ -174,6 +174,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * PU (context: "PU valve temperature")
 * RTC
 * AGC
+* FM
 
 ## Other issues
 
