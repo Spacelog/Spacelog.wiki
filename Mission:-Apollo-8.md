@@ -173,6 +173,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * MOKR
 * PU (context: "PU valve temperature")
 * RTC
+* AGC
 
 ## Other issues
 
