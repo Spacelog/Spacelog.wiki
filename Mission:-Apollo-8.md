@@ -178,6 +178,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * FM
 * ALC
 * ASA
+* AEC (context: "AEC leader", related to noise during a comm check)
 
 ## Other issues
 
