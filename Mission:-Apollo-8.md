@@ -181,6 +181,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * ASA
 * AEC (context: "AEC leader", related to noise during a comm check)
 * PC: Pericynthian
+* GERU
 
 ## Other issues
 
