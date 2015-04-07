@@ -180,6 +180,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * ALC
 * ASA
 * AEC (context: "AEC leader", related to noise during a comm check)
+* PC: Pericynthian
 
 ## Other issues
 
