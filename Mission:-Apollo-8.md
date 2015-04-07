@@ -69,6 +69,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 01:19:53:47   Jerry
 01:21:16:41
+01:22:32:13
 01:23:40:57
 
 02:01:18:25   Mike
