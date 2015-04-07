@@ -4,7 +4,13 @@ More in depth information about participating in Spacelog is in the source code 
 
 Note that when choosing transcripts to clean up, the ones with timestamps (GET, Ground Elapsed Time) are easier for us to work with as the system is already set up for this. Usually the "TEC" transcript is the one that enables us to get a mission up. (Sometimes "TE2" or something that integrates the onboard voice recorder with the Air-to-Ground communications is easier to work with.)
 
-## Mission claims
+## Mission status
+
+Missions are now tracked on this Trello board: https://trello.com/b/g3qm266Q/missions
+
+---
+
+*The following information pre-dates the Trello board, and may become out of date.*
 
 A quick idea of who is working on which missions. If you want to help out on a mission that's claimed, get in touch with us and we'll figure out how to coordinate people. If you want to claim one not on this list, just let us know and we'll add you (or add yourself).
 
