@@ -72,6 +72,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 01:22:32:13
 01:23:40:57
 
+02:01:17:07   (Start of the conversation where Mike's name is first used for this shift)
 02:01:18:25   Mike
 02:01:19:24
 02:01:21:16
