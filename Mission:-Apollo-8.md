@@ -47,7 +47,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 01:07:41:44
 01:07:43:22
 
-01:08:25:15   Gene (Kranz? But white team wasn't in the rotation for Apollo 8)
+01:08:25:15   Gene (Kranz? But white team wasn't in the rotation for Apollo 8; more likely Gene Cernan)
 
 01:09:35:24   Ken
 01:12:16:05
