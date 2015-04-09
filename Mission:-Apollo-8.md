@@ -126,10 +126,10 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 ## Phases and possible key scenes
 
-1. Launch
-2. Earth orbit
+1. Launch (00:00:00:00 – 00:00:11:30)
+2. Earth orbit (00:00:11:31 – 00:02:59:56)
     * Trans lunar injection:  00:02:27:22 – 00:02:59:56
-3. To the Moon
+3. To the Moon (00:02:59:57 – …)
     * SIVB separation:  00:03:11:08 - 00:03:28:39
     * SIVB too close:  ~00:03:42:51
     * Course correction burn:  ~00:11:02:48
