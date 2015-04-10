@@ -133,8 +133,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * SIVB separation:  00:03:11:08 - 00:03:28:39
     * SIVB too close:  ~00:03:42:51
     * Course correction burn:  ~00:11:02:48
-    * TV broadcast: 01:07:10:23 - 01:07:24:17 — http://www.youtube.com/watch?v=kCVZ-kwl_eY
-    * TV broadcast 2: ~02:07:08:21 — http://www.youtube.com/watch?v=naLt6SUYK64
+    * TV broadcast: 01:07:10:23 – 01:07:24:17: https://www.youtube.com/watch?v=kCVZ-kwl_eY
+    * TV broadcast 2 (pt 1): 02:07:07:36 – 02:07:17:51: https://www.youtube.com/watch?v=1AsPkhfzfBw
+    * TV broadcast 2 (pt 2): 02:07:18:03 – 02:07:28:55: https://www.youtube.com/watch?v=1AsPkhfzfBw
 4. Lunar orbit
     * Earth rise photo (if we can figure out when it was taken)
     * Reading from the Bible
