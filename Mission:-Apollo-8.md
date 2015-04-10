@@ -195,11 +195,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 
 * s/POO/P00/
 * END OF TAPE
-* Page numbering?
-
-### Check once on website
-
-* 00:04:43:36
+* Page numbering
 
 ### Two comm-techs both labelled as CT
 
