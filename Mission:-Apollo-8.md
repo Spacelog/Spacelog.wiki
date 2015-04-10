@@ -94,7 +94,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 02:07:25:50
 02:07:45:10
 02:07:45:23
+02:08:10:06   (End of Mike's shift, confirmed with the audio)
 
+02:08:10:06   (Beginning of Jerry's shift, confirmed with the audio)
 02:08:10:09   Jerry
 02:08:10:12
 
