@@ -188,7 +188,8 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * ASA
 * AEC (context: "AEC leader", related to noise during a comm check)
 * PC: Pericynthian
-* GERU
+* GERU (AFJ doesn't know what this means)
+* REV e.g. "REV 2": Possibly "revolution number 2", meaning "the second lunar orbit"
 
 ## Other issues
 
