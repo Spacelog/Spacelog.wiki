@@ -107,7 +107,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 02:14:33:36
 02:14:40:06
 02:15:55:10
+02:15:55:16   (Last log line of Ken's shift)
 
+02:16:38:09   (Start of the conversation where Jerry is mentioned)
 02:16:38:19   Jerry (sounded like start of a shift)
 ```
 
