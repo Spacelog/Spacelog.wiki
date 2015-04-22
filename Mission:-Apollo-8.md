@@ -112,6 +112,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 02:16:38:09   (Start of the conversation where Jerry is mentioned)
 02:16:38:19   Jerry (sounded like start of a shift)
 02:18:42:11
+02:18:55:56
 ```
 
 ## Possible homepage quotes:
