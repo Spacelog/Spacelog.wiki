@@ -12,6 +12,8 @@ Each ground station should have its own cap com. When they change between the st
 
 Nice moments that we might want to pull out on the mission's homepage.
 
+ * 01:20:36 Schirra: "Apparently all the sunrises are going to be on Tom's side but you can't fix that."
+
 ## Key moments
 
 Parts of the transcript that are worth highlighting.
