@@ -113,6 +113,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 02:16:38:19   Jerry (sounded like start of a shift)
 02:18:42:11
 02:18:55:56
+02:18:55:59
 ```
 
 ## Possible homepage quotes:
@@ -194,6 +195,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * PC: Pericynthian
 * GERU (AFJ doesn't know what this means)
 * REV e.g. "REV 2": Possibly "revolution number 2", meaning "the second lunar orbit"
+* TM (telemetry?)
 
 ## Other issues
 
