@@ -178,6 +178,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * G&N
 * HP
 * DELTA-TIG
+* TIG
 * LOX (context: "LOX dump")
 * CPA
 * CAL (context: "CAL curves")
