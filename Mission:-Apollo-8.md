@@ -199,6 +199,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * REV e.g. "REV 2": Possibly "revolution number 2", meaning "the second lunar orbit"
 * TM (telemetry?)
 * TLM (context: computer setting, "TLM to BLOCK")
+* MC&W: Master Caution and Warning (probably, I've not checked)
 
 ## Other issues
 
