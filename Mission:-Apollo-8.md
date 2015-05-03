@@ -211,11 +211,10 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 
 ## Other issues
 
-### Fixes
+### Fixes still to do
 
-* s/POO/P00/
-* END OF TAPE
 * Page numbering
+* Can we do timestamps with `_extra` but no speech? Would work well for lunar orbit markers (`BEGIN LUNAR REV`)
 
 ### Two comm-techs both labelled as CT
 
