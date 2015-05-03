@@ -197,6 +197,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * GERU (AFJ doesn't know what this means)
 * REV e.g. "REV 2": Possibly "revolution number 2", meaning "the second lunar orbit"
 * TM (telemetry?)
+* TLM (telemetry? translunar something?)
 
 ## Other issues
 
