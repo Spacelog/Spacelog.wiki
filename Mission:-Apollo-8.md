@@ -131,6 +131,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 02:04:54:11
 * 02:14:14:18
 * 02:19:58:01
+* 02:20:04:32
 
 ## Phases and possible key scenes
 
@@ -145,6 +146,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * TV broadcast 2 (pt 1): 02:07:07:36 – 02:07:17:51: https://www.youtube.com/watch?v=1AsPkhfzfBw
     * TV broadcast 2 (pt 2): 02:07:18:03 – 02:07:28:55: https://www.youtube.com/watch?v=1AsPkhfzfBw
     * Course correction burn (MCC4; 2 & 3 were skipped): 02:12:51:56 – 02:13:01:08
+    * LOI: 02:20:04:07 – ?
 4. Lunar orbit
     * Earth rise photo (if we can figure out when it was taken)
     * Reading from the Bible
