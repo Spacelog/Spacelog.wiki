@@ -138,7 +138,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 1. Launch (00:00:00:00 – 00:00:11:30)
 2. Earth orbit (00:00:11:31 – 00:02:59:56)
     * Trans lunar injection:  00:02:27:22 – 00:02:59:56
-3. To the Moon (00:02:59:57 – …)
+3. To the Moon (00:02:59:57 – 02:20:58:00)
     * SIVB separation:  00:03:11:08 - 00:03:28:39
     * SIVB too close:  ~00:03:42:51
     * Course correction burn (MCC1):  ~00:11:02:48
@@ -146,8 +146,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * TV broadcast 2 (pt 1): 02:07:07:36 – 02:07:17:51: https://www.youtube.com/watch?v=1AsPkhfzfBw
     * TV broadcast 2 (pt 2): 02:07:18:03 – 02:07:28:55: https://www.youtube.com/watch?v=1AsPkhfzfBw
     * Course correction burn (MCC4; 2 & 3 were skipped): 02:12:51:56 – 02:13:01:08
-    * LOI: 02:20:04:07 – ?
-4. Lunar orbit
+    * LOI: 02:20:04:07 – 02:20:58:00
+4. Lunar orbit (02:21:32:02 – …)
     * Earth rise photo (if we can figure out when it was taken)
     * Reading from the Bible
 5. Towards Earth
