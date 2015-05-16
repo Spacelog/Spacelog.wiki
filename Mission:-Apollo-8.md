@@ -211,6 +211,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * TM (telemetry?)
 * TLM (context: computer setting, "TLM to BLOCK")
 * MC&W: Master Caution and Warning (probably, I've not checked)
+* LV (context: "we have the CSM vector in starting on the LV")
 
 ## Other issues
 
