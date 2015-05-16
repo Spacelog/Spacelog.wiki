@@ -4,6 +4,8 @@ Notes on the Gemini IV mission, on Kallisto.
 
 Each ground station should have its own cap com. When they change between the stations, it's noted in the main text.
 
+* 47 28 32: Gus
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
