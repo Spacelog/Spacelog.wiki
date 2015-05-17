@@ -180,6 +180,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 00:03:56:35 - Big vent from SIVB
 * 00:04:55:12 - SIVB & Earth
 * 00:12:01:30 - Earth
+* 03:02:42:05 - Description of photos taken during the first two lunar orbits
 
 ## Good images (backgrounds, phase images, avatars, etc.)
 
