@@ -118,6 +118,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 02:22:49:18
 02:23:45:18
 02:23:49:19
+
+03:02:11:38   (Start of the conversation where Mike is mentioned)
+03:02:11:42   Michael (sounded like start of a shift)
 ```
 
 ## Possible homepage quotes:
