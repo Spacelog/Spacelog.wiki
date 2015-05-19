@@ -157,6 +157,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:12:00:26   "That's Ken isn't it?"
 03:12:08:42   Ken
 03:12:29:01
+03:12:30:55
 ```
 
 ## Possible homepage quotes:
