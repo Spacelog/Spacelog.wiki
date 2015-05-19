@@ -147,6 +147,15 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:10:13:41
 03:10:18:12
 03:10:24:14
+03:10:31:06
+03:10:36:04
+03:10:51:53
+03:10:54:59   (last line of Mike's shift, probably)
+
+03:11:42:18   (first line of Ken's shift, probably)
+03:11:59:52   Jerry
+03:12:00:26   "That's Ken isn't it?"
+03:12:08:42   Ken
 ```
 
 ## Possible homepage quotes:
