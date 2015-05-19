@@ -201,8 +201,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 4. Lunar orbit (02:21:32:02 – …)
     * Earth rise photo (if we can figure out when it was taken)
     * Reading from the Bible
-    * TV broadcast 3 (pt 1): ? – ?: https://www.youtube.com/watch?v=n3_NxwMY_tQ
-    * TV broadcast 3 (pt 2): ? – ?: https://www.youtube.com/watch?v=C7SQnxLCgOQ
+    * TV broadcast 3 (pt 1): 03:13:43:03 – 03:13:55:16: https://www.youtube.com/watch?v=n3_NxwMY_tQ
+    * TV broadcast 3 (pt 2): 03:13:55:58 – ?: https://www.youtube.com/watch?v=C7SQnxLCgOQ
 5. Towards Earth
 6. Reentry
 7. Splashdown
