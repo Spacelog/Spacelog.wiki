@@ -136,6 +136,10 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:06:27:08
 03:06:29:29
 03:06:34:46   Michael
+03:06:38:42   Mike
+03:08:07:56
+03:08:08:03
+03:08:23:31
 ```
 
 ## Possible homepage quotes:
@@ -231,6 +235,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * TLM (context: computer setting, "TLM to BLOCK")
 * MC&W: Master Caution and Warning (probably, I've not checked)
 * LV (context: "we have the CSM vector in starting on the LV")
+* TCA (context: timings for events during a lunar orbit, "TCA for B-1")
 
 ## Other issues
 
