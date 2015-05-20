@@ -162,6 +162,15 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:12:42:08
 03:13:59:25
 03:14:10:34
+03:14:11:18
+03:14:16:17
+03:14:21:12
+03:14:26:54
+03:14:52:21
+03:15:40:57
+03:15:44:33
+03:16:31:20
+03:16:32:20
 ```
 
 ## Possible homepage quotes:
@@ -185,6 +194,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 02:23:46:26
 * 03:08:26:55
 * 03:12:39:52
+* 03:17:34:25
 
 ## Phases and possible key scenes
 
@@ -200,12 +210,12 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * TV broadcast 2 (pt 2): 02:07:18:03 – 02:07:28:55: https://www.youtube.com/watch?v=1AsPkhfzfBw
     * Course correction burn (MCC4; 2 & 3 were skipped): 02:12:51:56 – 02:13:01:08
     * LOI: 02:20:04:07 – 02:20:58:00
-4. Lunar orbit (02:21:32:02 – …)
+4. Lunar orbit (02:21:32:02 – 03:16:51:01)
     * Earth rise photo (if we can figure out when it was taken)
     * TV broadcast 3 (pt 1): 03:13:43:03 – 03:13:55:16: https://www.youtube.com/watch?v=n3_NxwMY_tQ
     * TV broadcast 3 (pt 2): 03:13:55:58 – 03:14:08:07: https://www.youtube.com/watch?v=C7SQnxLCgOQ
     * Reading from the Bible: 03:14:06:56 – 03:14:08:07
-5. Towards Earth
+5. Towards Earth (03:17:31:12 – …)
 6. Reentry
 7. Splashdown
 
@@ -260,6 +270,8 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * MC&W: Master Caution and Warning (probably, I've not checked)
 * LV (context: "we have the CSM vector in starting on the LV")
 * TCA (context: timings for events during a lunar orbit, "TCA for B-1")
+* triple bias (context: "we've checked your triple bias, and there's no change")
+* double umbra (context: something expected to occur at 03:17:07:15)
 
 ## Other issues
 
