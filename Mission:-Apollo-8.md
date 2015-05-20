@@ -171,6 +171,19 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:15:44:33
 03:16:31:20
 03:16:32:20
+03:17:36:33
+03:17:53:31   (last log line before Deke)
+
+03:17:54:06   Deke (just briefly, to say merry Christmas)
+03:17:55:07   (last log line in the conversation with Deke)
+
+03:17:57:01   (first log line after Deke, probably back to Ken)
+03:17:59:30   (last log line before Jack)
+
+03:17:59:31   Typhoid Jack (PAO says Jack Schmitt)
+03:18:01:52   (last log line in the conversation with Jack, probably)
+
+03:18:07:21   (first log line after Jack, probably back to Ken)
 ```
 
 ## Possible homepage quotes:
@@ -216,6 +229,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * TV broadcast 3 (pt 2): 03:13:55:58 – 03:14:08:07: https://www.youtube.com/watch?v=C7SQnxLCgOQ
     * Reading from the Bible: 03:14:06:56 – 03:14:08:07
 5. Towards Earth (03:17:31:12 – …)
+    * Spoof version of <cite>The Night Before Christmas</cite>: 03:17:59:31 – 03:18:01:38
 6. Reentry
 7. Splashdown
 
