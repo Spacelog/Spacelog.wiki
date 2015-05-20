@@ -192,6 +192,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:19:53:16   (probably the last log line of Ken's shift: PAO mentions a shift change at 03:20:14)
 
 03:20:22:22   (first log line of the next shift; Glynn Lunney's team according to PAO)
+03:21:01:23   Jerry
 ```
 
 ## Possible homepage quotes:
