@@ -184,6 +184,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:18:01:52   (last log line in the conversation with Jack, probably)
 
 03:18:07:21   (first log line after Jack, probably back to Ken)
+03:19:10:22   Ken
 ```
 
 ## Possible homepage quotes:
