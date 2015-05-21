@@ -329,6 +329,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * double umbra (context: something expected to occur at 03:17:07:15)
 * VEI
 * TPIR (maybe related to TPI?)
+* VABABR, or VABD (possibly a joke? Something to do with the PRD)
 
 ## Other issues
 
