@@ -301,6 +301,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * triple bias (context: "we've checked your triple bias, and there's no change")
 * double umbra (context: something expected to occur at 03:17:07:15)
 * VEI
+* TPIR (maybe related to TPI?)
 
 ## Other issues
 
