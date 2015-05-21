@@ -202,6 +202,12 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:02:05:28
 04:02:06:53
 04:02:58:01
+04:04:13:56
+04:04:41:47
+04:04:50:21
+04:04:54:25   Carr
+04:04:55:58   Jerry
+04:05:03:29
 ```
 
 ## Possible homepage quotes:
