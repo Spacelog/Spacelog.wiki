@@ -209,6 +209,12 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:04:55:58   Jerry
 04:05:03:29
 04:05:29:28
+04:05:41:18
+04:05:41:32   (Last log line before conversation mentioning Mike)
+
+04:05:51:03   (First log line in conversation with Mike)
+04:05:51:13   Michael
+04:06:07:13
 ```
 
 ## Possible homepage quotes:
