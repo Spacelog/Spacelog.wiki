@@ -194,6 +194,10 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:20:22:22   (first log line of the next shift; Glynn Lunney's team according to PAO)
 03:21:01:23   Jerry
 03:23:29:01
+03:23:43:55
+04:00:33:49
+04:00:33:52
+04:00:35:25
 ```
 
 ## Possible homepage quotes:
@@ -296,6 +300,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * TCA (context: timings for events during a lunar orbit, "TCA for B-1")
 * triple bias (context: "we've checked your triple bias, and there's no change")
 * double umbra (context: something expected to occur at 03:17:07:15)
+* VEI
 
 ## Other issues
 
