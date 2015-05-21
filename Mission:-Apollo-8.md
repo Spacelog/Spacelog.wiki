@@ -272,6 +272,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * Reading from the Bible: 03:14:06:56 – 03:14:08:07
 5. Towards Earth (03:17:31:12 – …)
     * Spoof version of <cite>The Night Before Christmas</cite>: 03:17:59:31 – 03:18:01:38
+    * Course correction burn (MCC5): 04:07:57:14 – 04:08:02:33
 6. Reentry
 7. Splashdown
 
