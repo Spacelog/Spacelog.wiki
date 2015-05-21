@@ -240,6 +240,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 03:12:39:52
 * 03:17:34:25
 * 04:05:31:16
+* 04:06:08:39
 
 ## Phases and possible key scenes
 
