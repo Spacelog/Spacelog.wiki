@@ -226,6 +226,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:07:17:58
 04:08:07:16
 04:08:21:26
+04:08:23:46
 ```
 
 ## Possible homepage quotes:
@@ -252,6 +253,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 03:17:34:25
 * 04:05:31:16
 * 04:06:08:39
+* 04:08:31:01
 
 ## Phases and possible key scenes
 
@@ -275,6 +277,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 5. Towards Earth (03:17:31:12 – …)
     * Spoof version of <cite>The Night Before Christmas</cite>: 03:17:59:31 – 03:18:01:38
     * Course correction burn (MCC5): 04:07:57:14 – 04:08:02:33
+    * TV broadcast 4: 04:08:23:56 – ?: https://www.youtube.com/watch?v=1EH1cRY0QMM
 6. Reentry
 7. Splashdown
 
