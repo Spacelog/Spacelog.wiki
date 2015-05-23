@@ -252,7 +252,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:13:01:08
 04:13:12:20
 04:13:13:08
-04:13:16:14
+04:13:16:14   Micheal
+04:13:17:55   Mike
 ```
 
 ## Possible homepage quotes:
@@ -281,6 +282,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 04:06:08:39
 * 04:08:31:01
 * 04:13:17:03
+* 04:13:18:15
 
 ## Phases and possible key scenes
 
