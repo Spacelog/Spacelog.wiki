@@ -193,6 +193,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 03:20:22:22   (first log line of the next shift; Glynn Lunney's team according to PAO)
 03:21:01:23   Jerry
+03:23:21:22
+03:23:21:33
+03:23:22:02
 03:23:29:01
 03:23:43:55
 04:00:33:49
@@ -227,6 +230,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:08:07:16
 04:08:21:26
 04:08:23:46
+04:08:35:15
 ```
 
 ## Possible homepage quotes:
