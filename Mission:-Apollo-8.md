@@ -232,6 +232,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:08:23:46
 04:08:35:15
 04:08:45:36
+04:08:47:09
 ```
 
 ## Possible homepage quotes:
