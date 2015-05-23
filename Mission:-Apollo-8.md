@@ -255,6 +255,13 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:13:16:14   Micheal
 04:13:17:55   Mike
 04:13:20:53
+04:13:25:21   (probably the last line of Mike's shift)
+
+04:13:55:51   (first line of the conversation mentioning Ken)
+04:13:56:06   Ken
+04:13:59:20
+04:14:16:35
+04:14:18:30
 ```
 
 ## Possible homepage quotes:
