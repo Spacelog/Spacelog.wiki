@@ -354,6 +354,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * VEI
 * TPIR (maybe related to TPI?)
 * VABABR, or VABD (possibly a joke? Something to do with the PRD)
+* JOD: Junior Officer of the Day (from a hand written note on the transcript)
 
 ## Other issues
 
