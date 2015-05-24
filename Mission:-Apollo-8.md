@@ -289,6 +289,13 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:21:15:56
 04:21:25:13
 04:22:17:56   "We are getting ready for a shift turnover"
+04:22:21:04
+04:22:30:26
+04:22:33:41
+04:23:42:46   (probably the last line of Ken's shift)
+
+04:23:44:51   (first line of the conversation where Jerry is mentioned)
+04:23:44:58   Jerry
 ```
 
 ## Possible homepage quotes:
