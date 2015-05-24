@@ -283,6 +283,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:18:48:44   (Transcript says "Jim", but more likely to be "Ken". AFJ says "Ken".)
 04:18:54:35
 04:19:06:41
+04:19:52:17
+04:20:07:28
 ```
 
 ## Possible homepage quotes:
@@ -396,6 +398,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * TPIR (maybe related to TPI?)
 * VABABR, or VABD (possibly a joke? Something to do with the PRD)
 * JOD: Junior Officer of the Day (from a hand written note on the transcript)
+* DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 
 ## Other issues
 
