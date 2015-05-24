@@ -286,6 +286,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:19:52:17
 04:20:07:28
 04:20:54:58
+04:21:15:56
+04:21:25:13
+04:22:17:56   "We are getting ready for a shift turnover"
 ```
 
 ## Possible homepage quotes:
