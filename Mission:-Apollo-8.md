@@ -281,6 +281,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 04:18:28:47
 04:18:32:58
 04:18:48:44   (Transcript says "Jim", but more likely to be "Ken". AFJ says "Ken".)
+04:18:54:35
+04:19:06:41
 ```
 
 ## Possible homepage quotes:
