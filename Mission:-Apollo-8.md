@@ -454,6 +454,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
 * MA (context: PADs, e.g. "minus MA")
 * FAO (context: "we will have FAO check it")
+* CDU (context: "pitch CDU readout")
 
 ## Other issues
 
