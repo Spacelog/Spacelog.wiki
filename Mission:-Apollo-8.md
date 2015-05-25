@@ -321,6 +321,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 05:07:24:57
 05:07:27:40
 05:07:43:30
+05:08:01:59
+05:08:03:27
 ```
 
 ## Possible homepage quotes:
@@ -374,7 +376,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 5. Towards Earth (03:17:31:12 – …)
     * Spoof version of <cite>The Night Before Christmas</cite>: 03:17:59:31 – 03:18:01:38
     * Course correction burn (MCC5): 04:07:57:14 – 04:08:02:33
-    * TV broadcast 4: 04:08:23:56 – 04:08:33:35: https://www.youtube.com/watch?v=1EH1cRY0QMM
+    * TV broadcast 5: 04:08:23:56 – 04:08:33:35: https://www.youtube.com/watch?v=1EH1cRY0QMM
+    * TV broadcast 6: 05:08:01:13 – 05:08:05:27: https://www.youtube.com/watch?v=SzQ6XgbZH8Q
 6. Reentry
 7. Splashdown
 
@@ -438,6 +441,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
 * MA (context: PADs, e.g. "minus MA")
+* FAO (context: "we will have FAO check it")
 
 ## Other issues
 
