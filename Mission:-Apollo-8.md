@@ -330,6 +330,10 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 05:08:48:09
 05:08:55:40
 05:09:08:16
+05:09:13:20   (probably the last line of Jerry's shift, he just referred to "the next voice you hear")
+
+05:09:22:39   (first line of the new shift)
+05:09:22:46   Michael Collins
 ```
 
 ## Possible homepage quotes:
