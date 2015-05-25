@@ -346,6 +346,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 05:13:13:28
 05:14:38:02
 05:14:39:03
+05:14:41:02
 ```
 
 ## Possible homepage quotes:
@@ -468,6 +469,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * MA (context: PADs, e.g. "minus MA")
 * FAO (context: "we will have FAO check it")
 * CDU (context: "pitch CDU readout")
+* IFR (context: "use the IFR technique")
 
 ## Other issues
 
