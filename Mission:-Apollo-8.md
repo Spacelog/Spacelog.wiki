@@ -305,6 +305,13 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 05:01:08:29
 05:01:09:25   Ken (but this seems to be a mistake)
 05:01:11:20   Jerry
+05:03:23:48
+05:03:26:27
+05:03:31:10
+05:03:31:14
+05:03:33:24
+05:03:33:59
+05:04:02:26
 ```
 
 ## Possible homepage quotes:
