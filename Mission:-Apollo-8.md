@@ -300,6 +300,11 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 05:00:35:20
 05:00:42:43
 05:00:59:52
+05:01:01:17
+05:01:01:27
+05:01:08:29
+05:01:09:25   Ken (but this seems to be a mistake)
+05:01:11:20   Jerry
 ```
 
 ## Possible homepage quotes:
@@ -329,6 +334,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 04:08:31:01
 * 04:13:17:03
 * 04:13:18:15
+* 05:01:11:58
 
 ## Phases and possible key scenes
 
