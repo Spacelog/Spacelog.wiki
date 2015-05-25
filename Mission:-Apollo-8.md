@@ -334,6 +334,12 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 05:09:22:39   (first line of the new shift)
 05:09:22:46   Michael Collins
+05:10:14:30   Mike
+05:10:15:25
+05:10:17:58
+05:10:19:50
+05:12:05:03
+05:12:12:38
 ```
 
 ## Possible homepage quotes:
@@ -421,6 +427,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * G&N
 * HP
 * DELTA-TIG
+* DELTA-V<sub>T</sub>
 * TIG
 * LOX (context: "LOX dump")
 * CPA
