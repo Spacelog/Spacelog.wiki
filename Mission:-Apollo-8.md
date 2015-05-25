@@ -296,6 +296,10 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 04:23:44:51   (first line of the conversation where Jerry is mentioned)
 04:23:44:58   Jerry
+05:00:28:59
+05:00:35:20
+05:00:42:43
+05:00:59:52
 ```
 
 ## Possible homepage quotes:
@@ -411,6 +415,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * JOD: Junior Officer of the Day (from a hand written note on the transcript)
 * DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
+* MA (context: PADs, e.g. "minus MA")
 
 ## Other issues
 
