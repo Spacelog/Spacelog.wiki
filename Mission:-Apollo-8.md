@@ -418,7 +418,6 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * Course correction burn (MCC4; 2 & 3 were skipped): 02:12:51:56 – 02:13:01:08
     * LOI: 02:20:04:07 – 02:20:58:00
 4. Lunar orbit (02:21:32:02 – 03:16:51:01)
-    * Earth rise photo (if we can figure out when it was taken)
     * TV broadcast 3: 02:23:40:42 – 02:23:53:07: https://www.youtube.com/watch?v=jfoBzIpLDb0
     * TV broadcast 4 (pt 1): 03:13:43:03 – 03:13:55:16: https://www.youtube.com/watch?v=n3_NxwMY_tQ
     * TV broadcast 4 (pt 2): 03:13:55:58 – 03:14:08:07: https://www.youtube.com/watch?v=C7SQnxLCgOQ
@@ -442,6 +441,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 00:04:55:12 - SIVB & Earth
 * 00:12:01:30 - Earth
 * 03:02:42:05 - Description of photos taken during the first two lunar orbits
+* 03:03:47:30 - Earth rise photo (time according to the onboard transcript)
 
 ## Good images (backgrounds, phase images, avatars, etc.)
 
