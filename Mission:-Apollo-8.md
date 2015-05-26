@@ -371,6 +371,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 06:01:51:45
 06:01:52:28
 06:02:27:18
+06:03:02:03   (last log line of the mission)
 ```
 
 ## Possible homepage quotes:
