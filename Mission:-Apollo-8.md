@@ -347,6 +347,30 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 05:14:38:02
 05:14:39:03
 05:14:41:02
+05:15:07:34
+05:16:01:38
+05:16:03:40
+05:16:34:42   Micheal
+05:16:35:47   Mike
+05:18:19:38
+05:19:08:47
+05:19:08:57   (end of green team's final shift of the mission)
+
+05:19:19:04   (start of the next shift)
+05:19:29:48   Ken
+05:20:28:17
+05:20:36:38
+05:21:48:37
+05:22:01:31
+05:22:21:16
+05:22:21:36
+05:22:53:27
+05:22:57:17
+06:00:01:14
+06:00:01:45
+06:01:51:45
+06:01:52:28
+06:02:27:18
 ```
 
 ## Possible homepage quotes:
@@ -470,6 +494,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * FAO (context: "we will have FAO check it")
 * CDU (context: "pitch CDU readout")
 * IFR (context: "use the IFR technique")
+* RRT (context: "one minute to RRT", just before re-entry)
 
 ## Other issues
 
