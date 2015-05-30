@@ -23,13 +23,15 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 00:05:31:13
 00:05:36:10
 00:06:16:50
+00:06:28:17   (last log line of Mike's shift; PAO indicates a shift change at 00:06:29:00)
 
+00:06:32:42   (first log line of Ken's shift)
 00:09:12:24   Ken
-
-00:09:45:20   George
-
+00:09:45:20   George (AFJ marks the current cap com as Ken, though)
 00:09:51:25   Charlie (only word in a cut-off transmission, could be a letter C or a name)
+00:16:20:13   (last log line of Ken's shift: PAO indicates a change at 00:16:23:08)
 
+00:16:38:10   (first log line of Jerry's shift)
 00:21:09:27   Jerry
 
 00:21:41:31   "Good morning, Frank" -- Frank's not been sleeping; new CAPCOM?
@@ -491,7 +493,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
 * MA (context: PADs, e.g. "minus MA")
-* FAO (context: "we will have FAO check it")
+* FAO: Flight Activities Officer
 * CDU (context: "pitch CDU readout")
 * IFR (context: "use the IFR technique")
 * RRT (context: "one minute to RRT", just before re-entry)
