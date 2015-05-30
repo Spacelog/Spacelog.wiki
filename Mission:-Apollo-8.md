@@ -3,6 +3,7 @@
 List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 ```
+00:00:00:00
 00:00:05:02   Mike
 00:00:37:25
 00:01:31:25
@@ -27,15 +28,16 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 00:06:32:42   (first log line of Ken's shift)
 00:09:12:24   Ken
-00:09:45:20   George (AFJ marks the current cap com as Ken, though)
+00:09:45:20   George (AFJ marks the current cap com as Ken, even though the crew say "George" once)
 00:09:51:25   Charlie (only word in a cut-off transmission, could be a letter C or a name)
-00:16:20:13   (last log line of Ken's shift: PAO indicates a change at 00:16:23:08)
+00:16:20:13   (last log line of Ken's shift; PAO indicates a shift change at 00:16:23:08)
 
 00:16:38:10   (first log line of Jerry's shift)
 00:21:09:27   Jerry
+00:21:14:02   (last log line of Jerry's shift)
 
+00:21:41:24   (beginning of conversation with "Good morning, Frank")
 00:21:41:31   "Good morning, Frank" -- Frank's not been sleeping; new CAPCOM?
-
 01:00:54:32   Mike
 01:00:57:06
 01:01:01:31
@@ -43,14 +45,14 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 01:06:07:00   Michael
 01:06:12:37   Mike
 01:06:12:43
+01:06:13:06   (end of conversation mentioning Mike, next log line is ...)
 
+01:06:22:25   (... beginning of conversation mentioning Ken)
 01:06:22:37   Ken (sounded like start of a shift)
 01:07:24:45
 01:07:41:44
 01:07:43:22
-
-01:08:25:15   Gene (Kranz? But white team wasn't in the rotation for Apollo 8; more likely Gene Cernan)
-
+01:08:25:15   Gene (Kranz? But white team wasn't in the rotation for Apollo 8; AFJ says "means Ken")
 01:09:35:24   Ken
 01:12:16:05
 01:12:18:08
@@ -58,7 +60,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 01:12:57:43
 01:13:06:47
 01:14:00:06   (hand written note on transcript mentions Ken)
+01:14:49:01   (probably the end of Ken's shift)
 
+01:15:38:02   (beginning of conversation mentioning Jerry)
 01:15:38:11   Jerry
 01:16:08:43
 01:16:11:17
@@ -73,8 +77,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 01:21:16:41
 01:22:32:13
 01:23:40:57
+02:00:30:36   (probably end of Jerry's shift)
 
-02:01:17:07   (Start of the conversation where Mike's name is first used for this shift)
+02:01:16:34   (Start of the conversation where Mike's name is first used for this shift)
 02:01:18:25   Mike
 02:01:19:24
 02:01:21:16
@@ -98,10 +103,9 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 02:07:45:23
 02:07:51:10   (End of Mike's shift, confirmed with the audio)
 
-02:08:10:06   (Beginning of Jerry's shift, confirmed with the audio)
-02:08:10:09   Jerry
-02:08:10:12
-
+02:08:10:06   (Beginning of next shift, confirmed with the audio)
+02:08:10:09   Jerry (probably a mistake; the crew seem to have trouble telling Ken & Jerry apart)
+02:08:10:12   Jerry (probably a mistake; the crew seem to have trouble telling Ken & Jerry apart)
 02:08:44:29   Ken
 02:09:19:21
 02:12:04:47
@@ -191,7 +195,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 03:19:14:33
 03:19:36:11
 03:19:40:08
-03:19:53:16   (probably the last log line of Ken's shift: PAO mentions a shift change at 03:20:14)
+03:19:53:16   (probably the last log line of Ken's shift: PAO mentions a shift change at 03:20:14:00)
 
 03:20:22:22   (first log line of the next shift; Glynn Lunney's team according to PAO)
 03:21:01:23   Jerry
