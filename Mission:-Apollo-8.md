@@ -457,50 +457,50 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 The following terms aren't in the "space" or "apollo" shared glossaries.
 
-* SEP
-* POGO
-* SENS (context: "level SENS")
-* PAD
-* G&N
-* HP
-* DELTA-TIG
-* DELTA-V<sub>T</sub>
-* TIG
-* LOX (context: "LOX dump")
-* CPA
-* CAL (context: "CAL curves")
-* UCDA
-* MPAD
-* PCM HIGH (context: a "TELEMETRY INPUT SWITCH" setting)
-* MOKR
-* PU (context: "PU valve temperature")
-* RTC
+* AEC (context: "AEC leader", related to noise during a comm check)
 * AGC
-* FM
 * ALC
 * ASA
-* AEC (context: "AEC leader", related to noise during a comm check)
-* PC: Pericynthian
-* GERU (AFJ doesn't know what this means)
-* REV e.g. "REV 2": Possibly "revolution number 2", meaning "the second lunar orbit"
-* TM (telemetry?)
-* TLM (context: computer setting, "TLM to BLOCK")
-* MC&W: Master Caution and Warning (probably, I've not checked)
-* LV (context: "we have the CSM vector in starting on the LV")
-* TCA (context: timings for events during a lunar orbit, "TCA for B-1")
-* triple bias (context: "we've checked your triple bias, and there's no change")
-* double umbra (context: something expected to occur at 03:17:07:15)
-* VEI
-* TPIR (maybe related to TPI?)
-* VABABR, or VABD (possibly a joke? Something to do with the PRD)
-* JOD: Junior Officer of the Day (from a hand written note on the transcript)
+* CAL (context: "CAL curves")
+* CDU (context: "pitch CDU readout")
+* CPA
+* DELTA-TIG
+* DELTA-V<sub>T</sub>
 * DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
-* MA (context: PADs, e.g. "minus MA")
 * FAO: Flight Activities Officer
-* CDU (context: "pitch CDU readout")
+* FM
+* G&N
+* GERU (AFJ doesn't know what this means)
+* HP
 * IFR (context: "use the IFR technique")
+* JOD: Junior Officer of the Day (from a hand written note on the transcript)
+* LOX (context: "LOX dump")
+* LV (context: "we have the CSM vector in starting on the LV")
+* MA (context: PADs, e.g. "minus MA")
+* MC&W: Master Caution and Warning (probably, I've not checked)
+* MOKR
+* MPAD
+* PAD
+* PC: Pericynthian
+* PCM HIGH (context: a "TELEMETRY INPUT SWITCH" setting)
+* POGO
+* PU (context: "PU valve temperature")
+* REV e.g. "REV 2": Possibly "revolution number 2", meaning "the second lunar orbit"
 * RRT (context: "one minute to RRT", just before re-entry)
+* RTC
+* SENS (context: "level SENS")
+* SEP
+* ~~TCA: Time of closest approach~~
+* TIG
+* TLM (context: computer setting, "TLM to BLOCK")
+* TM (telemetry?)
+* TPIR (maybe related to TPI?)
+* UCDA
+* VABABR, or VABD (possibly a joke? Something to do with the PRD)
+* VEI
+* double umbra (context: something expected to occur at 03:17:07:15)
+* triple bias (context: "we've checked your triple bias, and there's no change")
 
 ## Other issues
 
