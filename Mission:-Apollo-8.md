@@ -449,6 +449,8 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 * 03:02:42:05 - Description of photos taken during the first two lunar orbits
 * 03:03:47:30 - Earth rise photo (time according to the onboard transcript)
 
+http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700005062.pdf is useful for placing photos (there are no precise timestamps, but photo IDs are mapped to the mission phase: TLC, TEC, Lunar rev 1, etc.)
+
 ## Good images (backgrounds, phase images, avatars, etc.)
 
 * http://upload.wikimedia.org/wikipedia/commons/d/dc/AS8-13-2329.jpg
