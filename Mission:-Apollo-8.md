@@ -461,18 +461,16 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * AGC
 * ALC
 * ASA
-* CAL (context: "CAL curves")
-* CDU (context: "pitch CDU readout")
-* CPA
-* DELTA-TIG
-* DELTA-V<sub>T</sub>
+* ~~CAL: Calibration angle~~
+* ~~CDU: Control data unit~~
+* CPA (AFJ doesn't know what this means)
 * DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
-* FAO: Flight Activities Officer
-* FM
-* G&N
+* ~~FAO: Flight Activities Officer~~
+* FM: Frequency Modulated
+* G&N: Guidance and Navigation
 * GERU (AFJ doesn't know what this means)
-* HP
+* HP: Perigee altitude
 * IFR (context: "use the IFR technique")
 * JOD: Junior Officer of the Day (from a hand written note on the transcript)
 * LOX (context: "LOX dump")
@@ -481,7 +479,7 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * MC&W: Master Caution and Warning (probably, I've not checked)
 * MOKR
 * MPAD
-* PAD
+* PAD: Voice Update
 * PC: Pericynthian
 * PCM HIGH (context: a "TELEMETRY INPUT SWITCH" setting)
 * POGO
@@ -492,7 +490,6 @@ The following terms aren't in the "space" or "apollo" shared glossaries.
 * SENS (context: "level SENS")
 * SEP
 * ~~TCA: Time of closest approach~~
-* TIG
 * TLM (context: computer setting, "TLM to BLOCK")
 * TM (telemetry?)
 * TPIR (maybe related to TPI?)
