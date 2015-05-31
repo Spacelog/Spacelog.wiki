@@ -462,17 +462,18 @@ Found in the Apollo 8 flight plan:
 * ~~CAL: Calibration angle~~
 * ~~CDU: Control data unit~~
 * ~~FAO: Flight Activities Officer~~
-* FM: Frequency Modulated
-* G&N: Guidance and Navigation
-* HP: Perigee altitude
-* PAD: Voice Update
-* PC: Pericynthian
-* PCM: Pulse Code Modulation
-* PU: Propellant Utilization
-* RTC: Real-Time Command
-* SEP: Separation
+* ~~FM: Frequency Modulated~~
+* ~~G&N: Guidance and Navigation~~
+* ~~HA: Apogee altitude~~
+* ~~HP: Perigee altitude~~
+* ~~PAD: Voice Update~~
+* ~~PC: Pericynthian~~
+* ~~PCM: Pulse Code Modulation~~
+* ~~PU: Propellant Utilization~~
+* ~~RTC: Real-Time Command~~
+* ~~SEP: Separation~~
 * ~~TCA: Time of closest approach~~
-* TLM: Telemetry
+* ~~TLM: Telemetry~~
 
 From context:
 
