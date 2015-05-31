@@ -457,40 +457,48 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
 
 The following terms aren't in the "space" or "apollo" shared glossaries.
 
+Found in the Apollo 8 flight plan:
+
+* ~~CAL: Calibration angle~~
+* ~~CDU: Control data unit~~
+* ~~FAO: Flight Activities Officer~~
+* FM: Frequency Modulated
+* G&N: Guidance and Navigation
+* HP: Perigee altitude
+* PAD: Voice Update
+* PC: Pericynthian
+* PCM: Pulse Code Modulation
+* PU: Propellant Utilization
+* RTC: Real-Time Command
+* SEP: Separation
+* ~~TCA: Time of closest approach~~
+* TLM: Telemetry
+
+From context:
+
+* JOD: Junior Officer of the Day (from a hand written note on the transcript)
+* MC&W: Master Caution and Warning
+* REV: Revolution (used to mean "lunar orbit", or "rotation of CSM in PTC")
+
+Still not figured out:
+
 * AEC (context: "AEC leader", related to noise during a comm check)
 * AGC
 * ALC
 * ASA
-* ~~CAL: Calibration angle~~
-* ~~CDU: Control data unit~~
 * CPA (AFJ doesn't know what this means)
 * DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
-* ~~FAO: Flight Activities Officer~~
-* FM: Frequency Modulated
-* G&N: Guidance and Navigation
 * GERU (AFJ doesn't know what this means)
-* HP: Perigee altitude
 * IFR (context: "use the IFR technique")
-* JOD: Junior Officer of the Day (from a hand written note on the transcript)
 * LOX (context: "LOX dump")
 * LV (context: "we have the CSM vector in starting on the LV")
 * MA (context: PADs, e.g. "minus MA")
-* MC&W: Master Caution and Warning (probably, I've not checked)
 * MOKR
 * MPAD
-* PAD: Voice Update
-* PC: Pericynthian
-* PCM HIGH (context: a "TELEMETRY INPUT SWITCH" setting)
 * POGO
-* PU (context: "PU valve temperature")
-* REV e.g. "REV 2": Possibly "revolution number 2", meaning "the second lunar orbit"
 * RRT (context: "one minute to RRT", just before re-entry)
-* RTC
 * SENS (context: "level SENS")
-* SEP
-* ~~TCA: Time of closest approach~~
-* TLM (context: computer setting, "TLM to BLOCK")
 * TM (telemetry?)
 * TPIR (maybe related to TPI?)
 * UCDA
