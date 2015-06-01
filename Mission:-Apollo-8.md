@@ -454,6 +454,7 @@ http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700005062.pdf is useful f
 ## Good images (backgrounds, phase images, avatars, etc.)
 
 * http://upload.wikimedia.org/wikipedia/commons/d/dc/AS8-13-2329.jpg
+* http://spaceflight.nasa.gov/gallery/images/apollo/apollo8/html/s68-55742.html — for the flight director role on the people page
 
 ## Glossary terms
 
@@ -520,3 +521,18 @@ Still not figured out:
 ### Two comm-techs both labelled as CT
 
 * 01:14:45:03
+
+## Other useful resources
+
+* http://klabs.org/history/ntrs_docs/manned/apollo/
+* http://images.jsc.nasa.gov/search/search.cgi?searchpage=true&to_day=1&from_year=1968&from_month=12&to_year=1969&datesearch=Go&from_day=1&to_month=1&hitsperpage=20&pageno=2
+* http://history.nasa.gov/ap08fj/index.htm (we have the editor's permission to use their transcript corrections)
+* http://www.ibiblio.org/apollo/Documents/FlightPlanApollo8-Martin-sects1-2.pdf (abbreviations: pp7)
+
+### Apollo guidance computer information
+
+* http://www.ibiblio.org/apollo/FabrizioPresentationPhotos/A17_VN_Checklist.png
+* http://en.wikipedia.org/wiki/Apollo_Guidance_Computer#/media/File:Agc_verb-noun-list.jpg
+* http://www.ibiblio.org/apollo/SamplePrograms.jpg
+* http://www.ibiblio.org/apollo/NARA-SW/R-577-sec4-rev6-intro.pdf (program list: pp41)
+* http://www.ibiblio.org/apollo/Documents/Apollo15_Colossus3_CMC_Data_Cards.pdf
