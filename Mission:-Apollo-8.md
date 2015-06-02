@@ -430,6 +430,7 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * TV broadcast 4 (pt 2): 03:13:55:58 – 03:14:08:07: https://www.youtube.com/watch?v=C7SQnxLCgOQ
     * Reading from the Bible: 03:14:06:56 – 03:14:08:07
 5. Towards Earth (03:17:31:12 – 05:21:34:29)
+    * Good banner image? http://www.spaceflight.nasa.gov/gallery/images/apollo/apollo8/hires/as8-15-2561.jpg
     * Spoof version of <cite>The Night Before Christmas</cite>: 03:17:59:31 – 03:18:01:38
     * Course correction burn (MCC5): 04:07:57:14 – 04:08:02:33
     * TV broadcast 5: 04:08:23:56 – 04:08:33:35: https://www.youtube.com/watch?v=1EH1cRY0QMM
