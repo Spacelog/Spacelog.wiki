@@ -424,13 +424,11 @@ List: http://nasa.dataincubator.org/mission/apollo-8.html
     * Course correction burn (MCC4; 2 & 3 were skipped): 02:12:51:56 – 02:13:01:08
     * LOI: 02:20:04:07 – 02:20:58:00
 4. Lunar orbit (02:21:32:02 – 03:16:51:01)
-    * Good banner image? http://www.spaceflight.nasa.gov/gallery/images/apollo/apollo8/hires/as08-12-2052.jpg
     * TV broadcast 3: 02:23:40:42 – 02:23:53:07: https://www.youtube.com/watch?v=jfoBzIpLDb0
     * TV broadcast 4 (pt 1): 03:13:43:03 – 03:13:55:16: https://www.youtube.com/watch?v=n3_NxwMY_tQ
     * TV broadcast 4 (pt 2): 03:13:55:58 – 03:14:08:07: https://www.youtube.com/watch?v=C7SQnxLCgOQ
     * Reading from the Bible: 03:14:06:56 – 03:14:08:07
 5. Towards Earth (03:17:31:12 – 05:21:34:29)
-    * Good banner image? http://www.spaceflight.nasa.gov/gallery/images/apollo/apollo8/hires/as8-15-2561.jpg
     * Spoof version of <cite>The Night Before Christmas</cite>: 03:17:59:31 – 03:18:01:38
     * Course correction burn (MCC5): 04:07:57:14 – 04:08:02:33
     * TV broadcast 5: 04:08:23:56 – 04:08:33:35: https://www.youtube.com/watch?v=1EH1cRY0QMM
@@ -457,6 +455,8 @@ http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700005062.pdf is useful f
 
 * http://upload.wikimedia.org/wikipedia/commons/d/dc/AS8-13-2329.jpg
 * http://spaceflight.nasa.gov/gallery/images/apollo/apollo8/html/s68-55742.html — for the flight director role on the people page
+* Lunar orbit phase image? http://www.spaceflight.nasa.gov/gallery/images/apollo/apollo8/hires/as08-12-2052.jpg
+* Towards earth phase image? http://www.spaceflight.nasa.gov/gallery/images/apollo/apollo8/hires/as8-15-2561.jpg
 
 ## Glossary terms
 
