@@ -114,6 +114,7 @@ If we already have an avatar for someone who was involved in multiple missions, 
     <tr><th>Name</th><th>Avatar</th><th>Role</th></tr>
   </thead>
   <tbody>
+    <tr><td>Chris Kraft</td><td></td><td>Mercury flight director</td></tr>
     <tr><td>Gene Kranz</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a13/images/avatars/gene_kranz.jpg?raw=true" alt="Gene Kranz"></td><td>Flight director, 1962–72</td></tr>
     <tr><td>Richard Nixon</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/nixon.png?raw=true" alt="Richard Nixon"></td><td>POTUS, 1969–74</td></tr>
     <tr><td>Shorty Powers</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr3/images/avatars/shorty_powers.jpg?raw=true" alt="Shorty Powers"></td><td>PAO, 1959–63</td>
