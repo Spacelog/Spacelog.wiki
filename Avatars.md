@@ -27,7 +27,7 @@ If we already have an avatar for someone who was involved in multiple missions, 
   </thead>
   <tbody>
     <tr><td>Neil Armstrong</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/armstrong.jpg?raw=true" alt="Neil Armstrong: astronaut avatar"></td><td></td><td>G8, A11</td></tr>
-    <tr><td>Frank Borman</td><td></td><td></td><td>G7, A8</td></tr>
+    <tr><td>Frank Borman</td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/8ce31403289029785c526c059bd54fe930a7d7c2/missions/a8/images/avatars/borman.jpg" alt="Frank Borman: astronaut avatar"></td><td></td><td>G7, A8</td></tr>
     <tr><td>Pete Conrad</td><td></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/g3/images/avatars/conrad.jpg?raw=true" alt="Pete Conrad: ground avatar"></td><td>G5, G11, A12, Skylab 2</td></tr>
     <tr><td>Jim Lovell</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a13/images/avatars/jim_lovell.jpg?raw=true" alt="Jim Lovell: astronaut avatar"></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/lovell.jpg?raw=true" alt="Jim Lovell: ground avatar"></td><td>G7, G12, A8, A13</td></tr>
     <tr><td>Jim McDivitt</td><td></td><td></td><td>G4, A9</td></tr>
@@ -46,12 +46,12 @@ If we already have an avatar for someone who was involved in multiple missions, 
   </thead>
   <tbody>
     <tr><td>Buzz Aldrin</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/aldrin.jpg?raw=true" alt="Buzz Aldrin: astronaut avatar"></td><td></td><td>G12, A11</td></tr>
-    <tr><td>William Anders</td><td></td><td></td><td>A8</td></tr>
+    <tr><td>William Anders</td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/8ce31403289029785c526c059bd54fe930a7d7c2/missions/a8/images/avatars/anders.jpg" alt="Bill Anders: astronaut avatar"></td><td></td><td>A8</td></tr>
     <tr><td>Charles Bassett</td><td>(never flew)</td><td></td><td></td></tr>
     <tr><td>Alan Bean</td><td></td><td></td><td>A12, Skylab 3</td></tr>
     <tr><td>Eugene Cernan</td><td></td><td></td><td>G9, A10, A17</td></tr>
     <tr><td>Roger Chaffee</td><td>(never flew)</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/g3/images/avatars/chaffee.jpg?raw=true" alt="Roger Chaffee: ground avatar"></td><td>A1</td></tr>
-    <tr><td>Michael Collins</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/collins.jpg?raw=true" alt="Michael Collins: astronaut avatar"></td><td></td><td>G10, A11</td></tr>
+    <tr><td>Michael Collins</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/collins.jpg?raw=true" alt="Michael Collins: astronaut avatar"></td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/8ce31403289029785c526c059bd54fe930a7d7c2/missions/a8/images/avatars/collins.jpg" alt="Michael Collins: ground avatar"></td><td>G10, A11</td></tr>
     <tr><td>Walter Cunningham</td><td></td><td></td><td>A7</td></tr>
     <tr><td>Donn Eisele</td><td></td><td></td><td>A7</td></tr>
     <tr><td>Theodore Freeman</td><td>(never flew)</td><td></td><td></td></tr>
@@ -74,7 +74,7 @@ If we already have an avatar for someone who was involved in multiple missions, 
     <tr><td>Duane Graveline</td><td>(never flew)</td><td></td><td></td></tr>
     <tr><td>Joseph Kerwin</td><td></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a13/images/avatars/joe_kerwin.jpg?raw=true" alt="Joe Kerwin: ground avatar"></td><td>Skylab 2</td></tr>
     <tr><td>Curt Michel</td><td>(never flew)</td><td></td><td></td></tr>
-    <tr><td>Harrison Schmitt</td><td></td><td></td><td>A17</td></tr>
+    <tr><td>Harrison Schmitt</td><td></td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/8ce31403289029785c526c059bd54fe930a7d7c2/missions/a8/images/avatars/schmitt.jpg" alt="Jack Schmitt: ground avatar"></td><td>A17</td></tr>
   </tbody>
 </table>
 
@@ -87,7 +87,7 @@ If we already have an avatar for someone who was involved in multiple missions, 
   <tbody>
     <tr><td>Vance Brand</td><td></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a13/images/avatars/vance_brand.jpg?raw=true" alt="Vance Brand: ground avatar"></td><td>ASTP, STS-5, STS-41-B, STS-35</td></tr>
     <tr><td>John S. Bull</td><td>(never flew)</td><td></td><td></td></tr>
-    <tr><td>Gerald Carr</td><td></td><td></td><td>Skylab 4</td></tr>
+    <tr><td>Gerald Carr</td><td></td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/8ce31403289029785c526c059bd54fe930a7d7c2/missions/a8/images/avatars/carr.jpg" alt="Jerry Carr: ground avatar"></td><td>Skylab 4</td></tr>
     <tr><td>Charles Duke</td><td></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a13/images/avatars/charlie_duke.jpg?raw=true" alt="Charlie Duke: ground avatar"></td><td>A16</td></tr>
     <tr><td>Joseph Engle</td><td></td><td></td><td>ALT, STS-2, STS-51-I</td></tr>
     <tr><td>Ronald Evans</td><td></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/evans.jpg?raw=true" alt="Ronald Evans: ground avatar"></td><td>A17</td></tr>
