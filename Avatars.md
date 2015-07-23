@@ -9,11 +9,11 @@ If we already have an avatar for someone who was involved in multiple missions, 
     <tr><th>Name</th><th>Astronaut avatar</th><th>CAPCOM avatar</th><th>Flight missions</th></tr>
   </thead>
   <tbody>
-    <tr><td>Scott Carpenter</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/ma7/images/avatars/scott_carpenter.jpg?raw=true" alt="Scott Carpenter: astronaut avatar"></td><td></td><td>MA7</td></tr>
+    <tr><td>Scott Carpenter</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/ma7/images/avatars/scott_carpenter.jpg?raw=true" alt="Scott Carpenter: astronaut avatar"></td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/31a8f5e1aee1a4309c5db0999c3f426772a28078/missions/ma8/images/avatars/scott_carpenter.jpg" alt="Scott Carpenter: ground avatar"></td><td>MA7</td></tr>
     <tr><td>Gordo Cooper</td><td></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/g3/images/avatars/cooper.jpg?raw=true" alt="Gordo Cooper: ground avatar"></td><td>MA9, G5</td></tr>
-    <tr><td>John Glenn</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/ma6/images/avatars/john_glenn.jpg?raw=true" alt="John Glenn: astronaut avatar"></td><td></td><td>MA6, STS-95</td></tr>
-    <tr><td>Gus Grissom</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr4/images/avatars/gus_grissom.png?raw=true" alt="Gus Grissom: astronaut avatar"> <img src="https://github.com/Spacelog/Spacelog/blob/master/missions/g3/images/avatars/grissom.jpg?raw=true" alt="Gus Grissom: astronaut avatar"></td><td></td><td>MR4, G3, A1</td></tr>
-    <tr><td>Wally Schirra</td><td></td><td></td><td>MA8, G6, A7</td></tr>
+    <tr><td>John Glenn</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/ma6/images/avatars/john_glenn.jpg?raw=true" alt="John Glenn: astronaut avatar"></td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/31a8f5e1aee1a4309c5db0999c3f426772a28078/missions/ma8/images/avatars/john_glenn.jpg" alt="John Glenn: ground avatar"></td><td>MA6, STS-95</td></tr>
+    <tr><td>Gus Grissom</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr4/images/avatars/gus_grissom.png?raw=true" alt="Gus Grissom: astronaut avatar"> <img src="https://github.com/Spacelog/Spacelog/blob/master/missions/g3/images/avatars/grissom.jpg?raw=true" alt="Gus Grissom: astronaut avatar"></td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/31a8f5e1aee1a4309c5db0999c3f426772a28078/missions/ma8/images/avatars/gus_grissom.jpg" alt="Gus Grissom: ground avatar"></td><td>MR4, G3, A1</td></tr>
+    <tr><td>Wally Schirra</td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/31a8f5e1aee1a4309c5db0999c3f426772a28078/missions/ma8/images/avatars/wally_schirra.jpg" alt="Wally Schirra: astronaut avatar"></td><td></td><td>MA8, G6, A7</td></tr>
     <tr><td>Alan Shepard</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr3/images/avatars/alan_shepard.jpg?raw=true" alt="Al Shepard: astronaut avatar"></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr4/images/avatars/alan_shepard.jpg?raw=true" alt="Al Shepard: ground avatar"></td><td>MR3, A14</td></tr>
     <tr><td>Deke Slayton</td><td></td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr3/images/avatars/deke_slayton.jpg?raw=true" alt="Deke Slayton: ground avatar"> <img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr4/images/avatars/deke_slayton.jpg?raw=true" alt="Deke Slayton: ground avatar"></td><td>ASTP</td></tr>
   </tbody>
@@ -114,7 +114,7 @@ If we already have an avatar for someone who was involved in multiple missions, 
     <tr><th>Name</th><th>Avatar</th><th>Role</th></tr>
   </thead>
   <tbody>
-    <tr><td>Chris Kraft</td><td></td><td>Mercury flight director</td></tr>
+    <tr><td>Chris Kraft</td><td><img src="https://raw.githubusercontent.com/Spacelog/Spacelog/31a8f5e1aee1a4309c5db0999c3f426772a28078/missions/ma8/images/avatars/chris_kraft.jpg" alt="Chris Kraft"></td><td>Mercury flight director</td></tr>
     <tr><td>Gene Kranz</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a13/images/avatars/gene_kranz.jpg?raw=true" alt="Gene Kranz"></td><td>Flight director, 1962–72</td></tr>
     <tr><td>Richard Nixon</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/a11/images/avatars/nixon.png?raw=true" alt="Richard Nixon"></td><td>POTUS, 1969–74</td></tr>
     <tr><td>Shorty Powers</td><td><img src="https://github.com/Spacelog/Spacelog/blob/master/missions/mr3/images/avatars/shorty_powers.jpg?raw=true" alt="Shorty Powers"></td><td>PAO, 1959–63</td>
