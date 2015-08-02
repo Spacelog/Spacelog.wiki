@@ -19,6 +19,8 @@ Parts of the transcript that are worth highlighting.
 
 Photos taken from orbit:
 
+* 49 00 20: "across the Gulf of California, the Mexico side, ... I took a series of seven or eight photographs of the terrain"
+
 ## Glossary
 
 ## Other notes & issues
