@@ -21,6 +21,10 @@ Photos taken from orbit:
 
 * 49 00 20: "across the Gulf of California, the Mexico side, ... I took a series of seven or eight photographs of the terrain"
 
+> 48 57 15 C Aw, shucks! Hey, Gus, have you tried to figure out what I saw out there over Hawaii and Guaymas?  
+> 48 57 24 CC Have you figured it out? You saw it.  
+> 48 57 27 C I don't know. I took a picture of it but the sun came across the window right after I saw it. 
+
 ## Glossary
 
 ## Other notes & issues
