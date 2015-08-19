@@ -25,7 +25,7 @@ Each ground station should have its own cap com. When they change between the st
 * 49 14 17 CC Roger, you are passing over Cape Verde.
 * 49 14 20 C Okay, I'll look down and see you. I saw you standing
   outside waving.
-
+* 49 46 26 CC Gemini 4
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
