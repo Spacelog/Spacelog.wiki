@@ -35,7 +35,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 Parts of the transcript that are worth highlighting.
 ##They used to exercise too.
 
-* 49 05 30 CC Why do you want to use the exerciser? Are you
+*49 05 30 CC Why do you want to use the exerciser? Are you
   feelin stiff, cramped, or what?
 >49 05 35 C Yes .....
 >49 05 36 CC Say again.
