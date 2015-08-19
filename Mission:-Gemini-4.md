@@ -77,6 +77,14 @@ Each ground station should have its own cap com. When they change between the st
 * 53 31 33 CC Gemini 4, Houston CAP COM.
 * 53 31 40 CC Gemini 4, Houston CAP COM.
 * 53 31 57 CC Gemini 4, Houston CAP COM.
+* 54 54 55 CC Gemini 4, Hawaii CAP COM.
+* 54 55 05 CC Gemini 4, Hawaii CAP COM, do you copy?
+* 55 06 00 CC Gemini 4, Guaymas CAP COM.
+* 55 06 12 CC Gemini 4, Guaymas CAP COM.
+* 55 06 28 CC Gemini 4, Guaymas CAP COM.
+* 58 04 44 CC Gemini 4, Hawaii CAP COM.
+* 58 07 20 CC Gemini 4, Hawaii CAP COM.
+* 58 07 25 CC Gemini 4, Hawaii CAP COM.
 
 ## Homepage quotes
 
@@ -118,6 +126,10 @@ little bit east of San Diego and until we ran into the cloud coverage again. We 
 * 52 24 28 C As a matter of fact. I want to take a picture of this.
 >52 25 00 P I took a picture with the long lens to show how the horizon changes between sunset and sunrise.
 
+* 59 14 51 P Those are the Himalayas, I'm quite sure, having
+seen Gordo's picture that he took. It was such a
+good one. I believe we took -- Oh, oh, we took a
+sunset picture of the .....
 
 
 ## Glossary
