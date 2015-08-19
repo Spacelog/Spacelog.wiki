@@ -36,6 +36,8 @@ Each ground station should have its own cap com. When they change between the st
 * 50 40 36 CC Gemini 4, Houston CAP COM.
 * 51 20 11 CC Gemini 4, Carnarvon CAP COM.
 * 51 20 22 CC Gemini 4, Carnarvon CAP COM.
+* 51 46 18 CC Gemini 4, Hawaii CAP COM.
+* 51 46 43 CC Gemini 4, Hawaii CAP COM. Do you copy?
 
 ## Homepage quotes
 
