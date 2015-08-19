@@ -23,6 +23,8 @@ Each ground station should have its own cap com. When they change between the st
 * 49 14 14 C I can't read you. I think I just passed over your
   island.
 * 49 14 17 CC Roger, you are passing over Cape Verde.
+* 49 14 20 C Okay, I'll look down and see you. I saw you standing
+  outside waving.
 
 ## Homepage quotes
 
@@ -33,15 +35,15 @@ Nice moments that we might want to pull out on the mission's homepage.
 Parts of the transcript that are worth highlighting.
 ##They used to exercise too.
 
-49 05 30 CC Why do you want to use the exerciser? Are you
-feelin stiff, cramped, or what?
-49 05 35 C Yes .....
-49 05 36 CC Say again.
-49 05 38 C ..... been in orbit two days, and haven't .....
-49 05 42 CC It's garbled. I couldn't read it.
-49 05 46 C I say, I Just haven' moved around very much and
-I .....
-49 05 51 CC Okay. That makes sense.
+* 49 05 30 CC Why do you want to use the exerciser? Are you
+  feelin stiff, cramped, or what?
+> 49 05 35 C Yes .....
+> 49 05 36 CC Say again.
+> 49 05 38 C ..... been in orbit two days, and haven't .....
+> 49 05 42 CC It's garbled. I couldn't read it.
+> 49 05 46 C I say, I Just haven' moved around very much and
+  I .....
+> 49 05 51 CC Okay. That makes sense.
 
 ## Media
 
