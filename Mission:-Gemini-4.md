@@ -35,15 +35,15 @@ Nice moments that we might want to pull out on the mission's homepage.
 Parts of the transcript that are worth highlighting.
 ##They used to exercise too.
 
-* 49 05 30 CC Why do you want to use the exerciser? Are you
+*49 05 30 CC Why do you want to use the exerciser? Are you
   feelin stiff, cramped, or what?
-> 49 05 35 C Yes .....
-> 49 05 36 CC Say again.
-> 49 05 38 C ..... been in orbit two days, and haven't .....
-> 49 05 42 CC It's garbled. I couldn't read it.
-> 49 05 46 C I say, I Just haven' moved around very much and
+>49 05 35 C Yes .....
+>49 05 36 CC Say again.
+>49 05 38 C ..... been in orbit two days, and haven't .....
+>49 05 42 CC It's garbled. I couldn't read it.
+>49 05 46 C I say, I Just haven' moved around very much and
   I .....
-> 49 05 51 CC Okay. That makes sense.
+>49 05 51 CC Okay. That makes sense.
 
 ## Media
 
