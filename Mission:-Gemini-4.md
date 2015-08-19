@@ -74,6 +74,9 @@ Each ground station should have its own cap com. When they change between the st
 * 52 42 44 CC Gemini 4, Houston CAP COM. Over.
 * 52 57 49 CC Gemini 4, CRO CAP COM.
 * 52 58 02 CC Gemini 4, CRO CAP COM.
+* 53 31 33 CC Gemini 4, Houston CAP COM.
+* 53 31 40 CC Gemini 4, Houston CAP COM.
+* 53 31 57 CC Gemini 4, Houston CAP COM.
 
 ## Homepage quotes
 
