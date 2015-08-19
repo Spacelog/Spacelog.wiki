@@ -85,6 +85,8 @@ Each ground station should have its own cap com. When they change between the st
 * 58 04 44 CC Gemini 4, Hawaii CAP COM.
 * 58 07 20 CC Gemini 4, Hawaii CAP COM.
 * 58 07 25 CC Gemini 4, Hawaii CAP COM.
+* 59 58 34 CC Gemini4, RKV CAP COM.
+* 59 58 52 CC Gemini 4, RKV CAP COM.
 
 ## Homepage quotes
 
