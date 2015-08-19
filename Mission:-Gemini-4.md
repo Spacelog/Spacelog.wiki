@@ -30,6 +30,12 @@ Each ground station should have its own cap com. When they change between the st
 * 50 24 08 CC Gemini 4, Houston CAP COM.
 * 50 24 22 CC Gemini 4, Houston CAP COM.
 * 50 28 53 CC Gemini 4, Houston CAP COM. We'll need your computer on.
+* 50 35 37 CC Gemini 4, Houston CAP COM.
+* 50 35 47 CC Gemini 4, Houston CAP COM.
+* 50 40 31 CC Gemini 4, Houston CAP COM.
+* 50 40 36 CC Gemini 4, Houston CAP COM.
+* 51 20 11 CC Gemini 4, Carnarvon CAP COM.
+* 51 20 22 CC Gemini 4, Carnarvon CAP COM.
 
 ## Homepage quotes
 
@@ -62,6 +68,11 @@ Photos taken from orbit:
 
 * 50 20 22 P "We're going to run our first real S-6 now, rather S-5, which will be a series of 35 photographs on
 the 32nd Rev, coming over the Western part of the United States. They will be done at 5-second intervals".
+
+* 50 39 37 C Okay, on that last pass we took about 38 pictures on the Synoptic Terrain Photography, starting a
+little bit east of San Diego and until we ran into the cloud coverage again. We picked up with intermittent pictures as soon as we started over the southern part of the United States down around Alabama and Mississippi and on across to Florida. We got some very good pictures of the weather in that area, then we got some pictures of the air fields around Jacksonville. We took a couple of pictures of the Cape. Probably one of the best pictures we got was one shooting back, and we got the whole weather formation along the coastline starting with Florida and going all the way back to Texas. A very well defined line of weather following closely to the coastline. Then we took some pictures of the weather formation in the State of Florida, around Cuba and the island area, and into the gulf ..... weather build-ups, clouds, and we took a couple of pictures of the island, some very good pictures. We ended up taking up 55 pictures.
+
+
 
 ## Glossary
 
