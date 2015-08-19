@@ -93,6 +93,13 @@ Nice moments that we might want to pull out on the mission's homepage.
 ## Key moments
 
 Parts of the transcript that are worth highlighting.
+
+* 59 26 49 CC Be advised at 58 hours 10 minutes, about an hour ago, you surpassed the total elapsed time of all
+the U.S. Manned Space Flights. Our congratulations!
+* 59 27 02 P Roger. Understand, ..... have surpassed total elapsed time of Manned Space Flights of the United
+States.
+* 59 27 10 CC Roger.
+
 ##They used to exercise too.
 
 *49 05 30 CC Why do you want to use the exerciser? Are you
