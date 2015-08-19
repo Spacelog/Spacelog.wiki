@@ -87,6 +87,22 @@ Each ground station should have its own cap com. When they change between the st
 * 58 07 25 CC Gemini 4, Hawaii CAP COM.
 * 59 58 34 CC Gemini4, RKV CAP COM.
 * 59 58 52 CC Gemini 4, RKV CAP COM.
+* 60 26 52 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 60 27 07 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 61 09 47 CC Gemini 4, this is Houston CAP COM. Over.
+* 61 09 55 CC Gemini 4, this is Houston CAP COM. Over.
+* 61 10 01 P Go ahead, Houston CAP COM. Gemini 4.
+* 61 10 24 P Hello, Houston CAP COM Gemini 4.
+* 61 10 29 CC Gemini 4, this is Houston CAP COM Are you ready to copy CIA update?
+* 61 10 42 P Houston CAP COM, Gemini 4. Ready to go on the update.
+* 61 32 57 CC Gemini 4, Gemini 4, this is RKV CAP COM.
+* 61 33 17 CC Gemini 4, Gemini 4, RKV CAP COM.
+* 62 00 13 CC Gemini 4, this is Houston CAP COM Over.
+* 62 02 56 CC Gemini 4, this is Houston CAP COM. That's D-9, Run no. 2, Run no. 2. Over.
+* 63 06 33 CC Gemini 4, Gemini 4, this is REV CAP COM.
+* 63 06 44 CC Gemini 4, Gemini 4, REV CAP COM
+* 63 08 44 CC Gemlni 4, RKV CAP COM. RKV is standing by. If you get through with your D-9 Experiment in time, give me a call. We have about 5 1/2 minutes left of this pass.
+* 63 32 41 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
 
 ## Homepage quotes
 
