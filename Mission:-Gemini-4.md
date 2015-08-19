@@ -131,6 +131,12 @@ seen Gordo's picture that he took. It was such a
 good one. I believe we took -- Oh, oh, we took a
 sunset picture of the .....
 
+* 59 23 14 P Jim just saw another satellite. He hasn't described it to us yet as he did the other one. This was at
+ 14:37. That wasn't right. Correct that to 02:37 or 38.
+>59 23 50 P This one was a lot farther away than the one intended for us. He tried to get a picture of it.
+>59 23 55 P Did you get a picture?
+>59 24 00 P Yes, he took a picture of it with the 4-power telescopic lens.
+
 
 ## Glossary
 
