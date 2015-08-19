@@ -44,6 +44,17 @@ Each ground station should have its own cap com. When they change between the st
 * 51 50 42 CC Gemini 4, Hawaii CAP COM on UHF. Do you read?
 * 51 50 52 CC Gemini 4, on UHF. Do you copy?
 * 51 52 29 CC Gemini 4, Hawaii CAP COM. Did you copy them? The last?
+* 51 57 54 CC Gemini 4, this is Houston CAP COM.
+* 51 58 02 CC Gemini 4, Houston CAP COM.
+* 51 58 10 CC Gemini 4, Houston CAP COM.
+* 51 58 13 P Go ahead, Houston CAP COM, Gemini 4.
+* 52 03 41 CC Gemini 4, Gemini 4, this is Houston CAP COM. Do you read?
+* 52 04 18 CC Gemini 4, this is Houston CAP COM. Do you read?
+* 52 11 18 CC Gemini 4, Houston CAP COM.
+* 52 11 37 CC Gemini 4, Houston CAP COM.
+* 52 12 15 CC Gemini4, Houston CAP COM.
+* 52 12 27 CC Gemini 4, Houston CAP COM.
+
 
 
 ## Homepage quotes
@@ -80,6 +91,11 @@ the 32nd Rev, coming over the Western part of the United States. They will be do
 
 * 50 39 37 C Okay, on that last pass we took about 38 pictures on the Synoptic Terrain Photography, starting a
 little bit east of San Diego and until we ran into the cloud coverage again. We picked up with intermittent pictures as soon as we started over the southern part of the United States down around Alabama and Mississippi and on across to Florida. We got some very good pictures of the weather in that area, then we got some pictures of the air fields around Jacksonville. We took a couple of pictures of the Cape. Probably one of the best pictures we got was one shooting back, and we got the whole weather formation along the coastline starting with Florida and going all the way back to Texas. A very well defined line of weather following closely to the coastline. Then we took some pictures of the weather formation in the State of Florida, around Cuba and the island area, and into the gulf ..... weather build-ups, clouds, and we took a couple of pictures of the island, some very good pictures. We ended up taking up 55 pictures.
+
+* 52 02 53 P Yaw and let's take a picture of the Big Bend. Can you? Here, let me see if I can get it.
+
+* 52 24 28 C As a matter of fact. I want to take a picture of this.
+>52 25 00 P I took a picture with the long lens to show how the horizon changes between sunset and sunrise.
 
 
 
