@@ -26,6 +26,7 @@ Each ground station should have its own cap com. When they change between the st
 * 49 14 20 C Okay, I'll look down and see you. I saw you standing
   outside waving.
 * 49 46 26 CC Gemini 4
+* 50 13 39 CC Roger. Hawaii CAP COM standing by.
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
@@ -55,6 +56,8 @@ Photos taken from orbit:
 > 48 57 24 CC Have you figured it out? You saw it.  
 > 48 57 27 C I don't know. I took a picture of it but the sun came across the window right after I saw it. 
 
+* 50 20 22 P "We're going to run our first real S-6 now, rather S-5, which will be a series of 35 photographs on
+the 32nd Rev, coming over the Western part of the United States. They will be done at 5-second intervals".
 ## Glossary
 
 ## Other notes & issues
