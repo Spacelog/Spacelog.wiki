@@ -27,6 +27,10 @@ Each ground station should have its own cap com. When they change between the st
   outside waving.
 * 49 46 26 CC Gemini 4
 * 50 13 39 CC Roger. Hawaii CAP COM standing by.
+* 50 24 08 CC Gemini 4, Houston CAP COM.
+* 50 24 22 CC Gemini 4, Houston CAP COM.
+* 50 28 53 CC Gemini 4, Houston CAP COM. We'll need your computer on.
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
@@ -58,6 +62,7 @@ Photos taken from orbit:
 
 * 50 20 22 P "We're going to run our first real S-6 now, rather S-5, which will be a series of 35 photographs on
 the 32nd Rev, coming over the Western part of the United States. They will be done at 5-second intervals".
+
 ## Glossary
 
 ## Other notes & issues
