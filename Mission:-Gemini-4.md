@@ -7,6 +7,23 @@ Each ground station should have its own cap com. When they change between the st
 * 47 28 32: Gus
 * 48 57 15: Gus
 
+* 49 13 08 CC Gemini 4, Canary CAP COM.
+* 49 13 20 C Canary, this is Gemini 4. Go ahead.
+* 49 13 22 CC Roger. You look good and GO from the ground.
+* 49 13 26 C Roger. Everything is GO and fine up here.
+* 49 13 42 C Canary, Gemini 4. Am I passing right over your
+  sight at this time?
+* 49 13 48 CC You're getting close. You're passing well to the
+  south of us.
+* 49 13 59 C Canary Gemini 4.
+* 49 14 03 CC Gemini 4, Canary CAP COM. You're not passing over
+  us at this time.
+* 49 14 08 C ..... at this time?
+* 49 14 11 CC Say again.
+* 49 14 14 C I can't read you. I think I just passed over your
+  island.
+* 49 14 17 CC Roger, you are passing over Cape Verde.
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
@@ -14,6 +31,17 @@ Nice moments that we might want to pull out on the mission's homepage.
 ## Key moments
 
 Parts of the transcript that are worth highlighting.
+##They used to exercise too.
+
+49 05 30 CC Why do you want to use the exerciser? Are you
+feelin stiff, cramped, or what?
+49 05 35 C Yes .....
+49 05 36 CC Say again.
+49 05 38 C ..... been in orbit two days, and haven't .....
+49 05 42 CC It's garbled. I couldn't read it.
+49 05 46 C I say, I Just haven' moved around very much and
+I .....
+49 05 51 CC Okay. That makes sense.
 
 ## Media
 
