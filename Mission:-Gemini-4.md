@@ -38,6 +38,13 @@ Each ground station should have its own cap com. When they change between the st
 * 51 20 22 CC Gemini 4, Carnarvon CAP COM.
 * 51 46 18 CC Gemini 4, Hawaii CAP COM.
 * 51 46 43 CC Gemini 4, Hawaii CAP COM. Do you copy?
+* 51 49 29 CC Gemini 4, Hawaii CAP COM
+* 51 49 42 CC Gemini 4, Hawaii CAP COM on UHF. Do you copy?
+* 51 49 58 CC Gemini 4, on UHF. Do you read?
+* 51 50 42 CC Gemini 4, Hawaii CAP COM on UHF. Do you read?
+* 51 50 52 CC Gemini 4, on UHF. Do you copy?
+* 51 52 29 CC Gemini 4, Hawaii CAP COM. Did you copy them? The last?
+
 
 ## Homepage quotes
 
