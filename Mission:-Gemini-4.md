@@ -116,7 +116,7 @@ Each ground station should have its own cap com. When they change between the st
 * 66 24 31 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
 * 66 24 47 CC Gemtni 4, Gemini 4, Houston CAP COM. Over.
 * 66 35 30 CC Gemini 4, Canary CAP COM.
-
+* 66 40 53 CC Gemini 4, Canary CAP COM.
 
 ## Homepage quotes
 
@@ -175,6 +175,10 @@ sunset picture of the .....
 >59 23 50 P This one was a lot farther away than the one intended for us. He tried to get a picture of it.
 >59 23 55 P Did you get a picture?
 >59 24 00 P Yes, he took a picture of it with the 4-power telescopic lens.
+
+* 66 49 49 P I've taken a picture, a very good picture, of the Cairo airport from the track over the station.
+>66 49 56 C I think that on this tracking task, using the world map and the small map of the Cairo-Alexandria area,
+we were able to pick up the airport at Cairo. Nowever, I didn't see the airport until we were about lO° from it, I would guess, or 15°. Is that when you saw it?
 
 
 ## Glossary
