@@ -103,6 +103,20 @@ Each ground station should have its own cap com. When they change between the st
 * 63 06 44 CC Gemini 4, Gemini 4, REV CAP COM
 * 63 08 44 CC Gemlni 4, RKV CAP COM. RKV is standing by. If you get through with your D-9 Experiment in time, give me a call. We have about 5 1/2 minutes left of this pass.
 * 63 32 41 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 63 33 54 P Houston CAP COM, Gemini 4. Say again, please. You were blocked out.
+* 63 34 32 CC GT-4, Houston CAP COM. Say again, please.
+* 64 40 02 CC Gemini 4, RKV CAP COM.
+* 65 01 56 CC Gemini 4, Canary CAP COM.
+* 65 05 09 S Very good. This is Canary Surgeon returning you to Canary CAP COM.
+* 65 05 16 CC Canary CAP COM. We have nothing more. We'll standby for you.
+* 66 14 54 CC Gemini 4, Gemini 4, RKV CAP COM.
+* 66 15 18 CC Gemini 4, Gemini 4, RKV CAP COM.
+* 66 15 30 CC Gemtni 4, Gemini 4, RKV CAP COM.
+* 66 18 32 S I have no other questions, CAP COM.
+* 66 24 31 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 66 24 47 CC Gemtni 4, Gemini 4, Houston CAP COM. Over.
+* 66 35 30 CC Gemini 4, Canary CAP COM.
+
 
 ## Homepage quotes
 
