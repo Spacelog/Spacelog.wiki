@@ -117,6 +117,20 @@ Each ground station should have its own cap com. When they change between the st
 * 66 24 47 CC Gemtni 4, Gemini 4, Houston CAP COM. Over.
 * 66 35 30 CC Gemini 4, Canary CAP COM.
 * 66 40 53 CC Gemini 4, Canary CAP COM.
+* 67 10 27 CC Gemini 4, Carnarvnn CAP COM.
+* 67 11 01 CC Gemini 4, Carnarvon CAP COM.
+* 67 56 55 CC Gemini 4, Gemini 4. This is Houston CAP COM. Over.
+* 67 57 14 CC Gemini 4, Gemini 4. Houston CAP COM. Over.
+* 67 57 53 C Houston CAP COM, Gemini 4. Read you loud and clear.
+* 68 03 16 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 68 09 43 CC Gemini 4, Canary CAP COM
+* 68 10 01 CC Gemini 4, Canary CAP COM
+* 68 42 58 CC Gemini 4, Carnarvou CAP COM.
+* 69 25 42 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 69 26 05 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 69 26 13 P Houston CAP COM, Gemini 4. Go ahead.
+* 69 27 19 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 69 29 26 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
 
 ## Homepage quotes
 
