@@ -131,6 +131,18 @@ Each ground station should have its own cap com. When they change between the st
 * 69 26 13 P Houston CAP COM, Gemini 4. Go ahead.
 * 69 27 19 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
 * 69 29 26 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 69 42 56 CC Gemini 4, Canary CAP COM.
+* 69 43 08 CC Gemini 4, Canary CAP COM.
+* 70 16 58 CC Gemini 4, Carnarvon CAP COM.
+* 70 57 37 CC Gemini 4, Gemini 4, this is Houston CAP COM Over.
+* 70 57 52 CC Gemini 4, Gemini 4, this is Houston CAP COM Over.
+* 71 16 38 CC Gemini 4, Canary CAP COM.
+* 71 17 57 CC Gemini 4, Canary CAP COM.
+* 73 51 02 CC Gemini 4, Carnarvon CAP COM.
+* 71 51 00 CC Gemini 4, Carnarvon CAP COM.
+* 72 29 08 CC Gemini 4, Guaymas CAP COM. Will you place your Telemetry Switch to REAL TIME and ACQ AID?
+* 72 29 30 CC Gemini 4, Guaymas CAP COM. We have completed your oral temp.
+* 72 29 48 CC Gemini 4, Guaymas CAP COM. We have completed your oral temp.
 
 ## Homepage quotes
 
