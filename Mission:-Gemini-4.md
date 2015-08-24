@@ -145,6 +145,32 @@ Each ground station should have its own cap com. When they change between the st
 * 72 29 48 CC Gemini 4, Guaymas CAP COM. We have completed your oral temp.
 * 72 34 31 CC Gemini 4, Houston CAP COM.
 * 72 35 31 CC Gemini 4, Houston CAP COM.
+* 73 25 04 CC Gemini 4, Carnarvon CAP COM. You look good here on the ground. We are standing by if you have anything
+you need.
+* 74 09 12 CC Gemini 4, Houston CAP COM.
+* 74 14 26 CC Gemini 4, CAP COM.
+* 74 16 12 CC Gemini 4, CAP COM. Do you want to turn off your computer?
+* 74 58 05 CC Gemini 4, Carnarvon CAP COM.
+* 75 36 06 CC Gemini 4, Guaymas CAP COM.
+* 75 42 34 CC Gemini 4, Houston CAP COM.
+* 75 50 33 CC Gemini 4, Houston CAP COM.
+* 75 50 35 C Go ahead CAP COM, Gemini 4.
+* 75 52 25 CC Gemini 4, Houston CAP COM.
+* 75 53 03 CC Gemini 4, Gemini 4, Houston CAP COM.
+* 75 53 22 CC Gemini 4, Houston CAP COM If you read, turn your IGS OFF.
+* 76 01 14 CC Gemini 4, Houston CAP COM.
+* 76 01 30 CC Gemini 4, Houston CAP COM.
+* 76 01 53 CC Gemini 4, Houston CAP COM transmitting in the blind. We'd like for you to leave your computer running,
+Computer Switch ON, and your AC Power Switch to ACME.
+* 76 02 18 CC Hello Gemini 4, CAP COM TECH. Do you read? Over.
+* 76 02 40 CC Gemini 4, Houston CAP COM.
+* 76 02 53 CC Gemini 4, Houston CAP COM We'd like you to leave your Computer Switch ON, your AC Power Switch in
+ACME.
+76 03 34 CC Gemini 4, Houston CAP COM.
+76 03 56 CC Gemini 4, Houston CAP COM.
+76 04 15 CC Gemini 4, Houston CAP COM Leave your Computer Switch ON and your AC Power Switch in ACME.
+
+
 
 ## Homepage quotes
 
