@@ -143,6 +143,8 @@ Each ground station should have its own cap com. When they change between the st
 * 72 29 08 CC Gemini 4, Guaymas CAP COM. Will you place your Telemetry Switch to REAL TIME and ACQ AID?
 * 72 29 30 CC Gemini 4, Guaymas CAP COM. We have completed your oral temp.
 * 72 29 48 CC Gemini 4, Guaymas CAP COM. We have completed your oral temp.
+* 72 34 31 CC Gemini 4, Houston CAP COM.
+* 72 35 31 CC Gemini 4, Houston CAP COM.
 
 ## Homepage quotes
 
