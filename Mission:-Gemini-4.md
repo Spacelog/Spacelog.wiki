@@ -166,11 +166,24 @@ Computer Switch ON, and your AC Power Switch to ACME.
 * 76 02 40 CC Gemini 4, Houston CAP COM.
 * 76 02 53 CC Gemini 4, Houston CAP COM We'd like you to leave your Computer Switch ON, your AC Power Switch in
 ACME.
-76 03 34 CC Gemini 4, Houston CAP COM.
-76 03 56 CC Gemini 4, Houston CAP COM.
-76 04 15 CC Gemini 4, Houston CAP COM Leave your Computer Switch ON and your AC Power Switch in ACME.
-
-
+* 76 03 34 CC Gemini 4, Houston CAP COM.
+* 76 03 56 CC Gemini 4, Houston CAP COM.
+* 76 04 15 CC Gemini 4, Houston CAP COM Leave your Computer Switch ON and your AC Power Switch in ACME.
+* 76 04 40 CC Gemini 4, this is Houston CAP COM.
+* 76 06 19 CC Gemini 4, Houston CAP COM.
+* 76 06 50 CC Gemini, Houston CAP COM here. Say again.
+* 76 06 55 C ..... Gemini, Houston. Gemini 4.
+* 76 07 00 CC Gemini 4, this is Houston CAP COM. We would like for you to leave your Computer Switch ON and your
+AC Power Switch in ACME. Do you read?
+* 76 07 20 CC Gemini 4, Houston CAP COM. Leave your Computer Switch ON and your AC Power Switch in ACME.
+* 76 34 11 CC Gemini 4, Carnarvon CAP COM.
+* 76 36 02 CC Gemini 4, Carnarvon CAP COM.
+* 76 36 16 CC Gemini 4, Carnarvon CAP COM.
+* 76 36 22 CC Gemini 4, Carnarvon CAP COM.
+* 76 36 28 CC Gemini 4, Carnarvon CAP COM Over.
+* 76 36 38 CC Gemini 4, Carnarvon CAP COM.
+* 76 36 51 CC Gemini 4, Carnarvon CAP COM.
+* 76 52 09 CC Gemini 4, CSQ CAP COM. Do you have a Computer Malfunction Light?
 
 ## Homepage quotes
 
