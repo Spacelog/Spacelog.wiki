@@ -184,6 +184,20 @@ AC Power Switch in ACME. Do you read?
 * 76 36 38 CC Gemini 4, Carnarvon CAP COM.
 * 76 36 51 CC Gemini 4, Carnarvon CAP COM.
 * 76 52 09 CC Gemini 4, CSQ CAP COM. Do you have a Computer Malfunction Light?
+* 77 08 40 CC Gemini 4, Houston CAP COM.
+* 77 10 07 CC Gemini 4, Guaymas CAP COM.
+* 77 10 33 CC Gemini 4, Guaymas CAP COM. We're standing by for tape dump.
+* 77 10 55 C Guaymas CAP COM. Be advised that I can't get my Malfunction Light out on my computer now.
+* 77 12 40 CC Gemini 4, Guaymas CAP COM.
+* 77 13 23 CC Gemini 4, Houston CAP COM.
+* 77 13 28 CC Gemini 4, Houston CAP COM.
+* 77 14 06 CC Gemini 4, Houston CAP COM.
+* 77 14 20 CC Gemini 4, Houston CAP COM.
+* 77 14 38 CC Gemini 4, Houston CAP COM.
+* 78 33 10 CC Gemini 4, Hawaii CAP COM.
+* 78 36 07 CC Roger. Hawaii CAP COM standing by.
+* 78 44 16 CC Gemini 4, Guaymas CAP COM.
+
 
 ## Homepage quotes
 
