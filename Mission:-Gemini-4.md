@@ -216,6 +216,15 @@ critical tape dump. If you are tracking Pegasus,please go to critical tape dump 
 * 84 46 46 CC Gemini 4, Houston CAP COM. Over.
 * 84 52 31 CC Gemini 4, Houston CAP COM. Over.
 * 84 52 47 CC Gemini 4, Houston CAP COM. If you read, give me your latest relative humidity.
+* 85 10 35 CC Gemini 4, Gemini 4, this is RKV CAP COM.
+* 85 10 40 P Go ahead RKV, Gemini 4.
+* 85 10 49 CC Gemini 4, Gemini 4, RKV CAP COM.
+* 85 34 50 CC Gemini 4, Houston CAP COM. Over.
+* 85 35 04 CC Gemini 4, this is Houston CAP COM. Put your Tape Playback Switch to RESET, please.
+* 86 43 23 CC Gemini 4, Gemini 4, Gemini 4, this is RKV CAP COM.
+* 86 47 49 CC Gemini 4, RKV CAP COM.
+* 86 47 52 C Go ahead RKV CAP COM, Gemini 4.
+* 88 16 22 CC Gemtni 4, RKV CAP COM.
 
 ## Homepage quotes
 
