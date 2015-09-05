@@ -197,7 +197,25 @@ AC Power Switch in ACME. Do you read?
 * 78 33 10 CC Gemini 4, Hawaii CAP COM.
 * 78 36 07 CC Roger. Hawaii CAP COM standing by.
 * 78 44 16 CC Gemini 4, Guaymas CAP COM.
-
+* 80 09 20 CC Gemini 4, Hawaii CAP COM.
+* 80 28 14 CC Gemini 4, RKV CAP COM.
+* 81 29 49 CC Gemini 4, CSQ CAP COM. Do you copy?
+* 81 38 56 CC Gemini 4, Hawaii CAP COM. We have your temperature. You can start your blood pressure and stand by for
+our Surgeon.
+* 81 43 06 S Roger. Thank you, Gemini 4. Back over to Hawaii CAP COM.
+* 81 43 13 CC Gemini 4, Hawaii CAP COM, I have a D-9 update for you when you're ready to copy.
+* 81 43 31 CC Gemini 4, Hawaii CAP COM.
+* 81 43 40 CC Gemini 4, Hawaii CAP COM.
+* 81 44 37 CC Gemini 4, Hawaii CAP COM.
+* 81 45 21 CC This is Hawaii CAP COM. Standing by. Everything looks good on the ground.
+* 81 45 41 CC Gemini 4, Hawaii CAP COM. Be advised that your coolant temperatures are coming up, and we do feel
+optimistic about your computer problem.
+* 82 01 35 CC Gemini 4, Gemini 4, RKV CAP COM.
+* 83 02 45 CC Gemini 4, CSQ CAP COM. Be advised if you're tracking Pegasus, do not exceed 45° pitch. You've got a
+critical tape dump. If you are tracking Pegasus,please go to critical tape dump attitude.
+* 84 46 46 CC Gemini 4, Houston CAP COM. Over.
+* 84 52 31 CC Gemini 4, Houston CAP COM. Over.
+* 84 52 47 CC Gemini 4, Houston CAP COM. If you read, give me your latest relative humidity.
 
 ## Homepage quotes
 
