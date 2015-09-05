@@ -225,6 +225,7 @@ critical tape dump. If you are tracking Pegasus,please go to critical tape dump 
 * 86 47 49 CC Gemini 4, RKV CAP COM.
 * 86 47 52 C Go ahead RKV CAP COM, Gemini 4.
 * 88 16 22 CC Gemtni 4, RKV CAP COM.
+* 88 38 56 CC Gemini 4, Canary CAP COM. I'd like to get the results of the computer test first.
 
 ## Homepage quotes
 
