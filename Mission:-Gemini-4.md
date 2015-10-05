@@ -226,7 +226,8 @@ critical tape dump. If you are tracking Pegasus,please go to critical tape dump 
 * 86 47 52 C Go ahead RKV CAP COM, Gemini 4.
 * 88 16 22 CC Gemtni 4, RKV CAP COM.
 * 88 38 56 CC Gemini 4, Canary CAP COM. I'd like to get the results of the computer test first.
-
+* 90 00 17 CC Gemini 4, Gemini 4, this is Houston CAP COM Over.
+* 90 00 32 CC Gemini 4, Gemini 4, this is Houston CAP COM Over.
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
@@ -240,18 +241,9 @@ the U.S. Manned Space Flights. Our congratulations!
 * 59 27 02 P Roger. Understand, ..... have surpassed total elapsed time of Manned Space Flights of the United
 States.
 * 59 27 10 CC Roger.
-
-##They used to exercise too.
-
-*49 05 30 CC Why do you want to use the exerciser? Are you
-  feelin stiff, cramped, or what?
->49 05 35 C Yes .....
->49 05 36 CC Say again.
->49 05 38 C ..... been in orbit two days, and haven't .....
->49 05 42 CC It's garbled. I couldn't read it.
->49 05 46 C I say, I Just haven' moved around very much and
-  I .....
->49 05 51 CC Okay. That makes sense.
+* 89 21 55 C Well, we saw Australia for the first time in the daylight. First passed up Basra then across the
+islands of India. On across India to Malaysia and on across to Australia ..... we certainly -- only passed about half so far.
+* 89 22 12 C I've seen an awful lot of North Africa ..... daylight -- know quite well. I've just completed D-9 Apollo Landmark run on Target 14. I had a very good pickup. I had seen the target before; I knew where it was.
 
 ## Media
 
@@ -288,7 +280,7 @@ sunset picture of the .....
 * 66 49 49 P I've taken a picture, a very good picture, of the Cairo airport from the track over the station.
 >66 49 56 C I think that on this tracking task, using the world map and the small map of the Cairo-Alexandria area,
 we were able to pick up the airport at Cairo. Nowever, I didn't see the airport until we were about lO° from it, I would guess, or 15°. Is that when you saw it?
-
+ 
 
 ## Glossary
 
