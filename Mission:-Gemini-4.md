@@ -228,6 +228,17 @@ critical tape dump. If you are tracking Pegasus,please go to critical tape dump 
 * 88 38 56 CC Gemini 4, Canary CAP COM. I'd like to get the results of the computer test first.
 * 90 00 17 CC Gemini 4, Gemini 4, this is Houston CAP COM Over.
 * 90 00 32 CC Gemini 4, Gemini 4, this is Houston CAP COM Over.
+* 90 12 00 CC Gemini 4, Canary CAP COM.
+* 90 46 52 CC Gemini 4, Carnarvon CAP COM.
+* 90 47 21 CC Gemini 4, Carnarvon CAP COM.
+* 91 32 31 CC Gemini 4, Gemini 4, Houston CAP COM Over.
+* 91 32 59 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 91 46 24 CC Gemini 4, Canary CAP COM.
+* 91 47 52 CC Command Pilot, Canary CAP COM. Flight wants to know
+if you are planning to sleep now.
+* 92 19 17 CC Gemini 4, Carnarvon CAP COM.
+* 92 23 54 CC Gemini 4, Carnarvon CAP COM. You're looking good
+here on the ground, how're you doing?
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
@@ -244,7 +255,9 @@ States.
 * 89 21 55 C Well, we saw Australia for the first time in the daylight. First passed up Basra then across the
 islands of India. On across India to Malaysia and on across to Australia ..... we certainly -- only passed about half so far.
 * 89 22 12 C I've seen an awful lot of North Africa ..... daylight -- know quite well. I've just completed D-9 Apollo Landmark run on Target 14. I had a very good pickup. I had seen the target before; I knew where it was.
-
+* 90 47 39 C Say, I finally saw Australia in the daylight.
+* 90 47 41 CC Can you see the ground?
+* 90 47 43 C Yes. I can see the ground now, and I can see the .....
 ## Media
 
 Photos taken from orbit:
