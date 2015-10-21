@@ -239,6 +239,23 @@ if you are planning to sleep now.
 * 92 19 17 CC Gemini 4, Carnarvon CAP COM.
 * 92 23 54 CC Gemini 4, Carnarvon CAP COM. You're looking good
 here on the ground, how're you doing?
+* 93 02 28 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 93 03 47 CC Gemini 4, Gemini 4, Houston CAP COM.
+* 93 11 48 CC Gemini 4, Houston CAP COM.
+* 93 12 19 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 93 13 15 CC Gemini 4, Gemini 4, Houston CAP COM. Over.
+* 93 19 18 CC Gemini 4, Canary CAP COM.
+* 93 52 55 CC Gemini 4, Carnarvon CAP COM.
+* 94 34 55 CC Gemini 4, Gemini 4, this is Houston CAP COM. Over.
+* 94 35 09 CC Gemini 4, Gemini 4, this is Houston CAP COM. Over.
+* 94 52 27 C Gemini 4, Canary CAP COM.
+* 94 53 45 CC Gemini 4, Canary CAP COM. Your systems look good,
+stand by for Surgeon.
+* 94 55 19 S I will - Canary Surgeom returning you to Canary
+CAP COM.
+* 96 04 09 CC Gemini 4, Guaymas CAP COM.
+* 96 07 19 CC Gemini 4, Houston CAP COM.
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
