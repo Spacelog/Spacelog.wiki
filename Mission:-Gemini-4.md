@@ -260,6 +260,8 @@ CAP COM.
 
 Nice moments that we might want to pull out on the mission's homepage.
 
+* 59 26 49 (... about an hour ago, you surpassed the total elapsed time of all the U.S. Manned Space Flights ...)
+
 ## Key moments
 
 Parts of the transcript that are worth highlighting.
