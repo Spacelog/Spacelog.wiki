@@ -277,6 +277,7 @@ islands of India. On across India to Malaysia and on across to Australia ..... w
 * 90 47 39 C Say, I finally saw Australia in the daylight.
 * 90 47 41 CC Can you see the ground?
 * 90 47 43 C Yes. I can see the ground now, and I can see the .....
+
 ## Media
 
 Photos taken from orbit:
