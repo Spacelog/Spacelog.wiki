@@ -37,6 +37,12 @@ Phase banner candidates:
 
 Photos taken from orbit:
 
+* MSC10 experiment: http://tothemoon.ser.asu.edu/gallery/gemini/4#GT4-MSC10-EXP-001_G04-E
+     * 67 12 30 – discussion of when to do MSC 1 and MSC 10.
+     * 67 48 35 – "we are starting the MSC experiment" — could be 1, or 10, or both.
+     * 68 03 40 – photo event indicator is working – could be the frame/numbers/lines visible on the photos?
+     * 67 48 35 maybe?
+
 * 49 00 20: "across the Gulf of California, the Mexico side, ... I took a series of seven or eight photographs of the terrain"
 
 > 48 57 15 C Aw, shucks! Hey, Gus, have you tried to figure out what I saw out there over Hawaii and Guaymas?  
