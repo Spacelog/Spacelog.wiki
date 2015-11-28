@@ -71,3 +71,4 @@ we were able to pick up the airport at Cairo. Nowever, I didn't see the airport 
 ## Other notes & issues
 
 * 66 35 36 `s/ycu/you` (already marked complete in Kallisto)
+* 66 49 56 `s/1O/10` (already marked complete in Kallisto)
