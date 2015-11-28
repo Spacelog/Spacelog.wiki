@@ -37,6 +37,8 @@ Phase banner candidates:
 
 Photos taken from orbit:
 
+* Index of photos, with timestamps: http://tothemoon.ser.asu.edu/files/gemini/NASA-TM-110543_Gemini.pdf (pages 4–10)
+
 * MSC10 experiment: http://tothemoon.ser.asu.edu/gallery/gemini/4#GT4-MSC10-EXP-001_G04-E
      * 67 12 30 – discussion of when to do MSC 1 and MSC 10.
      * 67 48 35 – "we are starting the MSC experiment" — could be 1, or 10, or both.
