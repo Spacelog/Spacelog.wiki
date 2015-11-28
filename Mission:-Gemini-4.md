@@ -31,6 +31,10 @@ islands of India. On across India to Malaysia and on across to Australia ..... w
 
 ## Media
 
+Phase banner candidates:
+
+* http://tothemoon.ser.asu.edu/gallery/gemini/4#GT4-37149-013_G04-U
+
 Photos taken from orbit:
 
 * 49 00 20: "across the Gulf of California, the Mexico side, ... I took a series of seven or eight photographs of the terrain"
