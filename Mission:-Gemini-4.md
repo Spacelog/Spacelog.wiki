@@ -28,6 +28,17 @@ islands of India. On across India to Malaysia and on across to Australia ..... w
 * 90 47 39 C Say, I finally saw Australia in the daylight.
 * 90 47 41 CC Can you see the ground?
 * 90 47 43 C Yes. I can see the ground now, and I can see the .....
+* 97 39 42 P I'll fire it on their MARK. I think that timing's
+early.
+* 97 39 47 C Go ahead and arm it.
+* 97 39 51 CC 10, 9, 8, 7, 6, 5, 4, 3, 2, l, --retrofire!
+* 97 39 59 P It fired a second early.
+* 97 40 10 C We're home, buddy.
+* 97 51 49 C Okay, 16 000.
+* 97 51 51 P Okay, I'm in a position to eject, if necessary.
+* 97 51 52 C Okay, Ed. Let's hope we don't have to.
+* 97 51 58 C Roger, Cape Control. We're just about ready to put the parachute out. Stand by.
+* 97 52 05 C Okay, parachute's coming.
 
 ## Media
 
