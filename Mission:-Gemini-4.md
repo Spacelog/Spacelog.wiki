@@ -39,6 +39,21 @@ early.
 * 97 51 52 C Okay, Ed. Let's hope we don't have to.
 * 97 51 58 C Roger, Cape Control. We're just about ready to put the parachute out. Stand by.
 * 97 52 05 C Okay, parachute's coming.
+* 97 55 52 P Get ready for arrival.
+* 97 55 55 C Roger. We got 300 feet.
+* 97 55 56 P 300 feet.
+* 97 55 57 C As John says, how do you get ready for the arrival?
+* 97 56 00 CC We figure you ought to be touching down in about 20 seconds.
+* 97 56 02 C Roger, we're indicating 100 feet right now.
+* 97 56 08 P Pretty good impact. Okay. jettison the chute.
+* 97 56 14 C Chute 's gone.
+* 98 20 50 C Coming now, Roger. Roger. Roger.
+* 98 20 53 CC The Peek-a-boo would like to know the condition of you two. Are you both in good shape?
+* 98 20 58 C We're both in excellent shape. That's affirmative.
+* 98 21 00 CC Roger! Roger!
+* 98 21 56 CC Gemini 4. The doctors would like to know if you're going to return in your space suits or not. Over.
+* 98 22 00 C Roger. We'll stay in our space suits for one more blood pressure.
+* Comment: (The astronauts get out of the capsule)
 
 ## Media
 
