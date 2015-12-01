@@ -66,11 +66,21 @@ Photos taken from orbit:
 * Index of photos, with timestamps: http://tothemoon.ser.asu.edu/files/gemini/NASA-TM-110543_Gemini.pdf (pages 4–10)
 
 * MSC10 experiment: http://tothemoon.ser.asu.edu/gallery/gemini/4#GT4-MSC10-EXP-001_G04-E
-     * 67 12 30 – discussion of when to do MSC 1 and MSC 10.
-     * 67 48 35 – "we are starting the MSC experiment" — could be 1, or 10, or both.
-     * 68 03 40 – photo event indicator is working – could be the frame/numbers/lines visible on the photos?
-     * 67 48 35 maybe?
-     * 68 13 06 - "We're taking the 6 set here. Photographs at 11:25."
+
+    This experiment involved taking 10 sets of 3 photographs at ~5 minute intervals.
+
+    [“On the Shoulders of Titans” (chapter 11)](http://www.hq.nasa.gov/office/pao/History/SP-4203/ch11-2.htm) identifies MSC-10 as "Two-Color Earth Limb Photography", with principal investigator Max Petersen of MIT. Searching the Web turned up descriptions of a couple of documents from Petersen about Earth limb photography on the NASA Technical Report Server, one from 1965 describing [MSC-10](http://ntrs.nasa.gov/search.jsp?R=19650026508) and one from 1971 [M411](http://ntrs.nasa.gov/search.jsp?R=19720003216). The M411 document description makes reference to another document called [The Gemini Program: Phys. Sci. Expt. Sum.](https://www.scribd.com/doc/49618178/The-Gemini-Program-Physical-Sciences-Experiments-Summary), and specifically to pages 101–114. Reading those pages confirms that M411 is indeed using photographs from Gemini 4, and while I can't find anything concrete that tells me M411 and MSC-10 are one and the same, the (bad blurry copies of) photos in the report look like mirror images of the MSC-10 photos from the ASU Web site. The number of photos also matches, and the set of 3 photos every 5 minutes seems right based on the transcript (especially the mentions of the start of the experiment, and the 6th set of photos).
+
+    * 67 48 35: Photos 1–3 — "We are starting the MSC Experiment at 11:04" (it's 11:04 UTC now)
+    * 67 53 35: Photos 4–6
+    * 67 58 35: Photos 7–9
+    * 68 03 40: Photos 10–12 — "Looks like I got it adjusted so I can take the pictures with it, so the series from now on will be marked on the event."
+    * 68 08 35: Photos 13–15
+    * 68 13 06: Photos 16–18 — "We're taking the 6 set here. Photographs at 11:25."
+    * 68 18 35: Photos 19–21
+    * 68 23 35: Photos 22—24
+    * 68 28 35: Photos 25–27
+    * 68 33 35: Photos 28–30
 
 * 49 00 20: "across the Gulf of California, the Mexico side, ... I took a series of seven or eight photographs of the terrain"
 
