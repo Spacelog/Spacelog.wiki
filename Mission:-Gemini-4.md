@@ -70,6 +70,7 @@ Photos taken from orbit:
      * 67 48 35 – "we are starting the MSC experiment" — could be 1, or 10, or both.
      * 68 03 40 – photo event indicator is working – could be the frame/numbers/lines visible on the photos?
      * 67 48 35 maybe?
+     * 68 13 06 - "We're taking the 6 set here. Photographs at 11:25."
 
 * 49 00 20: "across the Gulf of California, the Mexico side, ... I took a series of seven or eight photographs of the terrain"
 
