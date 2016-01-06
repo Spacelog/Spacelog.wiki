@@ -14,6 +14,7 @@ Each ground station should have its own cap com. When they change between the st
 * 72 41 49: Gus
 * 74 16 16: Gus
 * 75 45 35: Gus
+* 77 14 49: Gus
 
 ## Homepage quotes
 
