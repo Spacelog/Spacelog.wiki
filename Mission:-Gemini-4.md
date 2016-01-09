@@ -18,6 +18,8 @@ Each ground station should have its own cap com. When they change between the st
 
 * 82 01 35: RKV (not a name, but a transition from Hawaii that isn't marked with a section header)
 
+* 83 03 57: Art (at CSQ)
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
