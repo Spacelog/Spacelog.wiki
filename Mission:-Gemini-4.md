@@ -139,3 +139,4 @@ we were able to pick up the airport at Cairo. Nowever, I didn't see the airport 
 * 66 35 36 `s/ycu/you` (already marked complete in Kallisto)
 * 66 49 56 `s/1O/10` (already marked complete in Kallisto)
 * 66 50 30 has some illegible bits. Tried to reconstruct it from the audio ([tape 1318 from Archive.org](https://archive.org/details/Gemini4)), but they seem to be having radio trouble at the time; the only audible voices on the appropriate part of the tape are ground comm techs talking to each other.
+* 84 39 00 and 84 39 05: Transcript illegible, transcribed from audio. Timestamps rough estimates.
