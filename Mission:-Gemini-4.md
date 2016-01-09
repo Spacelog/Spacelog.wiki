@@ -16,6 +16,8 @@ Each ground station should have its own cap com. When they change between the st
 * 75 45 35: Gus
 * 77 14 49: Gus
 
+* 82 01 35: RKV (not a name, but a transition from Hawaii that isn't marked with a section header)
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
