@@ -25,6 +25,8 @@ Each ground station should have its own cap com. When they change between the st
 * 90 05 28 (possibly the end of the conversation with Lovell)
 * 90 06 19 (possibly the end of the conversation with Lovell)
 
+* 90 12 00: Canary (not a name, but a transition from Houston that isn't marked with a section header)
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
