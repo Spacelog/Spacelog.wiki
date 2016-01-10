@@ -20,6 +20,11 @@ Each ground station should have its own cap com. When they change between the st
 
 * 83 03 57: Art (at CSQ)
 
+* 90 03 01: Jim "Shakey" Lovell (temporarily, to discuss re-entry)
+* 90 05 19 (possibly the end of the conversation with Lovell)
+* 90 05 28 (possibly the end of the conversation with Lovell)
+* 90 06 19 (possibly the end of the conversation with Lovell)
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
