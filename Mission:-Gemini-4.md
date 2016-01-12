@@ -16,7 +16,7 @@ Each ground station should have its own cap com. When they change between the st
 * 75 45 35: Gus
 * 77 14 49: Gus
 
-* 82 01 35: RKV (not a name, but a transition from Hawaii that isn't marked with a section header)
+* 82 01 35: RKV (not a person but a transition to the RKV ground station from Hawaii that isn't marked with a section header)
 
 * 83 03 57: Art (at CSQ)
 
@@ -25,7 +25,7 @@ Each ground station should have its own cap com. When they change between the st
 * 90 05 28 (possibly the end of the conversation with Lovell)
 * 90 06 19 (possibly the end of the conversation with Lovell)
 
-* 90 12 00: Canary (not a name, but a transition from Houston that isn't marked with a section header)
+* 90 12 00: Canary (not a person but a transition to the Canary ground station from Houston that isn't marked with a section header)
 
 ## Homepage quotes
 
@@ -126,6 +126,8 @@ sunset picture of the .....
 
 * 59 23 14 P Jim just saw another satellite. He hasn't described it to us yet as he did the other one. This was at
  14:37. That wasn't right. Correct that to 02:37 or 38.
+* 59 27 22 C We saw another satellite about - it was 02:38 when I saw the thing and it was much farther away than the other one that I saw. I tried taking a picture of it. I think I might have it on our 200-mm lens.
+
 >59 23 50 P This one was a lot farther away than the one intended for us. He tried to get a picture of it.
 >59 23 55 P Did you get a picture?
 >59 24 00 P Yes, he took a picture of it with the 4-power telescopic lens.
