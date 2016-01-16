@@ -28,6 +28,7 @@ Each ground station should have its own cap com. When they change between the st
 * 90 12 00: Canary (not a person but a transition to the Canary ground station from Houston that isn't marked with a section header)
 
 * 94 41 10: John (Houston)
+* 94 41 40: Chris (still Houston)
 
 ## Homepage quotes
 
