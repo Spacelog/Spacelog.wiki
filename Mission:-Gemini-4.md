@@ -29,6 +29,7 @@ Each ground station should have its own cap com. When they change between the st
 
 * 94 41 10: John (Houston)
 * 94 41 40: Chris (still Houston)
+* 96 14 18: Chuck
 
 ## Homepage quotes
 
