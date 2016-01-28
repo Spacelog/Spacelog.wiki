@@ -149,6 +149,7 @@ we were able to pick up the airport at Cairo. Nowever, I didn't see the airport 
 ## Glossary
 
 * MDIU
+* D-9 (85 38 48) probably one of [the experiments](https://en.wikipedia.org/wiki/Gemini_4#Experiments)
 
 ## Other notes & issues
 
