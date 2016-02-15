@@ -4,7 +4,7 @@ Notes on the Gemini VI-A mission, on Kallisto.
 
 Each ground station should have its own cap com. When they change between the stations, it's noted in the main text.
 
-* Houston: Eliot (M. See [from](http://www-pao.ksc.nasa.gov/kscpao/history/gemini/gemini-6/gemini6a.htm) ) at 00:09:59, 01:27:12
+* Houston: Elliot (M. See [from](http://www-pao.ksc.nasa.gov/kscpao/history/gemini/gemini-6/gemini6a.htm) ) at 00:09:59, 01:27:12, 3:04:05
 
 
 ## Homepage quotes
