@@ -28,3 +28,5 @@ Photos taken from orbit:
 ## Other notes & issues
 
 To help in cross-referencing Gemini 6A/7 mission events, note that Gemini 6A launched 258 hours, 7 minutes, and 22 seconds after Gemini 7. This means if you are looking at an event in the Gemini 6A logs and want to find the same moment on Gemini 7, just add 258 hours, 7 minutes, and 22 seconds.
+
+MET 03:43:00, please check audio for "Out radar", should it be "Our radar?"
