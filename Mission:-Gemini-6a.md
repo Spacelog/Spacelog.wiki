@@ -27,10 +27,12 @@ Photos taken from orbit:
 
 ## Glossary
 
+ * Experiment D-4/D-7 on G7 is "Celestial and Space Object Radiometry", referenced at G6 MET 10:48:29, found in http://www.ibiblio.org/apollo/Documents/Gemini7MissionReport.pdf
+
 ## Other notes & issues
 
 To help in cross-referencing Gemini 6A/7 mission events, note that Gemini 6A launched 258 hours, 7 minutes, and 22 seconds after Gemini 7. This means if you are looking at an event in the Gemini 6A logs and want to find the same moment on Gemini 7, just add 258 hours, 7 minutes, and 22 seconds.
 
-MET 03:43:00, please check audio for "Out radar", should it be "Our radar?"
+G6 MET 03:43:00, please check audio for "Out radar", should it be "Our radar?"
 
-MET 04:24:06-08 is strangely redundant, please check audio tapes for duplication
+G6 MET 04:24:06-08 is strangely redundant, please check audio tapes for duplication
