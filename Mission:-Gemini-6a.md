@@ -14,6 +14,7 @@ Nice moments that we might want to pull out on the mission's homepage.
  * 01:20:36 Schirra: "Apparently all the sunrises are going to be on Tom's side but you can't fix that."
  * 06:03:39 P6  There just seems to be a little traffic up here, that's all.
  * 06:03:42 CC  Call a policeman.
+ * 22:05:05    CC   Roger, Gemini VI. Request that you kick the tape recorder.
 
 ## Key moments
 
