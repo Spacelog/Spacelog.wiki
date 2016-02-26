@@ -30,6 +30,7 @@ Photos taken from orbit:
 ## Glossary
 
  * Experiment D-4/D-7 on G7 is "Celestial and Space Object Radiometry", referenced at G6 MET 10:48:29, found in http://www.ibiblio.org/apollo/Documents/Gemini7MissionReport.pdf
+ * PQI Propellant Quantity Indicated
 
 ## Other notes & issues
 
