@@ -12,9 +12,10 @@ Each ground station should have its own cap com. When they change between the st
 Nice moments that we might want to pull out on the mission's homepage.
 
  * 01:20:36 Schirra: "Apparently all the sunrises are going to be on Tom's side but you can't fix that."
- * 06:03:39 P6  There just seems to be a little traffic up here, that's all.
- * 06:03:42 CC  Call a policeman.
- * 22:05:05    CC   Roger, Gemini VI. Request that you kick the tape recorder.
+ * G6 06:03:39 P6  There just seems to be a little traffic up here, that's all.
+ * G6 06:03:42 CC  Call a policeman.
+ * G6 22:05:05    CC   Roger, Gemini VI. Request that you kick the tape recorder.
+ * G6 23:57:30          C6      Gemini VII, this is Gemini VI. We have an object, looks like a satellite going from north to south, probably in a polar orbit. He's in a very low trajectory traveling from north to south and has a very high climbing ratio. It looks like it might even be a ... Very low. Looks like he might be going to reenter soon. Stand by one ... You might just let me try to pick up that thing. (Music - JINGLE BELLS - from Spacecraft VI)
 
 ## Key moments
 
