@@ -1,0 +1,25 @@
+Notes on the Gemini VIII mission, on Kallisto.
+
+## Capsule communicator names
+
+Each ground station should have its own cap com. When they change between the stations, it's noted in the main text. Any time the cap com is mentioned by name, we should note the time. That lets us match up the people to the tracking stations.
+
+## Homepage quotes
+
+Nice moments that we might want to pull out on the mission's homepage.
+
+## Key moments
+
+Parts of the transcript that are worth highlighting.
+
+## Media
+
+Parts of the transcript where the crew mention taking photos, or making TV or radio broadcasts, that we might be able to find and embed in the transcript on Spacelog.org.
+
+## Glossary
+
+Mission terms that should appear in the glossary.
+
+## Other notes
+
+Any other parts of the transcript that would be useful to look at when importing the mission into Spacelog.org.
