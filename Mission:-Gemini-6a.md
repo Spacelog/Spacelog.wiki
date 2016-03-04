@@ -23,6 +23,8 @@ Nice moments that we might want to pull out on the mission's homepage.
 
 Parts of the transcript that are worth highlighting.
 
+* 05:54:19 - first contact with GVII
+
 ## Media
 
 Photos taken from orbit:
