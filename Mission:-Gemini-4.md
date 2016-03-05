@@ -92,6 +92,7 @@ Photos taken from orbit:
 
 * Index of photos, with timestamps: http://tothemoon.ser.asu.edu/files/gemini/NASA-TM-110543_Gemini.pdf (pages 4–10)
 
+* 04 36 11: During EVA "Take some pictures"
 * MSC10 experiment: http://tothemoon.ser.asu.edu/gallery/gemini/4#GT4-MSC10-EXP-001_G04-E
 
     This experiment involved taking 10 sets of 3 photographs at ~5 minute intervals.
