@@ -32,6 +32,7 @@ Photos taken from orbit:
 
  * http://www.space.com/23294-gemini-6-and-gemini-7-rendezvous.html
  * 05:55:46 / 05:57:01 - "You got a big string hanging on the back of you." - Pretty sure I've seen this in some of the orbital photos. Might be a good place to drop an image, if we can't work out where they were taken.
+* 09:10:43 – "Whole bunch of movies" (we don't have video support yet, but …)
 
 ## Glossary
 
