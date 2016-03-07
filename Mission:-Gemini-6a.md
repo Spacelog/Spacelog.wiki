@@ -20,6 +20,7 @@ Nice moments that we might want to pull out on the mission's homepage.
  * G6 06:03:42 CC  Call a policeman.
  * G6 22:05:05    CC   Roger, Gemini VI. Request that you kick the tape recorder.
  * G6 23:57:30          C6      Gemini VII, this is Gemini VI. We have an object, looks like a satellite going from north to south, probably in a polar orbit. He's in a very low trajectory traveling from north to south and has a very high climbing ratio. It looks like it might even be a ... Very low. Looks like he might be going to reenter soon. Stand by one ... You might just let me try to pick up that thing. (Music - JINGLE BELLS - from Spacecraft VI)
+* 25:21:10 "Real good job Frank and Jim; we'll see you on the beach"
 
 ## Key moments
 
