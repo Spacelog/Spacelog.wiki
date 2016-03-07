@@ -6,6 +6,7 @@ Each ground station should have its own cap com. When they change between the st
 
 * Houston: Elliot (M. See [from](http://www-pao.ksc.nasa.gov/kscpao/history/gemini/gemini-6/gemini6a.htm) ) at 00:09:59, 01:27:12, 3:04:05
 * Chris at 22:36:30
+* Hawaii: Jim at 25:23:54
 
 
 ## Homepage quotes
