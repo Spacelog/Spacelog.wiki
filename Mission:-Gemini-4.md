@@ -153,6 +153,18 @@ we were able to pick up the airport at Cairo. Nowever, I didn't see the airport 
 * MDIU
 * D-9 (85 38 48) probably one of [the experiments](https://en.wikipedia.org/wiki/Gemini_4#Experiments)
 
+## Audio
+
+https://archive.org/details/Gemini4
+
+The times listed there seem to be off. I found:
+
+<table>
+<tr><th>Audio file</th><th>Time</th><th>GET</th></tr>
+<tr><td>1297</td><td>02:02:11</td><td>04:51:33</td></tr>
+<tr><td>1297</td><td>03:02:38 (EOF)</td><td>05:52:00</td></tr>
+</table>
+
 ## Other notes & issues
 
 * 66 35 36 `s/ycu/you` (already marked complete in Kallisto)
