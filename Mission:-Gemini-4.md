@@ -3,7 +3,8 @@ Notes on the Gemini IV mission, on Kallisto.
 ## Capsule communicator names
 
 Each ground station should have its own cap com. When they change between the stations, it's noted in the main text. Any time the cap com is mentioned by name, we should note the time. That lets us match up the people to the tracking stations.
-
+* 25 46 21 Pat McDivitt
+* 25 48 44 Pat White
 * 47 28 32: Gus
 * 48 57 15: Gus
 
