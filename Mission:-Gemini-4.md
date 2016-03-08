@@ -152,6 +152,7 @@ we were able to pick up the airport at Cairo. Nowever, I didn't see the airport 
 
 * MDIU
 * D-9 (85 38 48) probably one of [the experiments](https://en.wikipedia.org/wiki/Gemini_4#Experiments)
+* Gegenschein (01:03:21:07) (German for "countershine") is a faint brightening of the night sky in the region of the antisolar point.
 
 ## Audio
 
