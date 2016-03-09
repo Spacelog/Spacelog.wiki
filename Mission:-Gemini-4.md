@@ -44,18 +44,23 @@ Nice moments that we might want to pull out on the mission's homepage.
 ## Key moments
 
 Parts of the transcript that are worth highlighting.
+* [02:05:35:49] C: Well, there were a lot of clouds ...
+* [02:05:35:53] CC: Did you log IFR?
 
 * 59 26 49 CC Be advised at 58 hours 10 minutes, about an hour ago, you surpassed the total elapsed time of all
 the U.S. Manned Space Flights. Our congratulations!
 * 59 27 02 P Roger. Understand, ..... have surpassed total elapsed time of Manned Space Flights of the United
 States.
 * 59 27 10 CC Roger.
+
 * 89 21 55 C Well, we saw Australia for the first time in the daylight. First passed up Basra then across the
 islands of India. On across India to Malaysia and on across to Australia ..... we certainly -- only passed about half so far.
 * 89 22 12 C I've seen an awful lot of North Africa ..... daylight -- know quite well. I've just completed D-9 Apollo Landmark run on Target 14. I had a very good pickup. I had seen the target before; I knew where it was.
+
 * 90 47 39 C Say, I finally saw Australia in the daylight.
 * 90 47 41 CC Can you see the ground?
 * 90 47 43 C Yes. I can see the ground now, and I can see the .....
+
 * 97 39 42 P I'll fire it on their MARK. I think that timing's
 early.
 * 97 39 47 C Go ahead and arm it.
