@@ -178,3 +178,5 @@ The times listed there seem to be off. I found:
 * 66 50 30 has some illegible bits. Tried to reconstruct it from the audio ([tape 1318 from Archive.org](https://archive.org/details/Gemini4)), but they seem to be having radio trouble at the time; the only audible voices on the appropriate part of the tape are ground comm techs talking to each other.
 * 84 39 00 and 84 39 05: Transcript illegible, transcribed from audio. Timestamps rough estimates.
 * 97 13 32: Transcript illegible, but not transmitted to ground, so it's not in the air-to-ground audio on archive.org
+* [02:23:52:16] duplicate section in _extra, should probably be deleted
+* several illegible bits, search for (illegible), a few of which should be on the audio tapes.
