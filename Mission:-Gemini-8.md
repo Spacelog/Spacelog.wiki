@@ -3,6 +3,7 @@ Notes on the Gemini VIII mission, on Kallisto.
 ## Capsule communicator names
 
 Each ground station should have its own cap com. When they change between the stations, it's noted in the main text. Any time the cap com is mentioned by name, we should note the time. That lets us match up the people to the tracking stations.
+* 06:40:32 Scotty
 
 ## Homepage quotes
 
