@@ -25,3 +25,4 @@ Mission terms that should appear in the glossary.
 ## Other notes
 
 Any other parts of the transcript that would be useful to look at when importing the mission into Spacelog.org.
+*09:21:48 attributed to CC in transcript, is probably C
