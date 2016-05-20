@@ -19,6 +19,8 @@ Parts of the transcript that are worth highlighting.
 ## Media
 
 Parts of the transcript where the crew mention taking photos, or making TV or radio broadcasts, that we might be able to find and embed in the transcript on Spacelog.org.
+* 05:50:40	P	Gad! That's just amazing! ... camera is running.
+* 05:54:17	P	I've got 18 pictures.
 
 ## Glossary
 
