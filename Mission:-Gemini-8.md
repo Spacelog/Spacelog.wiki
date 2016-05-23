@@ -14,6 +14,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 Parts of the transcript that are worth highlighting.
 * 04:40:26	P	Okay. We've got a visual on the Agena at 76 miles.
 * 05:26:23	C	Oh boy! This is bad!
+* 06:32:50	C	Okay. We're going to go ahead and dock.
 * 07:17:15	P	We have serious problems here. We're - we're tumbling end over end up here. We're disengaged from the Agena.
 
 ## Media
