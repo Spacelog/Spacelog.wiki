@@ -22,6 +22,7 @@ Parts of the transcript where the crew mention taking photos, or making TV or ra
 * 05:50:40	P	Gad! That's just amazing! ... camera is running.
 * 05:54:17	P	I've got 18 pictures.
 * 06:10:12	P	Okay. I'd like to get some pictures if I can - and I'd like to get some good ones.
+* 06:13:32	C	- - let's take a picture of it.
 
 ## Glossary
 
