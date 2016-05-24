@@ -35,3 +35,4 @@ Mission terms that should appear in the glossary.
 Any other parts of the transcript that would be useful to look at when importing the mission into Spacelog.org.
 * 09:21:48 attributed to CC in transcript, is probably C
 * where log entries span pages, the text in Kallisto has them rejoined.  This may be confusing for Kallisto proofers, so care should be taken to avoid duplicated/missing text at the page breaks when rejoining the text.
+* Text at 10:09:23, "CALIB circuit breaker, OPEN" is unclear. Could be "CALEB" or "CALIB". I think it's "CALIB", short for calibration maybe? 
