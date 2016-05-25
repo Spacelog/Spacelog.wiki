@@ -10,6 +10,7 @@ Each ground station should have its own cap com. When they change between the st
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
+* 	00:04:09	P	How fantastic this is!
 
 ## Key moments
 
