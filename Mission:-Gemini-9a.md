@@ -3,6 +3,8 @@ Notes on the Gemini IX-A mission, on Kallisto.
 ## Capsule communicators
 
 Each ground station should have its own cap com. When they change between the stations, it's noted in the main text.
+* P   Okay. Got it, Neil. 25743. Thank you.
+* C   Roger, Gordo. Loud and clear.
 
 ## Homepage quotes
 
