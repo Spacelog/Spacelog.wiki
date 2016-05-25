@@ -6,7 +6,6 @@ Each ground station should have its own cap com. When they change between the st
 * P   Okay. Got it, Neil. 25743. Thank you.
 * C   Roger, Gordo. Loud and clear.
 * C   Okay, Bill. Thanks for the support.
-* C   Looks like the clouds are going away, Gene.
 
 ## Homepage quotes
 
