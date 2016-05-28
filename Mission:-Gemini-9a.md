@@ -3,9 +3,12 @@ Notes on the Gemini IX-A mission, on Kallisto.
 ## Capsule communicators
 
 Each ground station should have its own cap com. When they change between the stations, it's noted in the main text.
-* P   Okay. Got it, Neil. 25743. Thank you.
-* C   Roger, Gordo. Loud and clear.
-* C   Okay, Bill. Thanks for the support.
+
+Sounds like some CC exchanges aren't capcoms (eg "Hello, Flight" on p1).
+
+Houston at launch: Gordo Cooper, as various exchanges eg:
+
+* p1: C   Roger, Gordo. Loud and clear.
 
 ## Homepage quotes
 
@@ -21,3 +24,5 @@ Parts of the transcript that are worth highlighting.
 ## Glossary
 
 ## Other notes & issues
+
+ * Pre-launch there are no timestamps; ideally someone will listen to [the audio](https://archive.org/details/Gemini9a) and add (negative) timestamps for these lines
