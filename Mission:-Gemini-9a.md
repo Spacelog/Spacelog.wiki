@@ -22,6 +22,8 @@ Parts of the transcript that are worth highlighting.
 ## Media
 
 ## Glossary
+* SECO
+* IVAR
 
 ## Other notes & issues
 
