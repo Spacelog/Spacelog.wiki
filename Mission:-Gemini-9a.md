@@ -10,6 +10,8 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 
 * p1: C   Roger, Gordo. Loud and clear.
 
+* 08:36:59 Dick
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
