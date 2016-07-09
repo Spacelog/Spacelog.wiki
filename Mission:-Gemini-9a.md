@@ -17,6 +17,7 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 * 19:18:45 Neil
 * 19:25:13 Neil
 * 19:27:31 Neil
+* 20:53:08 Neil
 
 ## Homepage quotes
 
