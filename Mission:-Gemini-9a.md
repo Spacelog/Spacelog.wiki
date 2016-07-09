@@ -37,3 +37,4 @@ Parts of the transcript that are worth highlighting.
 ## Other notes & issues
 
  * Pre-launch there are no timestamps; ideally someone will listen to [the audio](https://archive.org/details/Gemini9a) and add (negative) timestamps for these lines
+ * A few lines following 20:11:00 have no timestamps, they'll probably need some manual tweaking when importing into Spacelog.
