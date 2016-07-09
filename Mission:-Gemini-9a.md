@@ -14,6 +14,7 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 
 Nice moments that we might want to pull out on the mission's homepage.
 * 	00:04:09	P	How fantastic this is!
+*       08:11:06        C       It doesn't make any difference. We can Rendezvous in about any type of situation you can give us.
 
 ## Key moments
 
