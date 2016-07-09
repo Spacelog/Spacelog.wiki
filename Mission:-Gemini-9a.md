@@ -11,6 +11,7 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 * p1: C   Roger, Gordo. Loud and clear.
 
 * 08:36:59 Dick
+* 08:38:35 Dick
 
 ## Homepage quotes
 
