@@ -2,7 +2,12 @@ Notes on the Gemini IX-A mission, on Kallisto.
 
 ## Capsule communicators
 
-Each ground station should have its own cap com. When they change between the stations, it's noted in the main text.
+Each ground station should have its own cap com. When they change between the stations, it's noted in the main text. From [KSC site](http://www-pao.ksc.nasa.gov/history/gemini/gemini-9/gemini9a.htm):
+
+ * Edwin E. Aldrin, Jr. (Cape, Houston)
+ * Neil A. Armstrong (Houston) 
+ * James A. Lovell, Jr. (Houston) 
+ * Richard F. Gordon, Jr. (Houston) 
 
 Sounds like some CC exchanges aren't capcoms (eg "Hello, Flight" on p1).
 
