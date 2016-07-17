@@ -44,6 +44,8 @@ Parts of the transcript that are worth highlighting.
 
 ## Media
 
+* 22:42:51 “We're about 3 feet away from the Monster taking some pictures”
+
 ## Glossary
 * SECO
 * IVAR
