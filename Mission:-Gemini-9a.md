@@ -38,6 +38,8 @@ Nice moments that we might want to pull out on the mission's homepage.
 * 	00:04:09	P	How fantastic this is!
 *       08:11:06        C       It doesn't make any difference. We can Rendezvous in about any type of situation you can give us.
 *       50:37:37        P    Boy, I'm fogged up. My pressure - my pressure reading is fogged up, my visor's fogged up and I'm in high-flow.
+*       51:20:57        P    That's what I need - a ballet lesson.
+*       51:20:58        C    ... no, legs together- legs together...
 
 ## Key moments
 
