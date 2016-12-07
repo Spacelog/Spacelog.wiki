@@ -35,6 +35,7 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 * 52:48:54 Neil
 * 52:51:35 Bob ?
 * 52:52:11 Richard (interrupts other CC)
+* 52:53:40 Neil
 
 ## Homepage quotes
 
