@@ -34,6 +34,7 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 * 51:24:11 Neil
 * 52:48:54 Neil
 * 52:51:35 Bob ?
+* 52:52:11 Richard (interrupts other CC)
 
 ## Homepage quotes
 
@@ -61,3 +62,4 @@ Parts of the transcript that are worth highlighting.
  * Pre-launch there are no timestamps; ideally someone will listen to [the audio](https://archive.org/details/Gemini9a) and add (negative) timestamps for these lines
  * A few lines following 20:11:00 have no timestamps, they'll probably need some manual tweaking when importing into Spacelog.
  * 52:49:53  CC used the phrase "zips" (meaning zero) in the audio, but was transcribed as "zero" in official transcript.
+ * 52:52:15  Official transcript inaccurate. "Hey Geno, the EVA bottle is empty." transcribed as "You know the EVA bottle is empty."
