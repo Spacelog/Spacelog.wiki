@@ -53,6 +53,8 @@ Parts of the transcript that are worth highlighting.
 ## Media
 
 * 22:42:51 “We're about 3 feet away from the Monster taking some pictures”
+* 54:11:47 “Roger. 54:38:34 through 54:47:28: photographs of South America; 70mm Hasselblad, 80mm lens; strip chart; weather and film permitting. These should be nadir photographs”
+* 54:12:21 “55:30 - stand by. 54:57:00.This is an S-1. Start with Milky Way exposures. Take two exposures of each of the four horizons starting north, then west, south and east. 55:30:00: Load re-entry module tape; then power-down except for rate gyros”
 
 ## Glossary
 * SECO
