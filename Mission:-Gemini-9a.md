@@ -8,6 +8,7 @@ Each ground station should have its own cap com. When they change between the st
  * Neil A. Armstrong (Houston) 
  * James A. Lovell, Jr. (Houston) 
  * Richard F. Gordon, Jr. (Houston) 
+ * Buzz Aldrin.
 
 Sounds like some CC exchanges aren't capcoms (eg "Hello, Flight" on p1).
 
@@ -36,6 +37,7 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 * 52:51:35 Bob ?
 * 52:52:11 Richard (interrupts other CC)
 * 52:53:40 Neil
+* 67:26:42 Okay. Let's hear them, Buzz.
 
 ## Homepage quotes
 
@@ -45,6 +47,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 *       50:37:37        P    Boy, I'm fogged up. My pressure - my pressure reading is fogged up, my visor's fogged up and I'm in high-flow.
 *       51:20:57        P    That's what I need - a ballet lesson.
 *       51:20:58        C    ... no, legs together- legs together...
+*       67:27:39        CC   Can you see anything of a tropical storm about, oh, a little bit behind you right now. There is supposed to be a storm building south of Cuba called - it'll be called Alma, if it reaches that strength.
 
 ## Key moments
 
