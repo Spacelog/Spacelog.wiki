@@ -17,15 +17,24 @@ Nice moments that we might want to pull out on the mission's homepage.
 * 00:02:34 P   A nice little flight!
 * 00:03:14 C   I'll be! Here comes the world! Isn't that beautiful!
 * 00:17:24 C   Okay. No sweat.
+* 00:33:19 C   I can't see anything with this blind eye.
+
 ## Key moments
 
 Parts of the transcript that are worth highlighting.
 
+* 00:38:27 P   John, I don't know what's wrong with this sextant.
+
 ## Media
+
+* 00:00:00 CC  LIFT-OFF.
+* 00:36:51 C   Try it on the other stars out there.
 
 ## Glossary
 * 00:05:43 C    SECO! Good SECO!
 * 00:09:26 C    Booster-Insert, SAFE; Retrorockets 1, 2, 3 and 4.
 * 00:09:30 P    Maneuver Controller, OFF.
 * 00:09:37 P    Maneuver Controller, STOW.
+*00:32:53  P    - - we're running fairly tight on time. Mind if I turn FC-1 ON?
+
 ## Other notes & issues
