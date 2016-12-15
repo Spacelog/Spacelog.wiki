@@ -37,5 +37,6 @@ Parts of the transcript that are worth highlighting.
 * 00:09:37 P    Maneuver Controller, STOW.
 * 00:32:53 P    - - we're running fairly tight on time. Mind if I turn FC-1 ON?
 * 00:45:44 C    Radiator to FLOW. I'm reading it normal.
+* 00:50:02 CC   Roger. I'll give you a Mark on SGET.
 
 ## Other notes & issues
