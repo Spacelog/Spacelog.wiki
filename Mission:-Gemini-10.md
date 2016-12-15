@@ -35,6 +35,7 @@ Parts of the transcript that are worth highlighting.
 * 00:09:26 C    Booster-Insert, SAFE; Retrorockets 1, 2, 3 and 4.
 * 00:09:30 P    Maneuver Controller, OFF.
 * 00:09:37 P    Maneuver Controller, STOW.
-*00:32:53  P    - - we're running fairly tight on time. Mind if I turn FC-1 ON?
+* 00:32:53 P    - - we're running fairly tight on time. Mind if I turn FC-1 ON?
+* 00:45:44 C    Radiator to FLOW. I'm reading it normal.
 
 ## Other notes & issues
