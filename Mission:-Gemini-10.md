@@ -18,6 +18,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 * 00:03:14 C   I'll be! Here comes the world! Isn't that beautiful!
 * 00:17:24 C   Okay. No sweat.
 * 00:33:19 C   I can't see anything with this blind eye.
+* 01:12:49 P   Hello, world! Look, man, we're moving! Look at that thing! It moves out.
 
 ## Key moments
 
