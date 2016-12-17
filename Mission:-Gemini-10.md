@@ -30,6 +30,7 @@ Parts of the transcript that are worth highlighting.
 
 * 00:00:00 CC  LIFT-OFF.
 * 00:36:51 C   Try it on the other stars out there.
+* 01:33:56 C   16mm at 1 frame per second.
 
 ## Glossary
 * 00:05:43 C    SECO! Good SECO!
