@@ -1,15 +1,15 @@
-# CAPCOMS
+## CAPCOMS
 
-# Possible homepage quotes
+## Possible homepage quotes
 
-# Phases and possible key scenes
+## Phases and possible key scenes
 
-# Media to look for
+## Media to look for
 
-# Good images (backgrounds, phase images, avatars, etc.)
+## Good images (backgrounds, phase images, avatars, etc.)
 
-# Glossary terms
+## Glossary terms
 
-# Other issues
+## Other issues
 
-# Other useful resources
+## Other useful resources
