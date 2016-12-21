@@ -25,6 +25,7 @@ Nice moments that we might want to pull out on the mission's homepage.
 Parts of the transcript that are worth highlighting.
 
 * 00:38:27 P   John, I don't know what's wrong with this sextant.
+* 07:34:55 CC  Okay. You're looking real good. We're giving you a GO for the burn. I'll give you a time hack at 1 minute to your GET B.
 
 ## Media
 
