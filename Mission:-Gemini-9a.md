@@ -60,6 +60,7 @@ Parts of the transcript that are worth highlighting.
 * 55:05:59 “Roger, Houston. We're in the middle of an S-1 photograph right now”
 * 55:08:46 “Okay. Go up the Milky Way now, if you can, Tom. No matter whether it's perfect, just go up to window level on the horizon. It doesn't make any difference what roll you have, just so you hold it. Any time.”
 * 67:38:39 “I'm going to snap a couple of pictures [of the Canaries].”
+* 69:15:38 “Roger. Canary. We're just taking a few pictures here.”
 
 ## Glossary
 * SECO
