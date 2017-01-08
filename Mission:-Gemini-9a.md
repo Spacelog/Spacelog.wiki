@@ -40,6 +40,7 @@ Houston at launch: Gordo Cooper, as various exchanges eg:
 * 67:26:42 Okay. Let's hear them, Buzz.
 * 68:13:48 Bill
 * 70:28:10 Neil
+* 71:25:10 Bill
 
 ## Homepage quotes
 
