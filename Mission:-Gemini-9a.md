@@ -58,6 +58,7 @@ Parts of the transcript that are worth highlighting.
 * 22:42:51 “We're about 3 feet away from the Monster taking some pictures”
 * 55:05:59 “Roger, Houston. We're in the middle of an S-1 photograph right now”
 * 55:08:46 “Okay. Go up the Milky Way now, if you can, Tom. No matter whether it's perfect, just go up to window level on the horizon. It doesn't make any difference what roll you have, just so you hold it. Any time.”
+* 67:38:39 “I'm going to snap a couple of pictures [of the Canaries].”
 
 ## Glossary
 * SECO
