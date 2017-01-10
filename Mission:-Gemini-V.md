@@ -1,10 +1,10 @@
 ## CAPCOMS
 
 ## Possible homepage quotes
-00:12:23:00 P Have you got any suggestions where to look for it? (the REP)
-00:12:23:05 CC You're closer to it than we are.
-00:12:23:08 P Thanks a lot, Bill.
-00 12:23:10 CC Any time, Pete.
+>00:12:23:00 P Have you got any suggestions where to look for it? (the REP)
+>00:12:23:05 CC You're closer to it than we are.
+>00:12:23:08 P Thanks a lot, Bill.
+>00 12:23:10 CC Any time, Pete.
 
 ## Phases and possible key scenes
 
@@ -16,6 +16,7 @@
 
 ## Other issues
 00:17:27:06 changed section heading from HOUSTON to ROSE KNOT (SHIP)
+
 missing time period 00:19:01:48 - 00:19:07:01 (after p99) is covered by GT05_TEC.PDF pages 84-86
 
 ## Other useful resources
