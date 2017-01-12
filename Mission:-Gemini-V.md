@@ -1,4 +1,5 @@
 ## CAPCOMS
+00:19:26:30 "Elliot"
 
 ## Possible homepage quotes
 >00:12:23:00 P Have you got any suggestions where to look for it? (the REP)
@@ -7,7 +8,7 @@
 
 >00:12:23:08 P Thanks a lot, Bill.
 
->00 12:23:10 CC Any time, Pete.
+>00:12:23:10 CC Any time, Pete.
 
 ## Phases and possible key scenes
 
