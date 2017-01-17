@@ -7,6 +7,8 @@ Each ground station should have its own cap com. When they change between the st
 * Buzz Aldrin (Houston).
 * L. Gordon Cooper, Jr. (Cape and Houston).
 
+* 21:28:48 Al (via GUAYMAS)
+
 ## Homepage quotes
 
 Nice moments that we might want to pull out on the mission's homepage.
