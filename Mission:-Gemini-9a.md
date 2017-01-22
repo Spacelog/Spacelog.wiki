@@ -72,6 +72,17 @@ Parts of the transcript that are worth highlighting.
 ## Other notes & issues
 
  * Pre-launch there are no timestamps; ideally someone will listen to [the audio](https://archive.org/details/Gemini9a) and add (negative) timestamps for these lines
- * A few lines following 20:11:00 have no timestamps, they'll probably need some manual tweaking when importing into Spacelog.
  * 52:49:53  CC used the phrase "zips" (meaning zero) in the audio, but was transcribed as "zero" in official transcript.
  * 52:52:15  Official transcript inaccurate. "Hey Geno, the EVA bottle is empty." transcribed as "You know the EVA bottle is empty."
+
+### Missing timestamps
+
+At and following the following (if it's a single timestamp, then they've already been collapsed to the same time, but hopefully they can be untangled later from audio):
+
+ * 20:11:00
+ * 27:23:26
+ * 31:49:55
+ * 50:02:57
+ * 50:42:32
+ * 53:11:22
+ * 56:26:54 until 56:42:37
