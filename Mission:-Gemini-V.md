@@ -15,6 +15,7 @@
 ...
 
 >00 21 38 53 P  Are you guys clear down there?
+
 >00 21 39 00 CC Roger. We've got clear skies and I don't think there's
   hardly any spacecraft.
 
