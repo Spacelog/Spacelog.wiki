@@ -12,6 +12,13 @@
 
 >00:12:23:10 CC Any time, Pete.
 
+...
+
+>00 21 38 53 P  Are you guys clear down there?
+>00 21 39 00 CC Roger. We've got clear skies and I don't think there's
+  hardly any spacecraft.
+
+
 ## Phases and possible key scenes
 
 ## Media to look for
