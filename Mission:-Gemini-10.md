@@ -8,6 +8,7 @@ Each ground station should have its own cap com. When they change between the st
 * L. Gordon Cooper, Jr. (Cape and Houston).
 
 * 21:28:48 Al (via GUAYMAS)
+* 27:52:48 Al (via CALIFORNIA)
 
 ## Homepage quotes
 
