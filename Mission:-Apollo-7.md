@@ -1,0 +1,31 @@
+### CAP COMs
+
+List timestamps where cap coms are named, with any extra notes that might help us identify them conclusively.
+
+## Possible homepage quotes
+
+List timestamps of quotes that sum up part of the mission, or are funny or interesting in some way.
+
+## Phases and possible key scenes
+
+Note any particular passages of interest, and any obvious distinct sections of the mission that you come across.
+
+## Media to look for
+
+List any mention of photography or video broadcast, with anything that might help track it down.
+
+## Good images (backgrounds, phase images, avatars, etc.)
+
+List any photos that were taken as part of this mission (as web links).
+
+## Glossary terms
+
+The following terms aren't in the "space" or "apollo" shared glossaries. (List terms or acronyms with any notes about usage.)
+
+## Other issues
+
+List any problems, such as lines that could not be transcribed.
+
+## Other useful resources
+
+List any web resources that will help in preparing this mission for publication.
