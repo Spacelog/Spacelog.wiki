@@ -462,6 +462,10 @@ http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700005062.pdf is useful f
 
 The following terms aren't in the "space" or "apollo" shared glossaries.
 
+Stuff that is standard but not in our existing glossaries:
+
+* LOX: Liquid OXygen (context: "LOX dump")
+
 Found in the Apollo 8 flight plan:
 
 * ~~CAL: Calibration angle~~
@@ -489,20 +493,19 @@ From context:
 Still not figured out:
 
 * AEC (context: "AEC leader", related to noise during a comm check)
-* AGC
+* AGC (probably Apollo Guidance Computer?)
 * ALC
 * ASA
 * CPA (AFJ doesn't know what this means)
 * DFD (someone on the team, who substituted for flight while flight was substituting for cap com)
 * DVA (context: "midnight DVA show's back on the air" – related to the music they're playing)
 * GERU (AFJ doesn't know what this means)
-* IFR (context: "use the IFR technique")
-* LOX (context: "LOX dump")
+* IFR (context: "use the IFR technique") (instrument flight something?)
 * LV (context: "we have the CSM vector in starting on the LV")
 * MA (context: PADs, e.g. "minus MA")
 * MOKR
-* MPAD
-* POGO
+* MPAD (? Mission Planning & Analysis Division according to https://www.youtube.com/watch?v=lEgA16upX9c)
+* POGO (pogo oscillation? https://en.wikipedia.org/wiki/Pogo_oscillation)
 * RRT (context: "one minute to RRT", just before re-entry)
 * SENS (context: "level SENS")
 * TM (telemetry?)
@@ -510,7 +513,7 @@ Still not figured out:
 * UCDA
 * VABABR, or VABD (possibly a joke? Something to do with the PRD)
 * VEI
-* double umbra (context: something expected to occur at 03:17:07:15)
+* double umbra (context: something expected to occur at 03:17:07:15) [something like the effect of being lit by both moon and sun, casting a double shadow? like in eclipses]
 * triple bias (context: "we've checked your triple bias, and there's no change")
 
 ## Other issues
