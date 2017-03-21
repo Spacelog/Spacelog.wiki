@@ -29,6 +29,7 @@ Parts of the transcript that are worth highlighting.
 
 * 00:38:27 P   John, I don't know what's wrong with this sextant.
 * 07:34:55 CC  Okay. You're looking real good. We're giving you a GO for the burn. I'll give you a time hack at 1 minute to your GET B.
+* 45:00:27 to 45:00:31 ("It sure was a good Agena / It sure was. / Let's go find the other one now.")
 
 ## Media
 
