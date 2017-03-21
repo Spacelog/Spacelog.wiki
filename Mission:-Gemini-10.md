@@ -37,6 +37,12 @@ Parts of the transcript that are worth highlighting.
 * 00:36:51 C   Try it on the other stars out there.
 * 01:33:56 C   16mm at 1 frame per second.
 
+* 46:07:40  C    This is the first time we've ever been pitched over.
+                 It's really great to see the world.
+  46:07:45  CC   Right. Get a picture of it.
+  46:07:50  C    Yes, we are. We're taking quite a few at the primary
+                 speed.
+
 ## Glossary
 * 00:05:43 C    SECO! Good SECO! [Second Engine Cut-Off]
 * 00:09:26 C    Booster-Insert, SAFE; Retrorockets 1, 2, 3 and 4.
