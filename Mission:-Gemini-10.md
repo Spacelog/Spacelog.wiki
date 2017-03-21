@@ -38,7 +38,7 @@ Parts of the transcript that are worth highlighting.
 * 01:33:56 C   16mm at 1 frame per second.
 
 ## Glossary
-* 00:05:43 C    SECO! Good SECO!
+* 00:05:43 C    SECO! Good SECO! [Second Engine Cut-Off]
 * 00:09:26 C    Booster-Insert, SAFE; Retrorockets 1, 2, 3 and 4.
 * 00:09:30 P    Maneuver Controller, OFF.
 * 00:09:37 P    Maneuver Controller, STOW.
