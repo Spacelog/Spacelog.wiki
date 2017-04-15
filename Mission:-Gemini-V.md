@@ -1,5 +1,8 @@
 ## CAPCOMS
-00:19:26:30 "Elliot"
+
+Wikipedia lists: Neil Armstrong, Elliot See as the backup crew, and Buzz Aldrin and James McDivitt, plus Armstrong, as Houston capcoms, with Gus Grissom at capcom at the Cape.
+
+00:19:26:30 "Elliot" (presumably Elliot See, backup pilot)
 
 00 20 05 32 Carnarvon Surgeon
 
