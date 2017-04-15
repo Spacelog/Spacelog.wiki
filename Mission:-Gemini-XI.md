@@ -2,6 +2,8 @@
 
 ## Possible homepage quotes
 
+ * `27:11:47 CC Gemini XI, Houston. You're in Texas now.`
+
 ## Phases and possible key scenes
 
 ## Media to look for
