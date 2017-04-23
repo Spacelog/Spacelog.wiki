@@ -3,6 +3,7 @@
 ## Possible homepage quotes
 
  * `27:11:47 CC Gemini XI, Houston. You're in Texas now.`
+ * `53:14:23 C We're not up in the sky. We're wings level.`
 
 ## Phases and possible key scenes
 
