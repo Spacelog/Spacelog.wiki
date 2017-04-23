@@ -12,6 +12,7 @@
 ## Good images (backgrounds, phase images, avatars, etc.)
 
 ## Glossary terms
+ *`Hasselblad: A camera brand manufactured in Sweden.`
 
 ## Other issues
 
