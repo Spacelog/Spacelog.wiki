@@ -10,6 +10,8 @@
 
 ## Media to look for
 
+Lots taken around 53:15:16.
+
 ## Good images (backgrounds, phase images, avatars, etc.)
 
 ## Glossary terms
