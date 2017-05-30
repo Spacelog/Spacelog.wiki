@@ -22,6 +22,10 @@ Wikipedia lists: Neil Armstrong, Elliot See as the backup crew, and Buzz Aldrin 
 >00 21 39 00 CC Roger. We've got clear skies and I don't think there's
   hardly any spacecraft.
 
+...
+
+>02 08 04 15 C  And here we sit, one defecating, one urinating. Coming up over sunrise -- trying to fly the spacecraft and do 16 experiments. Otherwise, it's kind of a slack time.
+
 
 ## Phases and possible key scenes
 
