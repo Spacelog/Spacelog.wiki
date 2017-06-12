@@ -17,7 +17,6 @@ Lots taken around 53:15:16.
 ## Glossary terms
 
  * `Hasselblad: A camera brand manufactured in Sweden.`
- * `EDS: the Emergency Detection System, which could trigger an abort automatically in the early stages of a launch.`
 
 ## Other issues
 
