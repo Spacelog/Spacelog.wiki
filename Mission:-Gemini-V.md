@@ -26,6 +26,10 @@ Wikipedia lists: Neil Armstrong, Elliot See as the backup crew, and Buzz Aldrin 
 
 >02 08 04 15 C  And here we sit, one defecating, one urinating. Coming up over sunrise -- trying to fly the spacecraft and do 16 experiments. Otherwise, it's kind of a slack time.
 
+...
+
+>03 02 19 11 C  Next time Chuck Berry asks if I'm exercising my legs, why don't you tell him, yes, I'm outside running right now.
+
 
 ## Phases and possible key scenes
 
