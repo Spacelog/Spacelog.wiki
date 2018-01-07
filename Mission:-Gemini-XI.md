@@ -5,12 +5,14 @@
  * `27:11:47 CC Gemini XI, Houston. You're in Texas now.`
  * `53:14:23 C We're not up in the sky. We're wings level.`
  * `52:57:54 C Where's the horizon? What's taking the sun so long to get here?`
+ * `57:19:O6 C ... the light ...`
 
 ## Phases and possible key scenes
 
 ## Media to look for
 
 Lots taken around 53:15:16.
+57:19:00
 
 ## Good images (backgrounds, phase images, avatars, etc.)
 
