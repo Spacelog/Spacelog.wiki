@@ -6,6 +6,8 @@ List timestamps where cap coms are named, with any extra notes that might help u
 
 List timestamps of quotes that sum up part of the mission, or are funny or interesting in some way.
 
+ * `00 00 00 01 SC Lift-off and clocks running.`
+
 ## Phases and possible key scenes
 
 Note any particular passages of interest, and any obvious distinct sections of the mission that you come across.
