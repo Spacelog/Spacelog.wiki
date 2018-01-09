@@ -6,6 +6,7 @@
  * `53:14:23 C We're not up in the sky. We're wings level.`
  * `52:57:54 C Where's the horizon? What's taking the sun so long to get here?`
  * `57:19:O6 C ... the light ...`
+ * `57:39:17 C Yes. Can you give me ... Could you find out what time you're going to wake us in the morning? If                we don't see you again, thank you very, very much. We really enjoyed it.`
 
 ## Phases and possible key scenes
 
