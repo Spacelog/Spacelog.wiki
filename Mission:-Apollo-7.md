@@ -3,6 +3,7 @@
 List timestamps where cap coms are named, with any extra notes that might help us identify them conclusively.
 
  * 00 00 20 33 A COMM TECH uses the name Jack
+ * 00 00 53 02 CDR: Fine, Tom.
 
 ## Possible homepage quotes
 
