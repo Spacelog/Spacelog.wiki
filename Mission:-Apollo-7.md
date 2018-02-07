@@ -4,7 +4,7 @@ List timestamps where cap coms are named, with any extra notes that might help u
 
  * 00 00 20 33 A COMM TECH uses the name Jack
  * 00 00 53 02 CDR: Fine, Tom.
-
+ * 00 02 36 45 CDR: Damn good, Jack;
 ## Possible homepage quotes
 
 List timestamps of quotes that sum up part of the mission, or are funny or interesting in some way.
