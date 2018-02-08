@@ -23,6 +23,8 @@ List any mention of photography or video broadcast, with anything that might hel
 
 List any photos that were taken as part of this mission (as web links).
 
+00 02 57 49 (and forward) [AS07-03-1518](https://www.lpi.usra.edu/resources/apollo/frame/?AS07-03-1518) - [AS07-03-1551](https://www.lpi.usra.edu/resources/apollo/frame/?AS07-03-1551)
+
 ## Glossary terms
 
 The following terms aren't in the "space" or "apollo" shared glossaries. (List terms or acronyms with any notes about usage.)
