@@ -33,6 +33,8 @@ The following terms aren't in the "space" or "apollo" shared glossaries. (List t
 
 List any problems, such as lines that could not be transcribed.
 
+After `00 03 31 24` there is a strange timestamp `00 03 31 3 `
+
 ## Other useful resources
 
 List any web resources that will help in preparing this mission for publication.
