@@ -30,6 +30,10 @@ Wikipedia lists: Neil Armstrong, Elliot See as the backup crew, and Buzz Aldrin 
 
 >03 02 19 11 C  Next time Chuck Berry asks if I'm exercising my legs, why don't you tell him, yes, I'm outside running right now.
 
+...
+
+>04 20 12 24          C          Okay.      Is this the real thing? I thought we were in the simulator all along.
+
 
 ## Phases and possible key scenes
 
