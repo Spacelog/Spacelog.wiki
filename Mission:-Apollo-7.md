@@ -45,7 +45,8 @@ The following terms aren't in the "space" or "apollo" shared glossaries. (List t
 
 List any problems, such as lines that could not be transcribed.
 
-After `00 03 31 24` there is a strange timestamp `00 03 31 3 `
+ * After `00 03 31 24` there is a strange timestamp `00 03 31 3 `
+ * `00 03 13 38` CDR mentions Ponchartrain which should (probably) be Pontchartrain, the lake near New Orleans (currently uncorrected, because I feel that's a correction we want in git so we can explain in detail -- or at least it warrants a note in the post-shred format)
 
 ## Other useful resources
 
