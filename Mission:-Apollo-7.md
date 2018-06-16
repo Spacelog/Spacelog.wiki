@@ -6,6 +6,12 @@ List timestamps where cap coms are named, with any extra notes that might help u
  * 00 00 53 02 CDR: Fine, Tom.
  * 00 02 36 45 CDR: Damn good, Jack;
  * 00 04 37 27 LMP: Okay. Jack
+ * 00 02 13 59        CDR       Okay. I'm all set here, Tom.
+
+Tom is presumably Stafford (CDR of backup crew). Jack is probably Swigert (support crew) -- [earthtothemoon's mission log](http://www.earthtothemoon.com/apollo_7.html) has Swigert as CAPCOM at the 3m21 mark (and has some other CC timings). John Young (CMP backup) and Gene Cernan (LMP backup), and Ron Evans and Bill Pogue would also have been around (earthtothemoon has timings for Evans and Pogue, as well as for Bill Anders).
+
+According to wikipedia, Deke Slayton sometimes spoke to the crew as "CAPCOM number 1".
+
 ## Possible homepage quotes
 
 List timestamps of quotes that sum up part of the mission, or are funny or interesting in some way.
