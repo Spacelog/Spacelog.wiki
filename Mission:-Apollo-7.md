@@ -7,6 +7,7 @@ List timestamps where cap coms are named, with any extra notes that might help u
  * 00 02 36 45 CDR: Damn good, Jack;
  * 00 04 37 27 LMP: Okay. Jack
  * 00 02 13 59        CDR       Okay. I'm all set here, Tom.
+ * 00 02 57 26 Tom
 
 Tom is presumably Stafford (CDR of backup crew). Jack is probably Swigert (support crew) -- [earthtothemoon's mission log](http://www.earthtothemoon.com/apollo_7.html) has Swigert as CAPCOM at the 3m21 mark (and has some other CC timings). John Young (CMP backup) and Gene Cernan (LMP backup), and Ron Evans and Bill Pogue would also have been around (earthtothemoon has timings for Evans and Pogue, as well as for Bill Anders).
 
@@ -18,12 +19,13 @@ List timestamps of quotes that sum up part of the mission, or are funny or inter
 
  * `00 00 00 01 SC Lift-off and clocks running.`
  * `00 02 55 15       CDR      Loudest sound heard round the world.` (of S-IVB SEP)
+ * `00 02 58 16         CC          Roger. Looks like you are looking at a four-jawed angry alligator.` (referencing Stafford's experience with the Gemini 9 ATDA)
 
 ## Phases and possible key scenes
 
 Note any particular passages of interest, and any obvious distinct sections of the mission that you come across.
 
- * 00 02 54 55 (or so): S-IVB separation
+ * 00 02 54 55 (or so) to 00 02 58 28 (at most -- they finish discussing the SLA panels): S-IVB separation
 
 ## Media to look for
 
