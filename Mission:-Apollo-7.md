@@ -17,10 +17,13 @@ According to wikipedia, Deke Slayton sometimes spoke to the crew as "CAPCOM numb
 List timestamps of quotes that sum up part of the mission, or are funny or interesting in some way.
 
  * `00 00 00 01 SC Lift-off and clocks running.`
+ * `00 02 55 15       CDR      Loudest sound heard round the world.` (of S-IVB SEP)
 
 ## Phases and possible key scenes
 
 Note any particular passages of interest, and any obvious distinct sections of the mission that you come across.
+
+ * 00 02 54 55 (or so): S-IVB separation
 
 ## Media to look for
 
