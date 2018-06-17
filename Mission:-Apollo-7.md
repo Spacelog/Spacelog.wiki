@@ -40,11 +40,15 @@ List any photos that were taken as part of this mission (as web links).
 
 00 02 57 49 (and forward) [AS07-03-1518](https://www.lpi.usra.edu/resources/apollo/frame/?AS07-03-1518) - [AS07-03-1551](https://www.lpi.usra.edu/resources/apollo/frame/?AS07-03-1551)
 
-This may be a photo, or it might be something in a science package:
-
 ```
 00 04 45 00    DR     Houston,at this time, at 04 44 32, we have shot
                       frame 50 on S0368 magazine M.
+```
+
+```
+00 06 07 23        CDR       Roger. At 6 hours 7 minutes into the mission,
+                             I took the magazine M frames 53 and 54: a trop-
+                             ical storm.
 ```
 
 ## Glossary terms
