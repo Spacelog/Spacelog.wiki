@@ -51,6 +51,12 @@ List any photos that were taken as part of this mission (as web links).
                              ical storm.
 ```
 
+```
+00 06 24 43    SC    Six hours and 24 minutes into the flight, I
+                     took frames 55 and 56 on magazine M looking
+                     at several islands in the Ocean.
+```
+
 ## Glossary terms
 
 The following terms aren't in the "space" or "apollo" shared glossaries. (List terms or acronyms with any notes about usage.)
