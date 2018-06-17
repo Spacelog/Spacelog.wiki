@@ -40,6 +40,13 @@ List any photos that were taken as part of this mission (as web links).
 
 00 02 57 49 (and forward) [AS07-03-1518](https://www.lpi.usra.edu/resources/apollo/frame/?AS07-03-1518) - [AS07-03-1551](https://www.lpi.usra.edu/resources/apollo/frame/?AS07-03-1551)
 
+This may be a photo, or it might be something in a science package:
+
+```
+00 04 45 00    DR     Houston,at this time, at 04 44 32, we have shot
+                      frame 50 on S0368 magazine M.
+```
+
 ## Glossary terms
 
 The following terms aren't in the "space" or "apollo" shared glossaries. (List terms or acronyms with any notes about usage.)
