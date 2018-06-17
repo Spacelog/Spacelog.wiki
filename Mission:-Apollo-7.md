@@ -59,6 +59,21 @@ List any problems, such as lines that could not be transcribed.
  * `00 03 13 38` CDR mentions Ponchartrain which should (probably) be Pontchartrain, the lake near New Orleans (currently uncorrected, because I feel that's a correction we want in git so we can explain in detail -- or at least it warrants a note in the post-shred format)
  * `00 04 45 00    DR` should be `CDR` (noticed after saving)
 
+## Weird thing that needs investigating
+
+The readback doesn't match the readout (pitch 241 vs 341 on the second), but this is what's in the transcript:
+
+```
+00 04 50 05   CC     Okay. Read the - from top to bottom 6 plus
+                     10, 6 plus 50; roll 179-180, pitch 138-341,
+                     yaw 360-359.The first one is a day; second
+                     one is a night.
+00 04 50 35   CDR    Okay. Now I'll read back right across the top
+                     line: 6 plus 10, roll 179, pitch 138, yaw 360
+                     day; second one is 6 plus 50, roll 180, pitch
+                     241, yaw 359, night. Over.
+```
+
 ## Other useful resources
 
 List any web resources that will help in preparing this mission for publication.
