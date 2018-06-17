@@ -61,7 +61,8 @@ List any problems, such as lines that could not be transcribed.
 
  * After `00 03 31 24` there is a strange timestamp `00 03 31 3 `
  * `00 03 13 38` CDR mentions Ponchartrain which should (probably) be Pontchartrain, the lake near New Orleans (currently uncorrected, because I feel that's a correction we want in git so we can explain in detail -- or at least it warrants a note in the post-shred format)
- * `00 04 45 00    DR` should be `CDR` (noticed after saving -- it's wrong in the PDF)
+ * `00 04 45 00   DR` should be `CDR` (noticed after saving -- it's wrong in the PDF)
+ * `00 06 11 27   CC    Okay. Houston, Apollo 7, this is Houston. You're over the Huntsville how, Wally…` should be "Huntsville now", but it's wrong in the PDF so this should be changed in git.
 
 ## Weird thing that needs investigating
 
