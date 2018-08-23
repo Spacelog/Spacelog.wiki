@@ -34,6 +34,16 @@ Wikipedia lists: Neil Armstrong, Elliot See as the backup crew, and Buzz Aldrin 
 
 >04 20 12 24          C          Okay.      Is this the real thing? I thought we were in the simulator all along.
 
+...
+
+>05 02 28 59    C   Say, Jim, would you pass my wife a message.
+
+>05 02 29 03    CC   I'd love to.
+
+>05 02 29 04  C   Tell her she owes me a dollar.
+
+>05 02 29 08    CC   Okay,  I'll tell her that.  You want  to collect   it yourself or do you want   me to mail  it to you?
+
 
 ## Phases and possible key scenes
 
