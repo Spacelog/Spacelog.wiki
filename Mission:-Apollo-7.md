@@ -88,6 +88,23 @@ The readback doesn't match the readout (pitch 241 vs 341 on the second), but thi
                      241, yaw 359, night. Over.
 ```
 
+Maybe is interesting to see more what happens at this point:
+
+```
+
+00 20 08 13     CMP    Roger. I was just doing a little star examina-
+                       tion here at sunset with the sun at my back, so
+                       to speak, and you can see stars - quite a few -
+                       out the telescope; however, the minute you move
+                       the telescope controls, a lot of shiny white
+                       particles flutter out, and they obscure the field
+                       of view. I know what that is; apparently, these
+                       particles are some moisture in the optics assem-
+                       bly that get out when you're moving around in
+                       shaft motion, and they go out and obscure what
+                       you're looking at if the sun is shining on them.
+```
+
 ## Other useful resources
 
 List any web resources that will help in preparing this mission for publication.
