@@ -64,6 +64,8 @@ List any photos that were taken as part of this mission (as web links).
 
 The following terms aren't in the "space" or "apollo" shared glossaries. (List terms or acronyms with any notes about usage.)
 
+ * I think that at least the whole page 102 need to be connected with the glossary.
+
 ## Other issues
 
 List any problems, such as lines that could not be transcribed.
