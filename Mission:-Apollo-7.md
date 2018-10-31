@@ -107,6 +107,20 @@ Maybe is interesting to see more what happens at this point:
                        you're looking at if the sun is shining on them.
 ```
 
+Anomaly
+
+```
+00 21 47 48     CMP    Roger. A couple of hours ago - I neglected to
+                       tell you before that, and I'm sorry - we had an
+                       anomaly up here. We got an AC bus 1 drop out,
+                       and all we did was reset it, and it kept on run-
+                       ning; and we never did see anything anomalous
+                       other than that, other than we confirm that the
+                       voltage has dropped off and the inverter had
+                       come off the line apparently.
+
+```
+
 ## Other useful resources
 
 List any web resources that will help in preparing this mission for publication.
