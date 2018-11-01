@@ -32,6 +32,7 @@ List timestamps of quotes that sum up part of the mission, or are funny or inter
 Note any particular passages of interest, and any obvious distinct sections of the mission that you come across.
 
  * 00 02 54 55 (or so) to 00 02 58 28 (at most -- they finish discussing the SLA panels): S-IVB separation
+ * 00 22 20 18     CC     And counting to burn: 2 minutes and 38, 7, 6, 5.
 
 ## Media to look for
 
