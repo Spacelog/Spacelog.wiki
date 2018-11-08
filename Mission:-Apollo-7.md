@@ -15,6 +15,7 @@ List timestamps where cap coms are named, with any extra notes that might help u
  * 00 12 11 43         CDR   Ron, do you have someone working with two stars?
  * 00 19 20 10 CMP    Bill, is someone trying to pipe in a radio program to us, or are we just picking that up                spiritually?
  * 00 22 41 46  SC     Go ahead, Phil.
+ * 00 23 13 55  CDR    Roger. Jack,
 
 Tom is presumably Stafford (CDR of backup crew). Jack is probably Swigert (support crew) -- [earthtothemoon's mission log](http://www.earthtothemoon.com/apollo_7.html) has Swigert as CAPCOM at the 3m21 mark (and has some other CC timings). John Young (CMP backup) and Gene Cernan (LMP backup), and Ron Evans and Bill Pogue would also have been around (earthtothemoon has timings for Evans and Pogue, as well as for Bill Anders).
 
