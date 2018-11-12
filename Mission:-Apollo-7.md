@@ -123,7 +123,13 @@ Anomaly
                        come off the line apparently.
 
 ```
+Missing the text
 
+```
+
+00 23 33 55     SC     ...
+
+```
 ## Other useful resources
 
 List any web resources that will help in preparing this mission for publication.
