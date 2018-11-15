@@ -41,6 +41,9 @@ Note any particular passages of interest, and any obvious distinct sections of t
 
 List any mention of photography or video broadcast, with anything that might help track it down.
 
+01 00 00 39     SC     Just took a picture of the breakwater for you.
+                       That's frame ...
+
 ## Good images (backgrounds, phase images, avatars, etc.)
 
 List any photos that were taken as part of this mission (as web links).
