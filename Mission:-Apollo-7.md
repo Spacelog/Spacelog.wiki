@@ -44,6 +44,12 @@ List any mention of photography or video broadcast, with anything that might hel
 
 01 00 00 39     SC     Just took a picture of the breakwater for you.
                        That's frame ...
+06 00 30 54     CMP    Log this, Jack. Frame 142 is where we completed
+                       taking pictures of the hurricane at this time.
+                       I can't quite read - the MET here at 31, and
+                       just prior to that, we took three or four shots
+                       of the Houston area, which is wide open, the
+                       whole area down there.
 
 ## Good images (backgrounds, phase images, avatars, etc.)
 
