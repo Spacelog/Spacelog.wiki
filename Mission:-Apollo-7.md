@@ -62,6 +62,11 @@ List any mention of photography or video broadcast, with anything that might hel
 06 06 27 15     CC     Roger.
 06 06 27 18     CDR    That was done on SO368 movie in case anybody gets
                        excited.
+
+06 07 47 21 CDR Along the peak of Mount Fujiyama, there's snow
+                on the top.
+06 07 47 32 CC  Say again.
+06 07 47 35 CDR Frame 155 of Mount Fujiyama.
 ```
 ## Good images (backgrounds, phase images, avatars, etc.)
 
