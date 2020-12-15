@@ -68,6 +68,17 @@ List any mention of photography or video broadcast, with anything that might hel
 06 07 47 32 CC  Say again.
 06 07 47 35 CDR Frame 155 of Mount Fujiyama.
 ```
+Sidenote related to photos: There is an exchange at 06 18 42 04, where Eisele thought the camera/cassette had been loaded with more than the usual 165 frames, and is apparently disappointed to have lost some pictures that he took after 165. No indication of what photos this included.
+```
+06 18 42 04 CC  Also, in reference to your question on the
+                cassette: I've checked into this, and there
+                are 165 frames MAX in there, and I asked them
+                if you kept cranking what happened. Apparently,
+                it just keeps turning, so you're not taking any
+                more pictures after that.
+06 18 42 22 CMP Oh, no, you've got to be kidding. Okay. Thank
+                you for the dope.
+```
 ## Good images (backgrounds, phase images, avatars, etc.)
 
 List any photos that were taken as part of this mission (as web links).
