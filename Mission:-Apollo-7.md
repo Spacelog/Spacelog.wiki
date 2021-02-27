@@ -51,6 +51,20 @@ List any mention of photography or video broadcast, with anything that might hel
 01 00 00 39     SC     Just took a picture of the breakwater for you.
                        That's frame ...
 
+05 17 37 02     CMP    I just took some neat pictures over Australia.
+                       At least, I hope they turn out neat.
+05 17 37 07     CC     Good. Do you have the frame numbers or anything?
+05 17 37 10     CMP    Yes. Stand by.  I'll get it squared away and
+                       bring it up for you.
+05 17 37 37     CMP    Okay. These are frames 116 through 123.
+05 17 37 43     CC     116 through 123.
+05 17 37 46     CMP    Roger. And the time was 137 hours 30 minutes
+                       through about 34 minutes.
+05 17 37 54     CC     Roger. 137 plus 30 through 137 plus 40.
+05 17 38 00     CMP    Negative. Thirty-four.
+05 17 38 02     CC     Thirty-four; I understand.
+05 17 38 03     CMP    About a 4-minute period there.
+
 06 00 30 54     CMP    Log this, Jack. Frame 142 is where we completed
                        taking pictures of the hurricane at this time.
                        I can't quite read - the MET here at 31, and
