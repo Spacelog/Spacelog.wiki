@@ -70,6 +70,9 @@ List any mention of photography or video broadcast, with anything that might hel
                        picture of the city with the large smoke - large
                        smoke trail off of it. Magazine S, Frame ... zero.
 
+05 22 53 27     CMP    Magazine S, pictures 127 to 130 were taken of
+                       Houston, and the area north of Dallas, and Dallas.
+
 06 00 30 54     CMP    Log this, Jack. Frame 142 is where we completed
                        taking pictures of the hurricane at this time.
                        I can't quite read - the MET here at 31, and
