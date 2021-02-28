@@ -66,6 +66,10 @@ List any mention of photography or video broadcast, with anything that might hel
 05 17 38 02     CC     Thirty-four; I understand.
 05 17 38 03     CMP    About a 4-minute period there.
 
+05 22 51 43     CMP    At 142 hours 51 minutes 34 seconds, Wally took a
+                       picture of the city with the large smoke - large
+                       smoke trail off of it. Magazine S, Frame ... zero.
+
 06 00 30 54     CMP    Log this, Jack. Frame 142 is where we completed
                        taking pictures of the hurricane at this time.
                        I can't quite read - the MET here at 31, and
