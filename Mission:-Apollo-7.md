@@ -28,6 +28,8 @@ List timestamps where cap coms are named, with any extra notes that might help u
  * 06 16 24 38  CMP  I was thinking perhaps - Bill, are you still there?
  * 07 14 28  23 CMP Just fine, Bill. How are you?
  * 09 05 40 46 LMP Hey, Ron. Log LMP for 25 clicks of water. 
+ * 09 13 36 49 CC  Good morning, and goodbye. We'll see you tomorrow,
+                Donn.
 
 Tom is presumably Stafford (CDR of backup crew). Jack is probably Swigert (support crew) -- [earthtothemoon's mission log](http://www.earthtothemoon.com/apollo_7.html) has Swigert as CAPCOM at the 3m21 mark (and has some other CC timings). John Young (CMP backup) and Gene Cernan (LMP backup), and Ron Evans and Bill Pogue would also have been around (earthtothemoon has timings for Evans and Pogue, as well as for Bill Anders).
 
@@ -194,6 +196,17 @@ Anomaly
                        other than that, other than we confirm that the
                        voltage has dropped off and the inverter had
                        come off the line apparently.
+
+
+```
+
+Page Marking
+
+```
+
+Page 1054 is marked in large letters "AP3 FILE, DO NOT REMOVE". Is this relevant for the transcript? Link included for convenience
+
+https://kallisto.tartarus.org/media/mission/page/A7/1482248697.636956-missions/A7/png/page-1053.png
 
 ```
 Missing the text
