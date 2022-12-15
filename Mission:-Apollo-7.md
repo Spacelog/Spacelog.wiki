@@ -109,6 +109,9 @@ Sidenote related to photos: There is an exchange at 06 18 42 04, where Eisele th
                 more pictures after that.
 06 18 42 22 CMP Oh, no, you've got to be kidding. Okay. Thank
                 you for the dope.
+
+09 13 13 26 CMP I guess the first one didn't come out too well.
+                I mean, I only got one star.
 ```
 ## Good images (backgrounds, phase images, avatars, etc.)
 
