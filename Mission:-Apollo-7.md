@@ -197,7 +197,24 @@ Anomaly
                        voltage has dropped off and the inverter had
                        come off the line apparently.
 
+```
 
+Anomaly
+
+```
+Some missing timestamps on page 1058
+
+09 15 05 48 CC  So I gave you a wrong number there. I corrected
+                it, but to make sure: at 235 plus 50, dump to
+                40 percent.
+?? ?? ?? ?? SC  Roger. I've got it. At 235 plus 50, dump tape.
+?? ?? ?? ?? CC  Also, second item for information, we're looking
+                at north set stars, and the analysis now is
+                favorable. We'll have the information soon,
+                that is if the crew wants the information.
+?? ?? ?? ?? SC  I see. We could use the north set stars if we
+                had to do a real backup alignment.
+09 15 06 27 CC  Affirmative.
 ```
 
 Page Marking
