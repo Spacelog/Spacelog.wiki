@@ -28,8 +28,8 @@ List timestamps where cap coms are named, with any extra notes that might help u
  * 06 16 24 38  CMP  I was thinking perhaps - Bill, are you still there?
  * 07 14 28  23 CMP Just fine, Bill. How are you?
  * 09 05 40 46 LMP Hey, Ron. Log LMP for 25 clicks of water. 
- * 09 13 36 49 CC  Good morning, and goodbye. We'll see you tomorrow,
-                Donn.
+ * 09 13 36 49 CC  Good morning, and goodbye. We'll see you tomorrow, Donn.
+ * 09 19 49 14 CMP Hey, Bill, do you have a map update for us? One that's on this rev, say?
 
 Tom is presumably Stafford (CDR of backup crew). Jack is probably Swigert (support crew) -- [earthtothemoon's mission log](http://www.earthtothemoon.com/apollo_7.html) has Swigert as CAPCOM at the 3m21 mark (and has some other CC timings). John Young (CMP backup) and Gene Cernan (LMP backup), and Ron Evans and Bill Pogue would also have been around (earthtothemoon has timings for Evans and Pogue, as well as for Bill Anders).
 
