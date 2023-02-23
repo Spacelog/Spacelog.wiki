@@ -259,6 +259,9 @@ A lot of missing text on Page 1048
 09 12 07 22 CMP ...
 
 ```
+
+Page 1118 is missing half the page, I found [this](https://history.nasa.gov/afj/ap07fj/a7_14_day11.html) (starting 241:54:11) which includes the content, but it seems to be copyrighted despite coming from NASA?
+
 ## Other useful resources
 
 List any web resources that will help in preparing this mission for publication.
