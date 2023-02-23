@@ -45,6 +45,26 @@ List timestamps where cap coms are named, with any extra notes that might help u
  * 09 23 49 13 LMP Roger. Loud and clear, Jack.
  * 10 00 18 34 LMP Roger. Thank you, Jack.
  * 10 01 36 08  LMP Hey, Jack, this is Walt.
+ * 10 03 12 28 LMP Jack, you still listening?
+ * 10 04 45 20 CMP Good morning, Ron.
+ * 10 06 52 46 LMP Roger, Ron.
+ * 10 07 56 40 CDR Roger, Ron. Loud and clear. How me?
+ * 10 07 57 16 CDR Loud and clear, Gene. [Flight]
+ * 10 08 04 53 CMP Don, incidentally,
+ * 10 09 32 50 CMP Fuel cell purge is complete, Ron.
+ * 10 10 03 23 CMP Ron, I've got a note
+ * 10 12 01 45 CMP Go ahead, Ron.
+ * 10 12 10 20 CMP Roger. Good morning, Bill.
+ * 10 14 31 38 CMP Roger. Go, Bill.
+ * 10 15 15 40 CMP Roger. Go, Bill.
+ * 10 15 55 51 CC  Jerry Griffin. [Flight]
+ * 10 15 56 29 — Bill goes off duty and Jack comes on.
+ * 10 17 01 34 LMP Roger. We understand, Deke,
+ * 10 17 02 28 LMP Right. Good morning, Jack.
+ * 10 18 13 50 Jack
+ * 10 18 23 48 CDR Go ahead, Deke.
+ * 10 18 27 23 LMP Roger, Jack.
+ * 10 19 36 37 LMP   Thanks for the long hours of support, Jack.
 
 Tom is presumably Stafford (CDR of backup crew). Jack is probably Swigert (support crew) -- [earthtothemoon's mission log](http://www.earthtothemoon.com/apollo_7.html) has Swigert as CAPCOM at the 3m21 mark (and has some other CC timings). John Young (CMP backup) and Gene Cernan (LMP backup), and Ron Evans and Bill Pogue would also have been around (earthtothemoon has timings for Evans and Pogue, as well as for Bill Anders).
 
@@ -131,8 +151,31 @@ Sidenote related to photos: There is an exchange at 06 18 42 04, where Eisele th
 
 09 13 13 26 CMP I guess the first one didn't come out too well.
                 I mean, I only got one star.
+
 10 01 53 14 CDR […] We have 25 frames of 368 left and 364, and approximately
                 48 frames of Panatomic-X; this is black and white.
+
+10 04 47 58 LMP Ron, I'm assuming you are recording down there.
+                We're watching the sunrise come up. We're going 
+                to film it with ASA 1,000 film. At first, we
+                saw some kind of a lightish gray with hardly any
+                color, and then a very light blue, which turned
+                into a little darker, like maybe a magenta. That
+                blue at 1.8 degrees, we're starting to get the
+                orange now, and it's just about light enough out
+                there, where we can catch the clouds on the far
+                horizon, maybe a hundred miles away being in profile. 
+                And I'm going to have to let go here in a
+                second and start running the camera.
+
+10 09 33 46 CC  Roger. We're checking on it now. And I have
+                a - at 252 plus 39, we have an S-V target number 
+                34. It will be north of track; use Pan-X
+                with red filter.
+
+10 09 36 20 CC  Roger. And this is really the number 1 priority--at
+                that 251 plus 00, see Ganges River in India
+                south of track, use Pan-X with red filter.
 ```
 ## Good images (backgrounds, phase images, avatars, etc.)
 
@@ -261,6 +304,17 @@ A lot of missing text on Page 1048
 ```
 
 Page 1118 is missing half the page, I found [this](https://history.nasa.gov/afj/ap07fj/a7_14_day11.html) (starting 241:54:11) which includes the content, but it seems to be copyrighted despite coming from NASA?
+
+Lots of missing timestamps 1121–1124, within the range of 10 03 17 30 to 10 03 36 48 (19 minutes)
+
+Page 1139 seems to be missing a couple of transmissions from Apollo 7?
+```
+10 08 56 37 CC  Roger. 159 dash Alfa Charlie[…]
+                [...]
+10 08 58 40 CC  Roger. You got it.
+10 08 58 48 CC  Roger.
+```
+
 
 ## Other useful resources
 
