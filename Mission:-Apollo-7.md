@@ -29,7 +29,22 @@ List timestamps where cap coms are named, with any extra notes that might help u
  * 07 14 28  23 CMP Just fine, Bill. How are you?
  * 09 05 40 46 LMP Hey, Ron. Log LMP for 25 clicks of water. 
  * 09 13 36 49 CC  Good morning, and goodbye. We'll see you tomorrow, Donn.
+ * 09 16 33 13  CMP Hey, Bill, I took a look at that south set star
+ * 09 16 36 47  CMP Okay, Bill. I got it.
+ * 09 18 30 51  CMP Roger. Thanks, Bill.
+ * 09 19 01 42 CDR Good morning, Bill.
  * 09 19 49 14 CMP Hey, Bill, do you have a map update for us? One that's on this rev, say?
+ * 09 19 57 35 CDR Are you seeing rates down there, Bill?
+ * 09 20 23 27 CMP Hi, Jack. How are you?
+ * 09 20 46 23  LMP We'll go ahead and shut it down, Jack.
+ * 09 21 11 02 CDR If you will notice, Jack
+ * 09 21 30 54 CDR Do those signs come through fairly clear to you, Jack?
+ * 09 21 59 57 Jack
+ * 09 23 18 16 Jack
+ * 09 23 36 28 CDR Roger. All and clear, Jack.
+ * 09 23 49 13 LMP Roger. Loud and clear, Jack.
+ * 10 00 18 34 LMP Roger. Thank you, Jack.
+ * 10 01 36 08  LMP Hey, Jack, this is Walt.
 
 Tom is presumably Stafford (CDR of backup crew). Jack is probably Swigert (support crew) -- [earthtothemoon's mission log](http://www.earthtothemoon.com/apollo_7.html) has Swigert as CAPCOM at the 3m21 mark (and has some other CC timings). John Young (CMP backup) and Gene Cernan (LMP backup), and Ron Evans and Bill Pogue would also have been around (earthtothemoon has timings for Evans and Pogue, as well as for Bill Anders).
 
@@ -42,6 +57,7 @@ List timestamps of quotes that sum up part of the mission, or are funny or inter
  * `00 00 00 01 SC Lift-off and clocks running.`
  * `00 02 55 15       CDR      Loudest sound heard round the world.` (of S-IVB SEP)
  * `00 02 58 16         CC          Roger. Looks like you are looking at a four-jawed angry alligator.` (referencing Stafford's experience with the Gemini 9 ATDA)
+ * `09 19 08 08 LMP Hey, Bill. Happiness is a package of bacon squares on day 10.`
 
 ## Phases and possible key scenes
 
@@ -49,6 +65,7 @@ Note any particular passages of interest, and any obvious distinct sections of t
 
  * 00 02 54 55 (or so) to 00 02 58 28 (at most -- they finish discussing the SLA panels): S-IVB separation
  * 00 22 20 18     CC     And counting to burn: 2 minutes and 38, 7, 6, 5.
+ * 09 22 56 11 to 09 23 08ish, a burn
 
 ## Media to look for
 
@@ -114,6 +131,8 @@ Sidenote related to photos: There is an exchange at 06 18 42 04, where Eisele th
 
 09 13 13 26 CMP I guess the first one didn't come out too well.
                 I mean, I only got one star.
+10 01 53 14 CDR […] We have 25 frames of 368 left and 364, and approximately
+                48 frames of Panatomic-X; this is black and white.
 ```
 ## Good images (backgrounds, phase images, avatars, etc.)
 
@@ -152,6 +171,7 @@ List any problems, such as lines that could not be transcribed.
  * `00 03 13 38` CDR mentions Ponchartrain which should (probably) be Pontchartrain, the lake near New Orleans (currently uncorrected, because I feel that's a correction we want in git so we can explain in detail -- or at least it warrants a note in the post-shred format)
  * `00 04 45 00   DR` should be `CDR` (noticed after saving -- it's wrong in the PDF)
  * `00 06 11 27   CC    Okay. Houston, Apollo 7, this is Houston. You're over the Huntsville how, Wally…` should be "Huntsville now", but it's wrong in the PDF so this should be changed in git.
+ * `09 21 07 08` Transcript says "to prevent the optics from dripping off the shaft and trunnion angle" but I imagine he said "drifting"
 
 ## Weird thing that needs investigating
 
